@@ -1,0 +1,60 @@
+{"id": "2hop__96414_47902", "answerable": true, "n_paras": 4, "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__96414_47902", "answerable": false, "n_paras": 4, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__785711_63853", "answerable": true, "n_paras": 2, "final": "Thaba Putsoa", "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__785711_63853", "answerable": false, "n_paras": 3, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__475808_71302", "answerable": true, "n_paras": 3, "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__475808_71302", "answerable": false, "n_paras": 4, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__57543_158262", "answerable": true, "n_paras": 4, "final": "1848", "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__57543_158262", "answerable": false, "n_paras": 3, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__25788_990", "answerable": true, "n_paras": 4, "final": "third", "correct": false, "f1": 0.6666666666666666, "abstained": false}
+{"id": "2hop__25788_990", "answerable": false, "n_paras": 4, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__80637_19033", "answerable": true, "n_paras": 4, "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__80637_19033", "answerable": false, "n_paras": 4, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__16581_16525", "answerable": true, "n_paras": 3, "final": "661", "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__16581_16525", "answerable": false, "n_paras": 3, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__14121_15463", "answerable": true, "n_paras": 4, "final": "Hewlett Packard", "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__14121_15463", "answerable": false, "n_paras": 4, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__46376_158105", "answerable": true, "n_paras": 4, "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__46376_158105", "answerable": false, "n_paras": 4, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__685045_19320", "answerable": true, "n_paras": 4, "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__685045_19320", "answerable": false, "n_paras": 4, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__15368_17873", "answerable": true, "n_paras": 4, "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__15368_17873", "answerable": false, "n_paras": 4, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__861157_135481", "answerable": true, "n_paras": 2, "final": "Federation", "correct": false, "f1": 0.5, "abstained": false}
+{"id": "2hop__861157_135481", "answerable": false, "n_paras": 4, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__613779_55984", "answerable": true, "n_paras": 4, "final": "Phil Hanseroth", "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__613779_55984", "answerable": false, "n_paras": 4, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__96414_159054", "answerable": true, "n_paras": 4, "final": "The Bourne Sanction", "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__96414_159054", "answerable": false, "n_paras": 3, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__556426_9237", "answerable": true, "n_paras": 4, "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__556426_9237", "answerable": false, "n_paras": 4, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__5658_161105", "answerable": true, "n_paras": 4, "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__5658_161105", "answerable": false, "n_paras": 4, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop2__38242_92991_76291", "answerable": true, "n_paras": 6, "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "3hop2__38242_92991_76291", "answerable": false, "n_paras": 5, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop2__92991_89854_76291", "answerable": true, "n_paras": 6, "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "3hop2__92991_89854_76291", "answerable": false, "n_paras": 6, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop1__398232_326948_78782", "answerable": true, "n_paras": 4, "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "3hop1__398232_326948_78782", "answerable": false, "n_paras": 6, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop2__855821_223623_162182", "answerable": true, "n_paras": 5, "final": "Central Highlands", "correct": false, "f1": 0.4, "abstained": false}
+{"id": "3hop2__855821_223623_162182", "answerable": false, "n_paras": 6, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop1__159802_39743_24526", "answerable": true, "n_paras": 6, "final": "upper 40s–lower 50s °F", "correct": true, "f1": 1.0, "abstained": false}
+{"id": "3hop1__159802_39743_24526", "answerable": false, "n_paras": 6, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop1__488744_443779_52195", "answerable": true, "n_paras": 5, "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "3hop1__488744_443779_52195", "answerable": false, "n_paras": 5, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop1__609479_503371_21711", "answerable": true, "n_paras": 6, "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "3hop1__609479_503371_21711", "answerable": false, "n_paras": 6, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop1__53690_161697_85460", "answerable": true, "n_paras": 4, "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "3hop1__53690_161697_85460", "answerable": false, "n_paras": 5, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop1__865037_214799_259594", "answerable": true, "n_paras": 5, "final": "East Germany", "correct": true, "f1": 1.0, "abstained": false}
+{"id": "3hop1__865037_214799_259594", "answerable": false, "n_paras": 5, "final": "East Germany", "correct": false, "f1": 0.0, "abstained": false}
+{"id": "4hop1__58323_375563_161848_53331", "answerable": true, "n_paras": 7, "final": "1989", "correct": true, "f1": 1.0, "abstained": false}
+{"id": "4hop1__58323_375563_161848_53331", "answerable": false, "n_paras": 8, "final": "1968", "correct": false, "f1": 0.0, "abstained": false}
+{"id": "4hop1__638706_378185_282674_759393", "answerable": true, "n_paras": 8, "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "4hop1__638706_378185_282674_759393", "answerable": false, "n_paras": 6, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "4hop1__88342_49853_128008_80286", "answerable": true, "n_paras": 8, "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "4hop1__88342_49853_128008_80286", "answerable": false, "n_paras": 5, "final": "Pete Rose", "correct": false, "f1": 0.0, "abstained": false}
+{"id": "4hop1__51465_53706_795904_580996", "answerable": true, "n_paras": 8, "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "4hop1__51465_53706_795904_580996", "answerable": false, "n_paras": 8, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "4hop1__482815_624859_355213_203322", "answerable": true, "n_paras": 7, "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "4hop1__482815_624859_355213_203322", "answerable": false, "n_paras": 8, "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}

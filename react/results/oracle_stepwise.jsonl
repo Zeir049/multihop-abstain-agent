@@ -1,0 +1,60 @@
+{"id": "2hop__96414_47902", "answerable": true, "hops": ["Jason Bourne", "Matt Damon"], "final": "Matt Damon", "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__96414_47902", "answerable": false, "hops": ["unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__785711_63853", "answerable": true, "hops": ["Orange River", "Thaba Putsoa"], "final": "Thaba Putsoa", "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__785711_63853", "answerable": false, "hops": ["unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__475808_71302", "answerable": true, "hops": ["unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__475808_71302", "answerable": false, "hops": ["unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__57543_158262", "answerable": true, "hops": ["Jefferson Davis", "1848"], "final": "1848", "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__57543_158262", "answerable": false, "hops": ["unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__25788_990", "answerable": true, "hops": ["USB", "third generation"], "final": "third generation", "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__25788_990", "answerable": false, "hops": ["USB", "unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__80637_19033", "answerable": true, "hops": ["Chris Jericho", "unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__80637_19033", "answerable": false, "hops": ["unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__16581_16525", "answerable": true, "hops": ["Mu'awiyah", "unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__16581_16525", "answerable": false, "hops": ["Mu'awiyah", "unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__14121_15463", "answerable": true, "hops": ["Compaq", "Hewlett Packard"], "final": "Hewlett Packard", "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__14121_15463", "answerable": false, "hops": ["unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__46376_158105", "answerable": true, "hops": ["unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__46376_158105", "answerable": false, "hops": ["unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__685045_19320", "answerable": true, "hops": ["unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__685045_19320", "answerable": false, "hops": ["unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__15368_17873", "answerable": true, "hops": ["Queen Victoria", "seldom used"], "final": "seldom used", "correct": false, "f1": 0.5, "abstained": false}
+{"id": "2hop__15368_17873", "answerable": false, "hops": ["Queen Victoria", "unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__861157_135481", "answerable": true, "hops": ["instance of", "unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__861157_135481", "answerable": false, "hops": ["unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__613779_55984", "answerable": true, "hops": ["Brandi Carlile", "Phil Hanseroth"], "final": "Phil Hanseroth", "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__613779_55984", "answerable": false, "hops": ["unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__96414_159054", "answerable": true, "hops": ["Jason Bourne", "unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__96414_159054", "answerable": false, "hops": ["Jason Bourne", "unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__556426_9237", "answerable": true, "hops": ["Majuro", "September 2012"], "final": "September 2012", "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__556426_9237", "answerable": false, "hops": ["unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__5658_161105", "answerable": true, "hops": ["Yeltsin", "72"], "final": "72", "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__5658_161105", "answerable": false, "hops": ["unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop2__38242_92991_76291", "answerable": true, "hops": ["Democrats", "Each House", "unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "3hop2__38242_92991_76291", "answerable": false, "hops": ["Republicans", "Each House", "unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop2__92991_89854_76291", "answerable": true, "hops": ["Each House", "248 seats", "unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "3hop2__92991_89854_76291", "answerable": false, "hops": ["unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop1__398232_326948_78782", "answerable": true, "hops": ["Ernie K-Doe", "unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "3hop1__398232_326948_78782", "answerable": false, "hops": ["unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop2__855821_223623_162182", "answerable": true, "hops": ["Vietnam", "Da Nang", "South Central Coast"], "final": "South Central Coast", "correct": true, "f1": 1.0, "abstained": false}
+{"id": "3hop2__855821_223623_162182", "answerable": false, "hops": ["Vietnam", "unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop1__159802_39743_24526", "answerable": true, "hops": ["Massachusetts", "unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "3hop1__159802_39743_24526", "answerable": false, "hops": ["Virginia", "Piedmont", "unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop1__488744_443779_52195", "answerable": true, "hops": ["Indonesia", "Indonesia", "unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "3hop1__488744_443779_52195", "answerable": false, "hops": ["Indonesia", "unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop1__609479_503371_21711", "answerable": true, "hops": ["province of Zaragoza, Aragon, Spain", "unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "3hop1__609479_503371_21711", "answerable": false, "hops": ["province of Zaragoza", "unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop1__53690_161697_85460", "answerable": true, "hops": ["Betty Friedan", "American", "unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "3hop1__53690_161697_85460", "answerable": false, "hops": ["Betty Friedan", "unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop1__865037_214799_259594", "answerable": true, "hops": ["Germany", "unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "3hop1__865037_214799_259594", "answerable": false, "hops": ["East Germany", "unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "4hop1__58323_375563_161848_53331", "answerable": true, "hops": ["Markus Zusak", "unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "4hop1__58323_375563_161848_53331", "answerable": false, "hops": ["Markus Zusak", "unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "4hop1__638706_378185_282674_759393", "answerable": true, "hops": ["Appleton, Wisconsin", "Brown County", "unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "4hop1__638706_378185_282674_759393", "answerable": false, "hops": ["Appleton, Wisconsin", "Brown County", "unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "4hop1__88342_49853_128008_80286", "answerable": true, "hops": ["unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "4hop1__88342_49853_128008_80286", "answerable": false, "hops": ["unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "4hop1__51465_53706_795904_580996", "answerable": true, "hops": ["California", "unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "4hop1__51465_53706_795904_580996", "answerable": false, "hops": ["California", "unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}
+{"id": "4hop1__482815_624859_355213_203322", "answerable": true, "hops": ["Eric Carmen", "unanswerable"], "final": "unanswerable", "correct": false, "f1": 0.0, "abstained": true}
+{"id": "4hop1__482815_624859_355213_203322", "answerable": false, "hops": ["unanswerable"], "final": "unanswerable", "correct": true, "f1": 1.0, "abstained": true}

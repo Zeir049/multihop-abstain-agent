@@ -1,0 +1,4 @@
+﻿false abstention (D fewer)   dev3 rates 0.313/0.090 | 75 pairs: power 0.84, P(direction correct) 1.00
+answerable EM (D higher)     dev3 rates 0.153/0.050 | 75 pairs: power 0.41, P(direction correct) 0.97
+overall EM D vs P1           dev3 rates 0.130/0.082 | 75 pairs: power 0.20, P(direction correct) 0.89
+overall EM D vs ABSTAIN      dev3 rates 0.102/0.070 | 75 pairs: power 0.11, P(direction correct) 0.80

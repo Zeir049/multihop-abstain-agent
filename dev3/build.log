@@ -1,0 +1,17 @@
+{
+ "source": "musique_full_v1.0_train.jsonl",
+ "source_sha256": "b1cd998f7e0e2838d6fda024e4ad1eb0e7fc3edefdadb0bd9b5b10b0907f2034",
+ "seed": 4040,
+ "pairs": 300,
+ "sampled_pairs_by_hop": {
+  "2": 156,
+  "3": 92,
+  "4": 52
+ },
+ "excluded_dup_question_ids": 72,
+ "excluded_dev_overlap": 0,
+ "excluded_dev2_and_fewshot": 70,
+ "n_pools": 120,
+ "unanswerable_pool_draws": 34,
+ "final_leaks": 0
+}

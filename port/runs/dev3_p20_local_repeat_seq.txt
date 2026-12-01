@@ -1,0 +1,2 @@
+﻿P1 seq a vs seq b: pred 37 calls 40 | seq a vs parallel run: pred 31 | wall s/item seq 1.95
+D seq a vs seq b: pred 40 calls 39 | seq a vs parallel run: pred 38 | wall s/item seq 3.32

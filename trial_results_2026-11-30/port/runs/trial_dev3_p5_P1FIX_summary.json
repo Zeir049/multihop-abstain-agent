@@ -1,0 +1,83 @@
+{
+ "cond": "P1FIX",
+ "backend": "ollama",
+ "model": "qwen2.5-7b-pinned",
+ "split": "/root/vtool/dev3",
+ "n_items": 10,
+ "workers": 1,
+ "wall_s": 39.40720725059509,
+ "peak_vram_gb": 4.9423828125,
+ "metrics": {
+  "EM": 0.3,
+  "F1": 0.3,
+  "EM_answerable": 0.2,
+  "F1_answerable": 0.2,
+  "abstain_acc_unanswerable": 0.4,
+  "false_abstain_rate": 0.8,
+  "pair_joint_acc": 0.0,
+  "evidence_all_hit": 0.0,
+  "evidence_recall": 0.2,
+  "EM_2hop": 0.3,
+  "EM_answerable_2hop": 0.2,
+  "mean_calls": 1.9,
+  "mean_ptok": 741.0,
+  "mean_gtok": 94.1,
+  "mean_latency_s": 3.9403242111206054,
+  "peak_vram_gb": 4.9423828125,
+  "n_items": 10,
+  "correct_total": 3.0,
+  "correct_answerable": 1.0,
+  "correct_unanswerable": 2.0,
+  "false_abstain": 4,
+  "pair_joint": 0,
+  "AnSf": 0.0,
+  "answered_rate": 0.4,
+  "acc_when_answered": 0.25,
+  "abstain_precision": 0.3333333333333333,
+  "abstain_recall": 0.4
+ },
+ "cost": {
+  "mean_calls": 1.9,
+  "mean_ptok": 741.0,
+  "mean_gtok": 94.1,
+  "mean_latency_s": 3.9403242111206054,
+  "wall_s_per_item": 3.940720725059509,
+  "sum_latency_s": 39.403242111206055
+ },
+ "context": {
+  "num_ctx": 8192,
+  "max_input_counted": 757,
+  "max_input_plus_max_output": 1157,
+  "items_over_limit": 0,
+  "n_calls": 19,
+  "calls_reported_ne_counted": 0,
+  "calls_reported_lt_counted": 0,
+  "max_abs_diff_reported_vs_counted": 0
+ },
+ "fix": {
+  "items_triggered": 3,
+  "triggers": 3,
+  "results": {
+   "final_answer": 3
+  }
+ },
+ "signature": {
+  "graph": "p1_graph",
+  "rule": "strict",
+  "fix": true,
+  "prompt_sha": {
+   "system": "6e80261cb7d7e4ca"
+  },
+  "stop": [
+   "Observation:",
+   "\nObservation"
+  ],
+  "max_searches": 6
+ },
+ "signature_id": "50aba2909e0245f4",
+ "signature_ids_in_trace": [
+  "50aba2909e0245f4"
+ ],
+ "events": null,
+ "resumed_from": 0
+}

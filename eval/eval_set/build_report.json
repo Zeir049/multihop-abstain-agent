@@ -1,0 +1,88 @@
+{
+ "seed": 2026,
+ "pool_k": 5,
+ "source": "musique_full_v1.0_dev.jsonl",
+ "source_sha256": "8cab31d56a3a1c4ef491b205a8dab3f1ac9c66e472098c6cf1de4e20294f7a4a",
+ "pairs_in_dev": 2417,
+ "excluded_design_pairs": 30,
+ "excluded_dup_question_ids": [
+  "2hop__144150_82341",
+  "2hop__444265_82341",
+  "2hop__683203_72813",
+  "2hop__808562_72813",
+  "3hop1__46571_87694_64412",
+  "3hop1__64957_87694_64412",
+  "3hop2__125104_127483_10557",
+  "3hop2__127483_125104_10557",
+  "3hop2__326964_851134_7713",
+  "3hop2__851134_326964_7713"
+ ],
+ "available_pairs_by_hop": {
+  "2": 1232,
+  "3": 745,
+  "4": 400
+ },
+ "sampled_pairs_by_hop": {
+  "2": 39,
+  "3": 23,
+  "4": 13
+ },
+ "n_items": 150,
+ "n_pools": 30,
+ "paragraphs_per_pool": [
+  99,
+  100,
+  98,
+  100,
+  100,
+  99,
+  100,
+  100,
+  100,
+  100,
+  100,
+  100,
+  95,
+  100,
+  100,
+  100,
+  100,
+  100,
+  100,
+  100,
+  100,
+  100,
+  100,
+  100,
+  100,
+  100,
+  100,
+  100,
+  100,
+  100
+ ],
+ "unanswerable_pool_draws": [
+  {
+   "attempt": 0,
+   "leaky_pools": 2,
+   "leaks": [
+    {
+     "item": "2hop__474885_22402",
+     "title": "Switzerland",
+     "kind": "same_title"
+    },
+    {
+     "item": "3hop2__27069_92991_76291",
+     "title": "Oklahoma",
+     "kind": "same_title"
+    }
+   ]
+  },
+  {
+   "attempt": 1,
+   "leaky_pools": 0,
+   "leaks": []
+  }
+ ],
+ "final_leaks": 0
+}

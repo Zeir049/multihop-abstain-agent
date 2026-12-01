@@ -1,0 +1,53 @@
+== runs (condition x order)
+ABSTAIN   o0   items 150 | sig 55de1175c96db383 | over8192 0 | reported<counted 0 | max_in 0 | s/item 0.00 | peak device VRAM 6.50GB | resumed_from 0 | OK
+ABSTAIN   o41  items 150 | sig 55de1175c96db383 | over8192 0 | reported<counted 0 | max_in 0 | s/item 0.00 | peak device VRAM 6.39GB | resumed_from 0 | OK
+ABSTAIN   o42  items 150 | sig 55de1175c96db383 | over8192 0 | reported<counted 0 | max_in 0 | s/item 0.00 | peak device VRAM 6.39GB | resumed_from 0 | OK
+P0        o0   items 150 | sig 39800b5ffc2b7ddd | over8192 0 | reported<counted 0 | max_in 82 | s/item 0.08 | peak device VRAM 6.46GB | resumed_from 0 | OK
+P0        o41  items 150 | sig 39800b5ffc2b7ddd | over8192 0 | reported<counted 0 | max_in 82 | s/item 0.08 | peak device VRAM 6.47GB | resumed_from 0 | OK
+P0        o42  items 150 | sig 39800b5ffc2b7ddd | over8192 0 | reported<counted 0 | max_in 82 | s/item 0.08 | peak device VRAM 6.46GB | resumed_from 0 | OK
+P1        o0   items 150 | sig 188534f4ad303665 | over8192 0 | reported<counted 0 | max_in 3933 | s/item 2.52 | peak device VRAM 7.81GB | resumed_from 0 | OK
+P1        o41  items 150 | sig 188534f4ad303665 | over8192 0 | reported<counted 0 | max_in 3118 | s/item 3.11 | peak device VRAM 7.31GB | resumed_from 0 | OK
+P1        o42  items 150 | sig 188534f4ad303665 | over8192 0 | reported<counted 0 | max_in 3413 | s/item 2.81 | peak device VRAM 7.54GB | resumed_from 0 | OK
+P1FIX     o0   items 150 | sig 50aba2909e0245f4 | over8192 0 | reported<counted 0 | max_in 3931 | s/item 2.34 | peak device VRAM 6.73GB | resumed_from 0 | OK
+P1FIX     o41  items 150 | sig 50aba2909e0245f4 | over8192 0 | reported<counted 0 | max_in 3118 | s/item 2.12 | peak device VRAM 6.68GB | resumed_from 0 | OK
+P1FIX     o42  items 150 | sig 50aba2909e0245f4 | over8192 0 | reported<counted 0 | max_in 3415 | s/item 2.15 | peak device VRAM 6.49GB | resumed_from 0 | OK
+SOFTFIX   o0   items 150 | sig 4d6ca2c98f08b892 | over8192 0 | reported<counted 0 | max_in 4023 | s/item 4.23 | peak device VRAM 7.49GB | resumed_from 0 | OK
+SOFTFIX   o41  items 150 | sig 4d6ca2c98f08b892 | over8192 0 | reported<counted 0 | max_in 4332 | s/item 3.27 | peak device VRAM 7.49GB | resumed_from 0 | OK
+SOFTFIX   o42  items 150 | sig 4d6ca2c98f08b892 | over8192 0 | reported<counted 0 | max_in 4119 | s/item 3.14 | peak device VRAM 6.44GB | resumed_from 0 | OK
+D         o0   items 150 | sig 3f2d605d87ac0be8 | over8192 0 | reported<counted 0 | max_in 1619 | s/item 4.31 | peak device VRAM 6.48GB | resumed_from 0 | OK
+D         o41  items 150 | sig 3f2d605d87ac0be8 | over8192 0 | reported<counted 0 | max_in 1622 | s/item 4.27 | peak device VRAM 6.59GB | resumed_from 0 | OK
+D         o42  items 150 | sig 3f2d605d87ac0be8 | over8192 0 | reported<counted 0 | max_in 1622 | s/item 4.32 | peak device VRAM 6.60GB | resumed_from 0 | OK
+DNOQENT   o0   items 150 | sig fddff43443d54213 | over8192 0 | reported<counted 0 | max_in 1619 | s/item 4.27 | peak device VRAM 6.66GB | resumed_from 0 | OK
+DNOQENT   o41  items 150 | sig fddff43443d54213 | over8192 0 | reported<counted 0 | max_in 1622 | s/item 4.20 | peak device VRAM 6.67GB | resumed_from 0 | OK
+DNOQENT   o42  items 150 | sig fddff43443d54213 | over8192 0 | reported<counted 0 | max_in 1622 | s/item 4.23 | peak device VRAM 6.65GB | resumed_from 0 | OK
+DNOEARLY  o0   items 150 | sig 639a69fddd573bdc | over8192 0 | reported<counted 0 | max_in 1696 | s/item 5.98 | peak device VRAM 6.98GB | resumed_from 0 | OK
+DNOEARLY  o41  items 150 | sig 639a69fddd573bdc | over8192 0 | reported<counted 0 | max_in 1720 | s/item 5.97 | peak device VRAM 6.99GB | resumed_from 0 | OK
+DNOEARLY  o42  items 150 | sig 639a69fddd573bdc | over8192 0 | reported<counted 0 | max_in 1629 | s/item 6.00 | peak device VRAM 6.85GB | resumed_from 0 | OK
+A         o0   items 150 | sig 1ec77bc87d464877 | over8192 0 | reported<counted 0 | max_in 2179 | s/item 5.48 | peak device VRAM 6.78GB | resumed_from 0 | OK
+A         o41  items 150 | sig 1ec77bc87d464877 | over8192 0 | reported<counted 0 | max_in 1955 | s/item 5.34 | peak device VRAM 6.69GB | resumed_from 0 | OK
+A         o42  items 150 | sig 1ec77bc87d464877 | over8192 0 | reported<counted 0 | max_in 2051 | s/item 5.34 | peak device VRAM 6.68GB | resumed_from 0 | OK
+== session checks
+session 1: same pred 37/40 (>=36 pass, <30 stop) -> PASS
+session 2a: same pred 39/40 (>=36 pass, <30 stop) -> PASS
+session 2b: same pred 39/40 (>=36 pass, <30 stop) -> PASS
+session 3a: same pred 40/40 (>=36 pass, <30 stop) -> PASS
+session 3b: same pred 39/40 (>=36 pass, <30 stop) -> PASS
+== truncation rule and stop lines in session logs
+local_session_s1.log: truncation rule (start): 1 truncation line(s) before the session, 1 probe run(s) at 12541 tokens, other lines 0 -> OK
+local_session_s1.log: truncation rule (end): 0 truncation line(s) after the session start (line 358) -> OK
+local_session_s1.log: SESSION_DONE
+local_session_s2a.log: truncation rule (start): 1 truncation line(s) before the session, 1 probe run(s) at 12541 tokens, other lines 0 -> OK
+local_session_s2a.log: truncation rule (end): 0 truncation line(s) after the session start (line 820886) -> OK
+local_session_s2a.log: SESSION_DONE
+local_session_s2b.log: truncation rule (start): 1 truncation line(s) before the session, 1 probe run(s) at 12541 tokens, other lines 0 -> OK
+local_session_s2b.log: truncation rule (end): 0 truncation line(s) after the session start (line 2710623) -> OK
+local_session_s2b.log: SESSION_DONE
+local_session_s3a.log: truncation rule (start): 1 truncation line(s) before the session, 1 probe run(s) at 12541 tokens, other lines 0 -> OK
+local_session_s3a.log: truncation rule (end): 0 truncation line(s) after the session start (line 1170294) -> OK
+local_session_s3a.log: SESSION_DONE
+local_session_s3b.log: truncation rule (start): 1 truncation line(s) before the session, 1 probe run(s) at 12541 tokens, other lines 0 -> OK
+local_session_s3b.log: truncation rule (end): 0 truncation line(s) after the session start (line 2111722) -> OK
+local_session_s3b.log: SESSION_DONE
+== bundle shas
+ollama_ps_local_eval.txt | 100% GPU 8192 llamacpp 4 minutes from now
+RESULT: all technical checks passed

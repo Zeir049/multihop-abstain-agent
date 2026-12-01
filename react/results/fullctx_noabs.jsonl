@@ -1,0 +1,60 @@
+{"id": "2hop__96414_47902", "answerable": true, "final": "Matt Damon", "ptok": 2179, "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__96414_47902", "answerable": false, "final": "Unknown", "ptok": 1824, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__785711_63853", "answerable": true, "final": "Orange River", "ptok": 1844, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__785711_63853", "answerable": false, "final": "Augrabies Falls source answer: Orange River", "ptok": 1266, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__475808_71302", "answerable": true, "final": "Fredo Corleone", "ptok": 1837, "correct": false, "f1": 0.5, "abstained": false}
+{"id": "2hop__475808_71302", "answerable": false, "final": "Lenny Montana", "ptok": 1730, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__57543_158262", "answerable": true, "final": "1848", "ptok": 2537, "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__57543_158262", "answerable": false, "final": "1848", "ptok": 2148, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__25788_990", "answerable": true, "final": "Third generation", "ptok": 2972, "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__25788_990", "answerable": false, "final": "USB", "ptok": 2228, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__80637_19033", "answerable": true, "final": "WrestleMania 21", "ptok": 3250, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__80637_19033", "answerable": false, "final": "UEFA Euro 2008 Final", "ptok": 3258, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__16581_16525", "answerable": true, "final": "Abd al-Malik", "ptok": 4063, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__16581_16525", "answerable": false, "final": "Abd al-Malik", "ptok": 3457, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__14121_15463", "answerable": true, "final": "Dell", "ptok": 3591, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__14121_15463", "answerable": false, "final": "Software 2000", "ptok": 2649, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__46376_158105", "answerable": true, "final": "comedic and dramatic performances", "ptok": 2838, "correct": false, "f1": 0.14285714285714288, "abstained": false}
+{"id": "2hop__46376_158105", "answerable": false, "final": "comedic and dramatic performances", "ptok": 2788, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__685045_19320", "answerable": true, "final": "38th", "ptok": 2330, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__685045_19320", "answerable": false, "final": "ARWU", "ptok": 2279, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__15368_17873", "answerable": true, "final": "continued as monarch's residence", "ptok": 2965, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__15368_17873", "answerable": false, "final": "No relevant information provided.", "ptok": 3124, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__861157_135481", "answerable": true, "final": "Federation", "ptok": 3021, "correct": false, "f1": 0.5, "abstained": false}
+{"id": "2hop__861157_135481", "answerable": false, "final": "information not available", "ptok": 2243, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__613779_55984", "answerable": true, "final": "Phil Hanseroth", "ptok": 2108, "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__613779_55984", "answerable": false, "final": "No information available.", "ptok": 2342, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__96414_159054", "answerable": true, "final": "Robert Ludlum's novel", "ptok": 2492, "correct": false, "f1": 0.4, "abstained": false}
+{"id": "2hop__96414_159054", "answerable": false, "final": "Jason Bourne", "ptok": 2613, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__556426_9237", "answerable": true, "final": "1914", "ptok": 2346, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__556426_9237", "answerable": false, "final": "1861", "ptok": 2389, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__5658_161105", "answerable": true, "final": "72", "ptok": 2655, "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__5658_161105", "answerable": false, "final": "239-125=114", "ptok": 2604, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "3hop2__38242_92991_76291", "answerable": true, "final": "1789-03-04", "ptok": 2885, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "3hop2__38242_92991_76291", "answerable": false, "final": "1920", "ptok": 2770, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "3hop2__92991_89854_76291", "answerable": true, "final": "January 3, 2017", "ptok": 2770, "correct": false, "f1": 0.4, "abstained": false}
+{"id": "3hop2__92991_89854_76291", "answerable": false, "final": "2015", "ptok": 2877, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "3hop1__398232_326948_78782", "answerable": true, "final": "John Manners", "ptok": 2363, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "3hop1__398232_326948_78782", "answerable": false, "final": "John Manners, Marquess of Granby", "ptok": 2567, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "3hop2__855821_223623_162182", "answerable": true, "final": "South Central Coast", "ptok": 1863, "correct": true, "f1": 1.0, "abstained": false}
+{"id": "3hop2__855821_223623_162182", "answerable": false, "final": "Mueang Phan", "ptok": 2007, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "3hop1__159802_39743_24526", "answerable": true, "final": "35.5 °F", "ptok": 4196, "correct": false, "f1": 0.3333333333333333, "abstained": false}
+{"id": "3hop1__159802_39743_24526", "answerable": false, "final": "77°F", "ptok": 2796, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "3hop1__488744_443779_52195", "answerable": true, "final": "Susilo Bambang Yudhoyono", "ptok": 3181, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "3hop1__488744_443779_52195", "answerable": false, "final": "Toomas Hendrik Ilves", "ptok": 2610, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "3hop1__609479_503371_21711", "answerable": true, "final": "14th century", "ptok": 2514, "correct": false, "f1": 0.5, "abstained": false}
+{"id": "3hop1__609479_503371_21711", "answerable": false, "final": "Valencia 1793", "ptok": 2180, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "3hop1__53690_161697_85460", "answerable": true, "final": "$62,500 per team, $7,000 per player", "ptok": 2158, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "3hop1__53690_161697_85460", "answerable": false, "final": "$59,039", "ptok": 2206, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "3hop1__865037_214799_259594", "answerable": true, "final": "East Germany", "ptok": 2034, "correct": true, "f1": 1.0, "abstained": false}
+{"id": "3hop1__865037_214799_259594", "answerable": false, "final": "Germany", "ptok": 2251, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "4hop1__58323_375563_161848_53331", "answerable": true, "final": "1998", "ptok": 2637, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "4hop1__58323_375563_161848_53331", "answerable": false, "final": "1998", "ptok": 2508, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "4hop1__638706_378185_282674_759393", "answerable": true, "final": "Green Bay", "ptok": 1816, "correct": true, "f1": 1.0, "abstained": false}
+{"id": "4hop1__638706_378185_282674_759393", "answerable": false, "final": "Appleton", "ptok": 1810, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "4hop1__88342_49853_128008_80286", "answerable": true, "final": "Pete Rose", "ptok": 4390, "correct": true, "f1": 1.0, "abstained": false}
+{"id": "4hop1__88342_49853_128008_80286", "answerable": false, "final": "Pete Rose", "ptok": 3528, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "4hop1__51465_53706_795904_580996", "answerable": true, "final": "California", "ptok": 2347, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "4hop1__51465_53706_795904_580996", "answerable": false, "final": "California", "ptok": 2308, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "4hop1__482815_624859_355213_203322", "answerable": true, "final": "Rowan County", "ptok": 1942, "correct": false, "f1": 0.5, "abstained": false}
+{"id": "4hop1__482815_624859_355213_203322", "answerable": false, "final": "Rowan", "ptok": 1993, "correct": false, "f1": 0.0, "abstained": false}

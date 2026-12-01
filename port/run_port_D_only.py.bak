@@ -1,0 +1,72 @@
+"""Run the LangGraph port of D over a split and write the scoring-format run (+ trace) files.
+
+  python run_port.py <split_dir> --backend ollama|openai [--model NAME] [--limit N] [--workers 4] [--out PATH]
+Compare with a frozen research run:  --compare /root/vtool/agent/runs/<run>/m3_research_qent_fc.jsonl
+"""
+
+import argparse
+import json
+import os
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
+
+sys.path.insert(0, "/root/vtool/agent")
+sys.path.insert(0, "/root/vtool/port")
+sys.path.insert(0, "/root/vtool/eval")
+from backend import OllamaBackend, OpenAIBackend, TokenCounter  # noqa: E402
+from common import SearchTool, load_split  # noqa: E402
+from m_graph import build, run_item  # noqa: E402
+from scoring import score_run  # noqa: E402
+
+ap = argparse.ArgumentParser()
+ap.add_argument("split")
+ap.add_argument("--backend", default="ollama", choices=["ollama", "openai"])
+ap.add_argument("--model", default=None)
+ap.add_argument("--base_url", default=None)
+ap.add_argument("--limit", type=int, default=0)
+ap.add_argument("--workers", type=int, default=4)
+ap.add_argument("--out", default=None)
+ap.add_argument("--compare", default=None)
+ap.add_argument("--tokenizer", default="Qwen/Qwen2.5-7B-Instruct", help="HF tokenizer used to count input tokens before sending")
+ap.add_argument("--num_ctx", type=int, default=8192)
+a = ap.parse_args()
+
+items, pools = load_split(a.split)
+if a.limit:
+    items = items[: a.limit]
+llm = (OllamaBackend(a.model or "qwen2.5:7b-instruct") if a.backend == "ollama"
+       else OpenAIBackend(a.model or "/root/vtool/models/Qwen2.5-7B-Instruct-AWQ", a.base_url or "http://localhost:8000/v1"))
+counter = TokenCounter(a.tokenizer)
+graph = build(llm, SearchTool(pools), counter)
+
+t0 = time.time()
+
+
+def one(it):
+    s = time.time()
+    r = run_item(graph, it)
+    r["latency_s"] = time.time() - s
+    return r
+
+
+with ThreadPoolExecutor(a.workers) as ex:
+    recs = list(ex.map(one, items))
+print(f"{len(recs)} items in {time.time() - t0:.0f}s")
+out = a.out or f"/root/vtool/port/runs/{os.path.basename(a.split.rstrip('/'))}_{a.backend}_D.jsonl"
+os.makedirs(os.path.dirname(out), exist_ok=True)
+with open(out, "w", encoding="utf-8") as f, open(out.replace(".jsonl", "_trace.jsonl"), "w", encoding="utf-8") as ft:
+    for r in recs:
+        base = {k: r[k] for k in ("id", "answerable", "pred", "retrieved", "calls", "ptok", "gtok", "ctx_need_max", "latency_s")}
+        f.write(json.dumps(base, ensure_ascii=False) + "\n")
+        ft.write(json.dumps({**base, "trace": r["trace"]}, ensure_ascii=False) + "\n")
+s = score_run(items, recs)
+print({k: round(v, 3) for k, v in s.items() if k in ("EM", "EM_answerable", "abstain_acc_unanswerable", "mean_calls", "mean_latency_s")})
+need = max(r["ctx_need_max"] for r in recs)
+over = sum(r["ctx_need_max"] > a.num_ctx for r in recs)
+print(f"context check (input counted before sending + max output): max {need} vs num_ctx {a.num_ctx}; items over the limit: {over}")
+if a.compare:
+    ref = {(r["id"], r["answerable"]): r for r in map(json.loads, open(a.compare, encoding="utf-8"))}
+    same = sum(r["pred"] == ref[(r["id"], r["answerable"])]["pred"] for r in recs)
+    calls = sum(r["calls"] == ref[(r["id"], r["answerable"])]["calls"] for r in recs)
+    print(f"vs frozen run: identical predictions {same}/{len(recs)}, identical call counts {calls}/{len(recs)}")

@@ -1,0 +1,600 @@
+{"id": "2hop__100274_14948", "answerable": true, "pred": "60° S", "retrieved": [0, 11, 45, 81, 90, 92], "calls": 5, "ptok": 2227, "gtok": 261}
+{"id": "2hop__100274_14948", "answerable": false, "pred": "unanswerable", "retrieved": [16, 27, 28, 47, 70, 84], "calls": 5, "ptok": 2060, "gtok": 314}
+{"id": "2hop__103162_48335", "answerable": true, "pred": "unanswerable", "retrieved": [7, 23, 39, 41, 49, 58, 61, 78, 85, 89, 95], "calls": 4, "ptok": 2029, "gtok": 298}
+{"id": "2hop__103162_48335", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 28, 30, 37, 42, 66, 83, 84, 93], "calls": 3, "ptok": 1501, "gtok": 304}
+{"id": "2hop__103724_90561", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 9, 17, 34, 68, 75, 84, 93], "calls": 3, "ptok": 1415, "gtok": 168}
+{"id": "2hop__103724_90561", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 7, 33, 34, 60, 76, 79, 97], "calls": 3, "ptok": 1382, "gtok": 168}
+{"id": "2hop__106929_9902", "answerable": true, "pred": "the East Indies", "retrieved": [15, 32, 38, 46, 71, 77, 78, 83], "calls": 5, "ptok": 2910, "gtok": 252}
+{"id": "2hop__106929_9902", "answerable": false, "pred": "unanswerable", "retrieved": [1, 6, 7, 19, 51, 55, 79, 88, 89, 96], "calls": 2, "ptok": 1121, "gtok": 118}
+{"id": "2hop__10692_33145", "answerable": true, "pred": "Answer: Mohawk", "retrieved": [3, 4, 12, 18, 84, 90, 99], "calls": 5, "ptok": 3113, "gtok": 493}
+{"id": "2hop__10692_33145", "answerable": false, "pred": "Kansa", "retrieved": [31, 51, 52, 64, 67, 88, 92], "calls": 5, "ptok": 2591, "gtok": 322}
+{"id": "2hop__107317_80243", "answerable": true, "pred": "Hong Kong dollar", "retrieved": [19, 21, 28, 37, 54, 72, 85], "calls": 4, "ptok": 1704, "gtok": 169}
+{"id": "2hop__107317_80243", "answerable": false, "pred": "unanswerable", "retrieved": [17, 47, 53, 56, 74, 81, 83, 91, 99], "calls": 2, "ptok": 744, "gtok": 97}
+{"id": "2hop__108871_80674", "answerable": true, "pred": "unanswerable", "retrieved": [0, 12, 14, 25, 27, 33, 83, 86, 93], "calls": 3, "ptok": 1172, "gtok": 193}
+{"id": "2hop__108871_80674", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 24, 25, 29, 40, 74, 79, 91], "calls": 3, "ptok": 1274, "gtok": 193}
+{"id": "2hop__115730_120682", "answerable": true, "pred": "1920", "retrieved": [13, 35, 41, 44, 61, 80, 81, 93], "calls": 8, "ptok": 3980, "gtok": 581}
+{"id": "2hop__115730_120682", "answerable": false, "pred": "unanswerable", "retrieved": [3, 12, 13, 19, 22, 58, 80, 86], "calls": 3, "ptok": 1390, "gtok": 188}
+{"id": "2hop__117967_720752", "answerable": true, "pred": "unanswerable", "retrieved": [20, 36, 40, 44, 46, 71, 93], "calls": 6, "ptok": 2843, "gtok": 303}
+{"id": "2hop__117967_720752", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 24, 29, 38, 42, 65, 66, 97], "calls": 2, "ptok": 853, "gtok": 93}
+{"id": "2hop__122976_501351", "answerable": true, "pred": "unanswerable", "retrieved": [6, 11, 18, 20, 28, 72, 84, 85], "calls": 3, "ptok": 1201, "gtok": 288}
+{"id": "2hop__122976_501351", "answerable": false, "pred": "unanswerable", "retrieved": [0, 3, 13, 26, 33, 49, 61, 73], "calls": 2, "ptok": 864, "gtok": 73}
+{"id": "2hop__125955_516176", "answerable": true, "pred": "Claudia Mori", "retrieved": [25, 30, 40, 45, 47, 55, 56], "calls": 4, "ptok": 1379, "gtok": 158}
+{"id": "2hop__125955_516176", "answerable": false, "pred": "unanswerable", "retrieved": [20, 55, 56, 75, 76, 88, 93, 96], "calls": 2, "ptok": 794, "gtok": 59}
+{"id": "2hop__128368_704711", "answerable": true, "pred": "Robert Ludlum", "retrieved": [3, 8, 28, 58, 66, 69, 91], "calls": 4, "ptok": 1547, "gtok": 141}
+{"id": "2hop__128368_704711", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 3, 10, 40, 58, 61, 83], "calls": 2, "ptok": 1054, "gtok": 95}
+{"id": "2hop__128478_54659", "answerable": true, "pred": "1983", "retrieved": [1, 4, 12, 52, 70, 85, 86], "calls": 4, "ptok": 1501, "gtok": 179}
+{"id": "2hop__128478_54659", "answerable": false, "pred": "unanswerable", "retrieved": [13, 23, 47, 61, 75, 79, 88], "calls": 5, "ptok": 2031, "gtok": 235}
+{"id": "2hop__128598_11441", "answerable": true, "pred": "15,848", "retrieved": [1, 2, 28, 55, 56, 60, 65, 83], "calls": 4, "ptok": 1671, "gtok": 251}
+{"id": "2hop__128598_11441", "answerable": false, "pred": "unanswerable", "retrieved": [13, 16, 54, 72, 77, 81, 82, 83], "calls": 2, "ptok": 827, "gtok": 63}
+{"id": "2hop__129540_47102", "answerable": true, "pred": "1,089", "retrieved": [7, 8, 33, 47, 92, 96], "calls": 4, "ptok": 1511, "gtok": 158}
+{"id": "2hop__129540_47102", "answerable": false, "pred": "unanswerable", "retrieved": [2, 6, 24, 36, 45, 52, 75], "calls": 3, "ptok": 1143, "gtok": 187}
+{"id": "2hop__130034_609442", "answerable": true, "pred": "Sawatch Range", "retrieved": [25, 39, 58, 63, 64, 83, 89, 95], "calls": 4, "ptok": 1672, "gtok": 131}
+{"id": "2hop__130034_609442", "answerable": false, "pred": "Toquima Range", "retrieved": [9, 12, 13, 35, 54, 57, 60, 77], "calls": 5, "ptok": 2403, "gtok": 197}
+{"id": "2hop__130635_370960", "answerable": true, "pred": "American Civil War", "retrieved": [3, 59, 64, 80, 83, 85, 95], "calls": 6, "ptok": 2256, "gtok": 346}
+{"id": "2hop__130635_370960", "answerable": false, "pred": "unanswerable", "retrieved": [21, 26, 29, 63, 65, 84, 89, 92], "calls": 2, "ptok": 720, "gtok": 84}
+{"id": "2hop__131572_77060", "answerable": true, "pred": "1954", "retrieved": [22, 35, 59, 71, 72, 73, 78], "calls": 4, "ptok": 2229, "gtok": 146}
+{"id": "2hop__131572_77060", "answerable": false, "pred": "unanswerable", "retrieved": [17, 19, 25, 30, 45, 78, 80, 96], "calls": 2, "ptok": 686, "gtok": 64}
+{"id": "2hop__132158_91253", "answerable": true, "pred": "unanswerable", "retrieved": [25, 34, 41, 49, 78, 85, 87, 88], "calls": 5, "ptok": 2702, "gtok": 231}
+{"id": "2hop__132158_91253", "answerable": false, "pred": "unanswerable", "retrieved": [0, 5, 7, 10, 14, 30, 69, 73, 75], "calls": 5, "ptok": 2410, "gtok": 227}
+{"id": "2hop__132953_153528", "answerable": true, "pred": "unanswerable", "retrieved": [6, 8, 9, 29, 37, 43, 68, 70, 74, 84, 85], "calls": 5, "ptok": 2700, "gtok": 383}
+{"id": "2hop__132953_153528", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 3, 25, 31, 34, 57, 62, 92], "calls": 3, "ptok": 1438, "gtok": 225}
+{"id": "2hop__134523_83697", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 7, 15, 43, 54, 55, 59, 67, 89], "calls": 3, "ptok": 2415, "gtok": 231}
+{"id": "2hop__134523_83697", "answerable": false, "pred": "unanswerable", "retrieved": [6, 21, 22, 24, 26, 28, 40, 52], "calls": 3, "ptok": 1745, "gtok": 231}
+{"id": "2hop__136294_84128", "answerable": true, "pred": "Four years", "retrieved": [15, 16, 19, 25, 40, 54, 80], "calls": 4, "ptok": 2058, "gtok": 169}
+{"id": "2hop__136294_84128", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 12, 37, 40, 50, 64, 78, 98], "calls": 2, "ptok": 874, "gtok": 135}
+{"id": "2hop__141460_53794", "answerable": true, "pred": "unanswerable", "retrieved": [28, 31, 38, 50, 60, 65, 69, 84, 88, 98], "calls": 4, "ptok": 2435, "gtok": 237}
+{"id": "2hop__141460_53794", "answerable": false, "pred": "unanswerable", "retrieved": [9, 12, 14, 33, 37, 40, 66, 87], "calls": 2, "ptok": 686, "gtok": 118}
+{"id": "2hop__141921_774871", "answerable": true, "pred": "unanswerable", "retrieved": [3, 29, 42, 71, 77, 79, 84, 95], "calls": 2, "ptok": 1036, "gtok": 92}
+{"id": "2hop__141921_774871", "answerable": false, "pred": "unanswerable", "retrieved": [25, 27, 70, 71, 75, 76, 89, 94], "calls": 2, "ptok": 877, "gtok": 101}
+{"id": "2hop__142618_838642", "answerable": true, "pred": "Sony BMG Australia Rajon Entertainment", "retrieved": [27, 36, 42, 48, 68, 72, 92], "calls": 4, "ptok": 1440, "gtok": 170}
+{"id": "2hop__142618_838642", "answerable": false, "pred": "unanswerable", "retrieved": [1, 11, 42, 57, 61, 85], "calls": 5, "ptok": 2561, "gtok": 270}
+{"id": "2hop__144203_126070", "answerable": true, "pred": "Marta Hernández Romero", "retrieved": [2, 5, 15, 71, 73, 86], "calls": 5, "ptok": 1960, "gtok": 232}
+{"id": "2hop__144203_126070", "answerable": false, "pred": "UK", "retrieved": [0, 1, 28, 36, 40, 49, 82], "calls": 6, "ptok": 2546, "gtok": 376}
+{"id": "2hop__144296_8607", "answerable": true, "pred": "Portsmouth", "retrieved": [6, 16, 17, 24, 42, 53, 97], "calls": 6, "ptok": 2830, "gtok": 375}
+{"id": "2hop__144296_8607", "answerable": false, "pred": "Ames, Iowa Metropolitan Statistical Area", "retrieved": [5, 33, 49, 50, 52, 71, 72, 90], "calls": 4, "ptok": 1453, "gtok": 281}
+{"id": "2hop__144931_54580", "answerable": true, "pred": "unanswerable", "retrieved": [3, 17, 20, 33, 34, 56, 58, 73, 93, 94], "calls": 4, "ptok": 1793, "gtok": 389}
+{"id": "2hop__144931_54580", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 23, 32, 36, 50, 55, 70, 90], "calls": 5, "ptok": 1961, "gtok": 276}
+{"id": "2hop__144949_42328", "answerable": true, "pred": "unanswerable", "retrieved": [20, 26, 27, 41, 43, 44, 46, 53, 93], "calls": 4, "ptok": 2041, "gtok": 254}
+{"id": "2hop__144949_42328", "answerable": false, "pred": "unanswerable", "retrieved": [6, 34, 41, 62, 63, 68, 72, 75, 78, 99], "calls": 3, "ptok": 1520, "gtok": 131}
+{"id": "2hop__145228_58935", "answerable": true, "pred": "2016", "retrieved": [1, 43, 55, 64, 69, 71], "calls": 5, "ptok": 3465, "gtok": 237}
+{"id": "2hop__145228_58935", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 9, 20, 31, 34, 49, 82, 90], "calls": 3, "ptok": 1127, "gtok": 236}
+{"id": "2hop__145444_59934", "answerable": true, "pred": "unanswerable", "retrieved": [24, 28, 40, 56, 61, 69, 72, 84, 99], "calls": 3, "ptok": 1675, "gtok": 189}
+{"id": "2hop__145444_59934", "answerable": false, "pred": "unanswerable", "retrieved": [3, 12, 16, 30, 31, 37, 62, 67, 74, 81, 94, 98], "calls": 8, "ptok": 7918, "gtok": 623}
+{"id": "2hop__145916_60641", "answerable": true, "pred": "Two weeks after Hurricane Irma.", "retrieved": [33, 34, 43, 50, 53, 82, 89], "calls": 5, "ptok": 3618, "gtok": 217}
+{"id": "2hop__145916_60641", "answerable": false, "pred": "Two weeks after Hurricane Irma.", "retrieved": [13, 20, 50, 72, 85, 89, 95], "calls": 4, "ptok": 2163, "gtok": 206}
+{"id": "2hop__146069_63766", "answerable": true, "pred": "unanswerable", "retrieved": [24, 29, 30, 33, 37, 65, 94, 96], "calls": 4, "ptok": 1935, "gtok": 444}
+{"id": "2hop__146069_63766", "answerable": false, "pred": "unanswerable", "retrieved": [16, 19, 24, 47, 53, 65, 84, 87, 92], "calls": 4, "ptok": 1578, "gtok": 444}
+{"id": "2hop__146191_63766", "answerable": true, "pred": "Prague Castle", "retrieved": [7, 29, 38, 53, 61, 80, 86, 87], "calls": 5, "ptok": 2181, "gtok": 231}
+{"id": "2hop__146191_63766", "answerable": false, "pred": "unanswerable", "retrieved": [3, 11, 15, 33, 48, 52, 55, 87], "calls": 2, "ptok": 863, "gtok": 66}
+{"id": "2hop__150027_107869", "answerable": true, "pred": "Reg Watson", "retrieved": [11, 77, 82, 97], "calls": 4, "ptok": 1862, "gtok": 156}
+{"id": "2hop__150027_107869", "answerable": false, "pred": "unanswerable", "retrieved": [3, 20, 38, 39, 93], "calls": 2, "ptok": 925, "gtok": 72}
+{"id": "2hop__157699_56335", "answerable": true, "pred": "unanswerable", "retrieved": [1, 31, 40, 42, 61, 64, 82, 88, 97, 99], "calls": 5, "ptok": 3284, "gtok": 360}
+{"id": "2hop__157699_56335", "answerable": false, "pred": "unanswerable", "retrieved": [19, 20, 24, 42, 48, 49, 54, 66, 86, 87, 95, 97], "calls": 6, "ptok": 3246, "gtok": 453}
+{"id": "2hop__16588_37793", "answerable": true, "pred": "unanswerable", "retrieved": [30, 39, 48, 61, 63, 74, 81], "calls": 5, "ptok": 3141, "gtok": 333}
+{"id": "2hop__16588_37793", "answerable": false, "pred": "unanswerable", "retrieved": [16, 36, 44, 56, 57, 77, 94, 96], "calls": 4, "ptok": 2011, "gtok": 175}
+{"id": "2hop__166666_58057", "answerable": true, "pred": "unanswerable", "retrieved": [4, 16, 28, 50, 65, 71, 92], "calls": 4, "ptok": 2100, "gtok": 146}
+{"id": "2hop__166666_58057", "answerable": false, "pred": "unanswerable", "retrieved": [21, 24, 29, 38, 52, 71, 75, 92, 93], "calls": 5, "ptok": 2769, "gtok": 151}
+{"id": "2hop__173665_114112", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 25, 34, 45, 48, 66, 80, 81, 85, 87], "calls": 5, "ptok": 2625, "gtok": 350}
+{"id": "2hop__173665_114112", "answerable": false, "pred": "unanswerable", "retrieved": [1, 8, 9, 22, 31, 43, 61, 71, 91, 99], "calls": 3, "ptok": 1960, "gtok": 187}
+{"id": "2hop__174345_44537", "answerable": true, "pred": "unanswerable", "retrieved": [6, 14, 23, 83, 92, 99], "calls": 2, "ptok": 772, "gtok": 107}
+{"id": "2hop__174345_44537", "answerable": false, "pred": "unanswerable", "retrieved": [15, 17, 22, 30, 48, 65, 89], "calls": 6, "ptok": 2635, "gtok": 249}
+{"id": "2hop__188865_378383", "answerable": true, "pred": "The Bahamas", "retrieved": [15, 18, 45, 55, 66, 78, 80, 83], "calls": 5, "ptok": 2352, "gtok": 334}
+{"id": "2hop__188865_378383", "answerable": false, "pred": "unanswerable", "retrieved": [19, 25, 37, 53, 54, 58, 72], "calls": 5, "ptok": 2313, "gtok": 183}
+{"id": "2hop__193120_44163", "answerable": true, "pred": "Hurricane Andrew", "retrieved": [9, 22, 37, 38, 42, 43, 48, 55, 65, 76, 82], "calls": 7, "ptok": 4768, "gtok": 406}
+{"id": "2hop__193120_44163", "answerable": false, "pred": "unanswerable", "retrieved": [10, 21, 29, 30, 37, 55, 59, 69, 83, 88], "calls": 7, "ptok": 4431, "gtok": 320}
+{"id": "2hop__194316_99808", "answerable": true, "pred": "Oceania", "retrieved": [2, 9, 60, 66, 77], "calls": 4, "ptok": 1757, "gtok": 150}
+{"id": "2hop__194316_99808", "answerable": false, "pred": "Europe", "retrieved": [5, 25, 39, 41, 45, 58, 74], "calls": 4, "ptok": 1608, "gtok": 122}
+{"id": "2hop__209328_565529", "answerable": true, "pred": "Odessa", "retrieved": [30, 35, 51, 55, 86, 92, 93], "calls": 4, "ptok": 1391, "gtok": 175}
+{"id": "2hop__209328_565529", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 5, 21, 26, 27, 43, 44, 93], "calls": 2, "ptok": 796, "gtok": 110}
+{"id": "2hop__213018_88123", "answerable": true, "pred": "Dec. 10, 1817", "retrieved": [7, 28, 43, 73, 74, 75, 98], "calls": 4, "ptok": 1572, "gtok": 210}
+{"id": "2hop__213018_88123", "answerable": false, "pred": "March 3, 1821", "retrieved": [15, 22, 27, 46, 53, 60, 63, 79, 83, 91], "calls": 5, "ptok": 2855, "gtok": 234}
+{"id": "2hop__21457_74218", "answerable": true, "pred": "1870", "retrieved": [6, 11, 21, 40, 65, 96], "calls": 5, "ptok": 3521, "gtok": 225}
+{"id": "2hop__21457_74218", "answerable": false, "pred": "unanswerable", "retrieved": [46, 48, 51, 66, 72, 99], "calls": 4, "ptok": 2105, "gtok": 354}
+{"id": "2hop__219623_55566", "answerable": true, "pred": "unanswerable", "retrieved": [7, 15, 41, 47, 52, 55, 73, 84, 89, 92], "calls": 2, "ptok": 852, "gtok": 132}
+{"id": "2hop__219623_55566", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 16, 26, 41, 44, 80, 85, 90], "calls": 2, "ptok": 909, "gtok": 89}
+{"id": "2hop__228063_49870", "answerable": true, "pred": "Saint Francis", "retrieved": [6, 26, 31, 36, 47, 69, 90], "calls": 4, "ptok": 1640, "gtok": 160}
+{"id": "2hop__228063_49870", "answerable": false, "pred": "unanswerable", "retrieved": [8, 37, 39, 56, 61, 68, 92, 99], "calls": 2, "ptok": 695, "gtok": 65}
+{"id": "2hop__231128_662562", "answerable": true, "pred": "unanswerable", "retrieved": [1, 9, 12, 17, 21, 37, 38, 47, 58, 88], "calls": 3, "ptok": 2041, "gtok": 305}
+{"id": "2hop__231128_662562", "answerable": false, "pred": "unanswerable", "retrieved": [0, 17, 27, 37, 39, 43, 49, 55, 64, 70, 82, 84], "calls": 4, "ptok": 2350, "gtok": 323}
+{"id": "2hop__23496_746978", "answerable": true, "pred": "unanswerable", "retrieved": [4, 9, 13, 15, 76, 96], "calls": 4, "ptok": 1647, "gtok": 110}
+{"id": "2hop__23496_746978", "answerable": false, "pred": "unanswerable", "retrieved": [15, 30, 38, 41, 57, 69], "calls": 5, "ptok": 2199, "gtok": 226}
+{"id": "2hop__238135_500443", "answerable": true, "pred": "unanswerable", "retrieved": [0, 37, 50, 51, 77], "calls": 4, "ptok": 1187, "gtok": 159}
+{"id": "2hop__238135_500443", "answerable": false, "pred": "unanswerable", "retrieved": [16, 25, 49, 72, 73], "calls": 4, "ptok": 1419, "gtok": 159}
+{"id": "2hop__24612_243409", "answerable": true, "pred": "American Civil War", "retrieved": [41, 53, 55, 57, 64, 68], "calls": 5, "ptok": 2749, "gtok": 384}
+{"id": "2hop__24612_243409", "answerable": false, "pred": "unanswerable", "retrieved": [4, 5, 23, 29, 35, 45, 52, 91], "calls": 2, "ptok": 855, "gtok": 104}
+{"id": "2hop__251426_55948", "answerable": true, "pred": "unanswerable", "retrieved": [1, 21, 22, 35, 41, 45, 48, 57, 67, 70, 81, 92], "calls": 5, "ptok": 3323, "gtok": 335}
+{"id": "2hop__251426_55948", "answerable": false, "pred": "unanswerable", "retrieved": [9, 11, 48, 76, 78, 79, 80, 81, 84, 89, 91, 95], "calls": 4, "ptok": 3595, "gtok": 274}
+{"id": "2hop__251450_8796", "answerable": true, "pred": "unanswerable", "retrieved": [4, 5, 22, 37, 39, 44, 58, 59, 79, 82, 94], "calls": 4, "ptok": 2072, "gtok": 312}
+{"id": "2hop__251450_8796", "answerable": false, "pred": "unanswerable", "retrieved": [1, 3, 12, 26, 27, 28, 32, 34, 36, 50, 78, 88, 92], "calls": 3, "ptok": 1454, "gtok": 235}
+{"id": "2hop__2545_47295", "answerable": true, "pred": "808", "retrieved": [0, 12, 18, 25, 52, 68, 72, 76], "calls": 5, "ptok": 2514, "gtok": 220}
+{"id": "2hop__2545_47295", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 12, 29, 53, 58, 73, 82, 83, 92], "calls": 6, "ptok": 4353, "gtok": 395}
+{"id": "2hop__26975_85063", "answerable": true, "pred": "Tulsa", "retrieved": [13, 14, 17, 29, 62, 68, 90], "calls": 4, "ptok": 1703, "gtok": 185}
+{"id": "2hop__26975_85063", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 14, 25, 41, 59, 69, 89, 91], "calls": 2, "ptok": 1032, "gtok": 212}
+{"id": "2hop__27032_74242", "answerable": true, "pred": "1967", "retrieved": [8, 36, 63, 72, 83, 93, 95], "calls": 5, "ptok": 2792, "gtok": 222}
+{"id": "2hop__27032_74242", "answerable": false, "pred": "unanswerable", "retrieved": [4, 6, 13, 21, 23, 45, 50, 52, 76, 82], "calls": 2, "ptok": 1059, "gtok": 122}
+{"id": "2hop__281903_89360", "answerable": true, "pred": "Bobby Darin", "retrieved": [39, 48, 62, 72, 89, 94], "calls": 4, "ptok": 2273, "gtok": 186}
+{"id": "2hop__281903_89360", "answerable": false, "pred": "unanswerable", "retrieved": [0, 14, 30, 44, 46, 59, 67, 76, 96, 98], "calls": 3, "ptok": 1906, "gtok": 158}
+{"id": "2hop__282782_52448", "answerable": true, "pred": "unanswerable", "retrieved": [0, 11, 17, 20, 21, 38, 51, 66, 68, 70, 79, 85, 87, 96], "calls": 8, "ptok": 7163, "gtok": 445}
+{"id": "2hop__282782_52448", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 11, 27, 36, 65, 80, 98], "calls": 2, "ptok": 1101, "gtok": 142}
+{"id": "2hop__297082_326926", "answerable": true, "pred": "John McVie", "retrieved": [1, 10, 32, 48, 71, 73, 80], "calls": 5, "ptok": 2122, "gtok": 211}
+{"id": "2hop__297082_326926", "answerable": false, "pred": "unanswerable", "retrieved": [6, 21, 23, 36, 46, 70, 72, 75, 81, 90], "calls": 2, "ptok": 1041, "gtok": 133}
+{"id": "2hop__297202_14970", "answerable": true, "pred": "5,400,000", "retrieved": [23, 38, 40, 47, 66, 73, 77, 82], "calls": 4, "ptok": 1899, "gtok": 186}
+{"id": "2hop__297202_14970", "answerable": false, "pred": "unanswerable", "retrieved": [5, 10, 19, 30, 31, 81], "calls": 2, "ptok": 982, "gtok": 75}
+{"id": "2hop__297536_751489", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 11, 16, 20, 29, 50, 79, 82], "calls": 2, "ptok": 678, "gtok": 95}
+{"id": "2hop__297536_751489", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 6, 20, 26, 65, 82, 84, 99], "calls": 2, "ptok": 677, "gtok": 83}
+{"id": "2hop__299366_404718", "answerable": true, "pred": "Tug Fork River", "retrieved": [11, 16, 28, 38, 52, 60, 66], "calls": 5, "ptok": 1780, "gtok": 238}
+{"id": "2hop__299366_404718", "answerable": false, "pred": "unanswerable", "retrieved": [13, 22, 44, 54, 63, 71, 84], "calls": 5, "ptok": 2030, "gtok": 181}
+{"id": "2hop__305796_54749", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 8, 16, 27, 59, 64, 69, 76], "calls": 2, "ptok": 704, "gtok": 108}
+{"id": "2hop__305796_54749", "answerable": false, "pred": "unanswerable", "retrieved": [3, 9, 11, 15, 25, 33, 41, 59], "calls": 2, "ptok": 746, "gtok": 61}
+{"id": "2hop__3099_2998", "answerable": true, "pred": "unanswerable", "retrieved": [14, 19, 32, 43, 48, 51, 81, 83], "calls": 4, "ptok": 2311, "gtok": 297}
+{"id": "2hop__3099_2998", "answerable": false, "pred": "unanswerable", "retrieved": [4, 36, 41, 48, 49, 56, 65, 68, 70, 75], "calls": 5, "ptok": 2383, "gtok": 348}
+{"id": "2hop__320207_228553", "answerable": true, "pred": "American singer-songwriter", "retrieved": [13, 43, 60, 63], "calls": 3, "ptok": 1195, "gtok": 89}
+{"id": "2hop__320207_228553", "answerable": false, "pred": "American singer-songwriter", "retrieved": [16, 67, 79, 82], "calls": 3, "ptok": 1175, "gtok": 89}
+{"id": "2hop__32698_159363", "answerable": true, "pred": "unanswerable", "retrieved": [28, 39, 48, 50, 51, 57, 68, 87], "calls": 2, "ptok": 1130, "gtok": 92}
+{"id": "2hop__32698_159363", "answerable": false, "pred": "unanswerable", "retrieved": [4, 19, 28, 35, 40, 44, 55, 72, 95], "calls": 2, "ptok": 1258, "gtok": 92}
+{"id": "2hop__347280_64689", "answerable": true, "pred": "North Bay", "retrieved": [2, 21, 49, 57, 79, 91, 99], "calls": 4, "ptok": 1719, "gtok": 144}
+{"id": "2hop__347280_64689", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 24, 26, 56, 62, 79, 87, 93], "calls": 2, "ptok": 1005, "gtok": 100}
+{"id": "2hop__347685_22796", "answerable": true, "pred": "30000", "retrieved": [16, 18, 25, 30, 33, 53, 78, 91], "calls": 5, "ptok": 2789, "gtok": 312}
+{"id": "2hop__347685_22796", "answerable": false, "pred": "unanswerable", "retrieved": [1, 9, 16, 18, 37, 51, 59, 70, 84, 86, 90, 91], "calls": 3, "ptok": 1449, "gtok": 155}
+{"id": "2hop__352433_159106", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 11, 13, 22, 25, 28, 46, 75, 83], "calls": 4, "ptok": 2283, "gtok": 157}
+{"id": "2hop__352433_159106", "answerable": false, "pred": "unanswerable", "retrieved": [6, 25, 38, 54, 58, 60, 69, 71, 86], "calls": 3, "ptok": 1382, "gtok": 141}
+{"id": "2hop__354795_539716", "answerable": true, "pred": "Prince County", "retrieved": [24, 27, 30, 50, 51, 66, 93], "calls": 4, "ptok": 1373, "gtok": 130}
+{"id": "2hop__354795_539716", "answerable": false, "pred": "unanswerable", "retrieved": [0, 20, 27, 34, 53, 54, 55, 68, 88], "calls": 3, "ptok": 1270, "gtok": 132}
+{"id": "2hop__356565_638959", "answerable": true, "pred": "unanswerable", "retrieved": [0, 3, 27, 48, 62, 79, 91, 95], "calls": 2, "ptok": 698, "gtok": 78}
+{"id": "2hop__356565_638959", "answerable": false, "pred": "unanswerable", "retrieved": [10, 28, 61, 64, 66, 73, 99], "calls": 2, "ptok": 742, "gtok": 78}
+{"id": "2hop__376497_37261", "answerable": true, "pred": "Armenian Mosaic", "retrieved": [6, 7, 29, 41, 48, 50, 51, 57], "calls": 4, "ptok": 2293, "gtok": 189}
+{"id": "2hop__376497_37261", "answerable": false, "pred": "Armenian Mosaic", "retrieved": [27, 29, 56, 62, 68, 74, 87, 93], "calls": 4, "ptok": 2086, "gtok": 120}
+{"id": "2hop__389828_58946", "answerable": true, "pred": "October 15, 1979", "retrieved": [6, 7, 19, 29, 51, 58, 76], "calls": 4, "ptok": 1771, "gtok": 166}
+{"id": "2hop__389828_58946", "answerable": false, "pred": "unanswerable", "retrieved": [13, 18, 39, 42, 46, 64, 68, 73], "calls": 2, "ptok": 735, "gtok": 60}
+{"id": "2hop__394319_71652", "answerable": true, "pred": "unanswerable", "retrieved": [16, 32, 33, 43, 50, 54, 61, 63, 64], "calls": 6, "ptok": 3455, "gtok": 373}
+{"id": "2hop__394319_71652", "answerable": false, "pred": "unanswerable", "retrieved": [18, 19, 46, 61, 87, 89, 94], "calls": 5, "ptok": 2909, "gtok": 278}
+{"id": "2hop__403036_131886", "answerable": true, "pred": "unanswerable", "retrieved": [12, 19, 22, 28, 45, 52, 60, 80, 83], "calls": 5, "ptok": 2189, "gtok": 244}
+{"id": "2hop__403036_131886", "answerable": false, "pred": "unanswerable", "retrieved": [2, 19, 20, 24, 36, 41, 62, 67, 70, 71, 84], "calls": 3, "ptok": 1267, "gtok": 108}
+{"id": "2hop__407012_699835", "answerable": true, "pred": "unanswerable", "retrieved": [9, 16, 25, 36, 44, 51, 55, 84], "calls": 2, "ptok": 869, "gtok": 104}
+{"id": "2hop__407012_699835", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 10, 16, 17, 60, 63, 91, 97], "calls": 2, "ptok": 976, "gtok": 114}
+{"id": "2hop__407296_92853", "answerable": true, "pred": "unanswerable", "retrieved": [1, 23, 38, 47, 78, 89], "calls": 2, "ptok": 706, "gtok": 95}
+{"id": "2hop__407296_92853", "answerable": false, "pred": "unanswerable", "retrieved": [1, 3, 44, 59, 64, 67, 69, 93], "calls": 5, "ptok": 2319, "gtok": 303}
+{"id": "2hop__418766_73460", "answerable": true, "pred": "February 4, 1948", "retrieved": [6, 26, 38, 58, 68, 81, 95], "calls": 4, "ptok": 1523, "gtok": 158}
+{"id": "2hop__418766_73460", "answerable": false, "pred": "unanswerable", "retrieved": [1, 26, 30, 47, 60, 69, 92], "calls": 6, "ptok": 2546, "gtok": 359}
+{"id": "2hop__423004_58935", "answerable": true, "pred": "unanswerable", "retrieved": [13, 19, 31, 34, 75, 78, 80, 81, 84], "calls": 4, "ptok": 1732, "gtok": 470}
+{"id": "2hop__423004_58935", "answerable": false, "pred": "unanswerable", "retrieved": [5, 16, 23, 27, 42, 54, 78, 91, 99], "calls": 4, "ptok": 1783, "gtok": 277}
+{"id": "2hop__436936_94210", "answerable": true, "pred": "unanswerable", "retrieved": [4, 7, 9, 39, 46, 55, 74, 99], "calls": 2, "ptok": 709, "gtok": 117}
+{"id": "2hop__436936_94210", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 8, 18, 37, 47, 72, 75, 89], "calls": 2, "ptok": 778, "gtok": 110}
+{"id": "2hop__45290_3752", "answerable": true, "pred": "unanswerable", "retrieved": [9, 18, 27, 29, 33, 79, 88], "calls": 5, "ptok": 2795, "gtok": 220}
+{"id": "2hop__45290_3752", "answerable": false, "pred": "unanswerable", "retrieved": [0, 26, 30, 35, 67, 79, 95], "calls": 2, "ptok": 983, "gtok": 63}
+{"id": "2hop__459175_83050", "answerable": true, "pred": "unanswerable", "retrieved": [2, 15, 18, 20, 21, 23, 25, 51], "calls": 8, "ptok": 3244, "gtok": 475}
+{"id": "2hop__459175_83050", "answerable": false, "pred": "2007", "retrieved": [14, 32, 43, 53, 64, 74, 75, 79, 98], "calls": 7, "ptok": 2929, "gtok": 383}
+{"id": "2hop__472106_10369", "answerable": true, "pred": "Hassan Gouled Aptidon", "retrieved": [27, 34, 35, 54, 69, 76, 94], "calls": 4, "ptok": 1969, "gtok": 228}
+{"id": "2hop__472106_10369", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 7, 36, 46, 49, 64, 76, 85], "calls": 2, "ptok": 906, "gtok": 125}
+{"id": "2hop__485272_36388", "answerable": true, "pred": "1802", "retrieved": [7, 12, 49, 52, 76, 78, 88], "calls": 6, "ptok": 3114, "gtok": 405}
+{"id": "2hop__485272_36388", "answerable": false, "pred": "Not mentioned", "retrieved": [2, 3, 27, 29, 30, 41, 73], "calls": 5, "ptok": 2756, "gtok": 297}
+{"id": "2hop__48667_81633", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 21, 27, 51, 65, 69, 78, 95], "calls": 7, "ptok": 4605, "gtok": 414}
+{"id": "2hop__48667_81633", "answerable": false, "pred": "unanswerable", "retrieved": [36, 42, 61, 69, 73, 74, 75, 77, 87], "calls": 3, "ptok": 1677, "gtok": 164}
+{"id": "2hop__505150_5418", "answerable": true, "pred": "Mick Cornett", "retrieved": [33, 45, 57, 58, 61, 70, 86], "calls": 5, "ptok": 2321, "gtok": 205}
+{"id": "2hop__505150_5418", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 27, 29, 42, 45, 86, 95, 98], "calls": 3, "ptok": 1548, "gtok": 136}
+{"id": "2hop__506672_36388", "answerable": true, "pred": "unanswerable", "retrieved": [10, 40, 47, 52, 56, 61, 81], "calls": 6, "ptok": 3180, "gtok": 266}
+{"id": "2hop__506672_36388", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 6, 46, 66, 70, 76, 81, 96], "calls": 3, "ptok": 1456, "gtok": 192}
+{"id": "2hop__508340_92444", "answerable": true, "pred": "Ludacris", "retrieved": [5, 24, 26, 31, 35, 46, 66], "calls": 4, "ptok": 2435, "gtok": 228}
+{"id": "2hop__508340_92444", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 10, 22, 32, 53, 79, 84], "calls": 2, "ptok": 882, "gtok": 76}
+{"id": "2hop__522995_368521", "answerable": true, "pred": "Warren", "retrieved": [0, 28, 31, 42, 56, 81, 85, 95], "calls": 5, "ptok": 2359, "gtok": 202}
+{"id": "2hop__522995_368521", "answerable": false, "pred": "Des Moines", "retrieved": [22, 30, 35, 39, 52, 83, 86, 89], "calls": 5, "ptok": 2461, "gtok": 278}
+{"id": "2hop__52622_84342", "answerable": true, "pred": "100", "retrieved": [4, 11, 17, 18, 37, 48, 70], "calls": 5, "ptok": 4501, "gtok": 326}
+{"id": "2hop__52622_84342", "answerable": false, "pred": "100", "retrieved": [0, 2, 31, 34, 78, 96], "calls": 5, "ptok": 4745, "gtok": 228}
+{"id": "2hop__530209_37939", "answerable": true, "pred": "unanswerable", "retrieved": [15, 30, 35, 39, 45, 57, 66, 70, 71, 74], "calls": 3, "ptok": 1189, "gtok": 188}
+{"id": "2hop__530209_37939", "answerable": false, "pred": "unanswerable", "retrieved": [7, 11, 22, 33, 42, 47, 65, 69, 89], "calls": 4, "ptok": 1469, "gtok": 270}
+{"id": "2hop__5329_74242", "answerable": true, "pred": "2008", "retrieved": [13, 18, 27, 28, 33, 42, 44, 90, 92], "calls": 7, "ptok": 4646, "gtok": 428}
+{"id": "2hop__5329_74242", "answerable": false, "pred": "unanswerable", "retrieved": [18, 33, 38, 51, 53, 55, 64, 66, 70], "calls": 3, "ptok": 1374, "gtok": 168}
+{"id": "2hop__53311_55566", "answerable": true, "pred": "Houston Astros", "retrieved": [3, 9, 20, 22, 35, 66, 74], "calls": 5, "ptok": 2910, "gtok": 328}
+{"id": "2hop__53311_55566", "answerable": false, "pred": "unanswerable", "retrieved": [0, 5, 8, 15, 28, 49, 50, 52, 77], "calls": 2, "ptok": 1144, "gtok": 80}
+{"id": "2hop__54076_36735", "answerable": true, "pred": "unanswerable", "retrieved": [4, 31, 43, 44, 49, 52, 66, 76, 85, 96], "calls": 5, "ptok": 3109, "gtok": 380}
+{"id": "2hop__54076_36735", "answerable": false, "pred": "7 September 2013", "retrieved": [34, 37, 38, 62, 64, 70, 90, 99], "calls": 5, "ptok": 2888, "gtok": 365}
+{"id": "2hop__544523_73460", "answerable": true, "pred": "1948", "retrieved": [14, 38, 42, 60, 62, 73, 79], "calls": 4, "ptok": 1773, "gtok": 162}
+{"id": "2hop__544523_73460", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 7, 24, 56, 72, 77, 87, 91], "calls": 2, "ptok": 737, "gtok": 101}
+{"id": "2hop__5453_665779", "answerable": true, "pred": "Oklahoma County", "retrieved": [2, 20, 22, 27, 66, 75, 79], "calls": 5, "ptok": 2029, "gtok": 207}
+{"id": "2hop__5453_665779", "answerable": false, "pred": "unanswerable", "retrieved": [6, 13, 55, 63, 75, 82, 84, 90], "calls": 3, "ptok": 1546, "gtok": 155}
+{"id": "2hop__576760_15815", "answerable": true, "pred": "June 1985", "retrieved": [0, 9, 24, 63, 74, 81, 84, 94], "calls": 4, "ptok": 2269, "gtok": 166}
+{"id": "2hop__576760_15815", "answerable": false, "pred": "unanswerable", "retrieved": [6, 10, 44, 46, 48, 84, 85, 97], "calls": 4, "ptok": 1679, "gtok": 140}
+{"id": "2hop__57733_79129", "answerable": true, "pred": "Nick Fury", "retrieved": [1, 24, 26, 48, 64, 72, 98], "calls": 4, "ptok": 2342, "gtok": 203}
+{"id": "2hop__57733_79129", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 32, 33, 35, 37, 46, 73], "calls": 2, "ptok": 1040, "gtok": 76}
+{"id": "2hop__58256_25018", "answerable": true, "pred": "unanswerable", "retrieved": [7, 22, 35, 58, 65, 77, 91], "calls": 4, "ptok": 1754, "gtok": 261}
+{"id": "2hop__58256_25018", "answerable": false, "pred": "unanswerable", "retrieved": [22, 25, 40, 48, 49, 60, 89], "calls": 2, "ptok": 889, "gtok": 127}
+{"id": "2hop__600124_7051", "answerable": true, "pred": "1943", "retrieved": [0, 1, 31, 39, 82, 98], "calls": 4, "ptok": 2372, "gtok": 192}
+{"id": "2hop__600124_7051", "answerable": false, "pred": "1972", "retrieved": [18, 34, 35, 40, 59, 66], "calls": 4, "ptok": 2149, "gtok": 194}
+{"id": "2hop__603906_363912", "answerable": true, "pred": "unanswerable", "retrieved": [21, 28, 41, 56, 58, 77, 92, 93], "calls": 2, "ptok": 827, "gtok": 100}
+{"id": "2hop__603906_363912", "answerable": false, "pred": "unanswerable", "retrieved": [1, 3, 5, 40, 57, 77, 79, 81], "calls": 2, "ptok": 871, "gtok": 99}
+{"id": "2hop__609273_25111", "answerable": true, "pred": "Chinese tradition", "retrieved": [11, 16, 37, 55, 56, 74], "calls": 5, "ptok": 1737, "gtok": 303}
+{"id": "2hop__609273_25111", "answerable": false, "pred": "Chinese tradition", "retrieved": [18, 33, 36, 42, 52, 77, 81], "calls": 4, "ptok": 1528, "gtok": 255}
+{"id": "2hop__611773_58057", "answerable": true, "pred": "unanswerable", "retrieved": [8, 15, 21, 36, 45, 46, 75, 81], "calls": 6, "ptok": 2221, "gtok": 256}
+{"id": "2hop__611773_58057", "answerable": false, "pred": "unanswerable", "retrieved": [35, 49, 53, 70, 77, 79, 93, 94, 97], "calls": 7, "ptok": 3204, "gtok": 309}
+{"id": "2hop__616270_36839", "answerable": true, "pred": "unanswerable", "retrieved": [20, 23, 35, 39, 58, 65, 76, 86], "calls": 2, "ptok": 750, "gtok": 95}
+{"id": "2hop__616270_36839", "answerable": false, "pred": "unanswerable", "retrieved": [4, 43, 47, 68, 92], "calls": 6, "ptok": 2802, "gtok": 308}
+{"id": "2hop__617866_61232", "answerable": true, "pred": "Brad Johnson", "retrieved": [8, 22, 41, 58, 60, 84, 96], "calls": 4, "ptok": 2111, "gtok": 359}
+{"id": "2hop__617866_61232", "answerable": false, "pred": "unanswerable", "retrieved": [17, 20, 41, 70, 80, 96], "calls": 5, "ptok": 2123, "gtok": 305}
+{"id": "2hop__619875_776926", "answerable": true, "pred": "unanswerable", "retrieved": [27, 37, 50, 54, 70, 76, 79, 80, 86, 88, 98], "calls": 4, "ptok": 1777, "gtok": 228}
+{"id": "2hop__619875_776926", "answerable": false, "pred": "unanswerable", "retrieved": [14, 40, 52, 61, 64, 68, 91], "calls": 3, "ptok": 1149, "gtok": 183}
+{"id": "2hop__620480_79175", "answerable": true, "pred": "1894", "retrieved": [0, 8, 21, 32, 45, 54, 55, 72, 75, 93], "calls": 5, "ptok": 3115, "gtok": 243}
+{"id": "2hop__620480_79175", "answerable": false, "pred": "unanswerable", "retrieved": [11, 12, 35, 42, 51, 61, 71, 73, 92], "calls": 5, "ptok": 3129, "gtok": 250}
+{"id": "2hop__623499_83050", "answerable": true, "pred": "1980s", "retrieved": [16, 25, 27, 44, 47, 49, 60, 66, 68, 71, 88, 92, 94], "calls": 8, "ptok": 4486, "gtok": 392}
+{"id": "2hop__623499_83050", "answerable": false, "pred": "unanswerable", "retrieved": [15, 27, 50, 55, 62, 65, 68, 74, 80, 83, 97], "calls": 4, "ptok": 1816, "gtok": 225}
+{"id": "2hop__628467_84477", "answerable": true, "pred": "unanswerable", "retrieved": [8, 20, 41, 43, 45, 64, 66, 70], "calls": 2, "ptok": 821, "gtok": 80}
+{"id": "2hop__628467_84477", "answerable": false, "pred": "unanswerable", "retrieved": [12, 41, 63, 64, 88, 89], "calls": 5, "ptok": 3041, "gtok": 271}
+{"id": "2hop__633115_373394", "answerable": true, "pred": "Jefferson", "retrieved": [6, 9, 57, 83, 84, 87, 95], "calls": 6, "ptok": 2666, "gtok": 258}
+{"id": "2hop__633115_373394", "answerable": false, "pred": "unanswerable", "retrieved": [11, 23, 33, 65, 68, 90, 96], "calls": 5, "ptok": 2094, "gtok": 205}
+{"id": "2hop__635362_81010", "answerable": true, "pred": "August 29, 1778", "retrieved": [0, 3, 7, 20, 43, 55, 68, 76, 81, 96], "calls": 6, "ptok": 2714, "gtok": 285}
+{"id": "2hop__635362_81010", "answerable": false, "pred": "unanswerable", "retrieved": [6, 7, 14, 15, 34, 35, 39, 40, 47, 86, 92], "calls": 3, "ptok": 1563, "gtok": 172}
+{"id": "2hop__637577_909", "answerable": true, "pred": "unanswerable", "retrieved": [5, 6, 12, 21, 30, 35, 37, 43, 62, 63, 90, 97], "calls": 3, "ptok": 1893, "gtok": 286}
+{"id": "2hop__637577_909", "answerable": false, "pred": "unanswerable", "retrieved": [18, 30, 45, 63, 71, 73, 87, 92, 93, 96, 97], "calls": 4, "ptok": 2626, "gtok": 427}
+{"id": "2hop__64591_24792", "answerable": true, "pred": "unanswerable", "retrieved": [18, 47, 68, 70, 71, 75, 88, 89], "calls": 2, "ptok": 1137, "gtok": 135}
+{"id": "2hop__64591_24792", "answerable": false, "pred": "unanswerable", "retrieved": [24, 25, 37, 43, 48, 52, 69, 93], "calls": 2, "ptok": 1044, "gtok": 125}
+{"id": "2hop__659397_126539", "answerable": true, "pred": "unanswerable", "retrieved": [7, 21, 26, 57, 63, 64, 76, 98], "calls": 2, "ptok": 1074, "gtok": 57}
+{"id": "2hop__659397_126539", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 9, 12, 29, 55, 59, 65, 93], "calls": 3, "ptok": 1230, "gtok": 242}
+{"id": "2hop__666748_36741", "answerable": true, "pred": "Dorgon", "retrieved": [1, 25, 26, 50, 59, 66, 79, 87, 93, 99], "calls": 7, "ptok": 4039, "gtok": 406}
+{"id": "2hop__666748_36741", "answerable": false, "pred": "unanswerable", "retrieved": [4, 15, 18, 19, 21, 22, 26, 27, 51, 74, 81, 92], "calls": 8, "ptok": 4470, "gtok": 553}
+{"id": "2hop__67755_76249", "answerable": true, "pred": "unanswerable", "retrieved": [0, 41, 54, 55, 57, 59, 67, 75, 93], "calls": 5, "ptok": 4858, "gtok": 586}
+{"id": "2hop__67755_76249", "answerable": false, "pred": "2017", "retrieved": [15, 26, 42, 47, 65, 87], "calls": 9, "ptok": 7530, "gtok": 728}
+{"id": "2hop__68083_86951", "answerable": true, "pred": "unanswerable", "retrieved": [2, 28, 29, 33, 88, 92], "calls": 4, "ptok": 3040, "gtok": 164}
+{"id": "2hop__68083_86951", "answerable": false, "pred": "unanswerable", "retrieved": [28, 39, 42, 44, 62, 89], "calls": 5, "ptok": 4213, "gtok": 251}
+{"id": "2hop__684039_759679", "answerable": true, "pred": "unanswerable", "retrieved": [6, 24, 26, 39, 42, 46, 66], "calls": 5, "ptok": 2715, "gtok": 193}
+{"id": "2hop__684039_759679", "answerable": false, "pred": "unanswerable", "retrieved": [2, 10, 51, 61, 72, 77, 90, 95], "calls": 2, "ptok": 816, "gtok": 58}
+{"id": "2hop__684328_777968", "answerable": true, "pred": "Kapan", "retrieved": [1, 3, 22, 42, 54], "calls": 6, "ptok": 2836, "gtok": 255}
+{"id": "2hop__684328_777968", "answerable": false, "pred": "unanswerable", "retrieved": [3, 27, 55, 61, 62, 83, 84, 91], "calls": 2, "ptok": 850, "gtok": 59}
+{"id": "2hop__685087_159937", "answerable": true, "pred": "KVLY-TV mast", "retrieved": [27, 30, 42, 46, 70, 92, 98], "calls": 4, "ptok": 1848, "gtok": 158}
+{"id": "2hop__685087_159937", "answerable": false, "pred": "Millau Viaduct", "retrieved": [0, 20, 36, 57, 58, 63, 81], "calls": 4, "ptok": 2008, "gtok": 211}
+{"id": "2hop__685559_618308", "answerable": true, "pred": "New Jersey", "retrieved": [9, 24, 26, 37, 66, 68, 87, 90], "calls": 5, "ptok": 1510, "gtok": 196}
+{"id": "2hop__685559_618308", "answerable": false, "pred": "unanswerable", "retrieved": [9, 31, 44, 62, 79], "calls": 5, "ptok": 1755, "gtok": 161}
+{"id": "2hop__68999_11142", "answerable": true, "pred": "unanswerable", "retrieved": [4, 10, 26, 27, 38, 59, 60, 70, 77, 83, 90], "calls": 5, "ptok": 3998, "gtok": 246}
+{"id": "2hop__68999_11142", "answerable": false, "pred": "unanswerable", "retrieved": [8, 10, 24, 44, 57, 58, 80, 84, 88, 97], "calls": 4, "ptok": 2081, "gtok": 124}
+{"id": "2hop__70082_2578", "answerable": true, "pred": "melody and chord progression", "retrieved": [7, 13, 17, 26, 34, 36, 49, 60, 77, 85, 89], "calls": 6, "ptok": 3718, "gtok": 345}
+{"id": "2hop__70082_2578", "answerable": false, "pred": "unanswerable", "retrieved": [0, 10, 17, 30, 56, 66, 80, 82, 84, 89], "calls": 3, "ptok": 1811, "gtok": 179}
+{"id": "2hop__72949_29454", "answerable": true, "pred": "unanswerable", "retrieved": [14, 33, 60, 76, 89, 95], "calls": 4, "ptok": 2065, "gtok": 163}
+{"id": "2hop__72949_29454", "answerable": false, "pred": "unanswerable", "retrieved": [13, 16, 17, 20, 27, 69], "calls": 4, "ptok": 2168, "gtok": 162}
+{"id": "2hop__72949_62561", "answerable": true, "pred": "unanswerable", "retrieved": [5, 16, 31, 35, 71], "calls": 6, "ptok": 2291, "gtok": 379}
+{"id": "2hop__72949_62561", "answerable": false, "pred": "unanswerable", "retrieved": [14, 19, 38, 87, 88], "calls": 5, "ptok": 2074, "gtok": 276}
+{"id": "2hop__733204_26382", "answerable": true, "pred": "5th", "retrieved": [6, 20, 23, 25, 27, 32, 34, 46, 47, 64, 68], "calls": 7, "ptok": 4686, "gtok": 522}
+{"id": "2hop__733204_26382", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 8, 13, 19, 21, 26, 32, 33, 35, 38, 39, 64, 68, 77], "calls": 5, "ptok": 2750, "gtok": 414}
+{"id": "2hop__739209_119986", "answerable": true, "pred": "2012", "retrieved": [3, 5, 31, 45, 75, 78, 81, 87, 99], "calls": 5, "ptok": 2670, "gtok": 305}
+{"id": "2hop__739209_119986", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 11, 18, 24, 25, 34, 37, 71, 94], "calls": 2, "ptok": 742, "gtok": 139}
+{"id": "2hop__73940_56195", "answerable": true, "pred": "unanswerable", "retrieved": [14, 30, 35, 40, 43, 73, 87, 95], "calls": 5, "ptok": 3062, "gtok": 242}
+{"id": "2hop__73940_56195", "answerable": false, "pred": "France", "retrieved": [0, 1, 2, 15, 25, 35, 40, 44, 59, 70, 73], "calls": 4, "ptok": 2400, "gtok": 134}
+{"id": "2hop__74152_25018", "answerable": true, "pred": "more intense", "retrieved": [8, 46, 47, 59, 77, 82, 85], "calls": 5, "ptok": 2633, "gtok": 273}
+{"id": "2hop__74152_25018", "answerable": false, "pred": "unanswerable", "retrieved": [10, 13, 16, 17, 18, 44, 45, 53, 84, 85], "calls": 2, "ptok": 866, "gtok": 124}
+{"id": "2hop__743064_85890", "answerable": true, "pred": "unanswerable", "retrieved": [2, 4, 24, 76, 82, 86, 93], "calls": 5, "ptok": 2244, "gtok": 281}
+{"id": "2hop__743064_85890", "answerable": false, "pred": "unanswerable", "retrieved": [2, 12, 13, 17, 22, 69, 76, 97], "calls": 2, "ptok": 784, "gtok": 61}
+{"id": "2hop__747952_75878", "answerable": true, "pred": "The Number of the Beast", "retrieved": [0, 1, 27, 43, 47, 58, 95], "calls": 5, "ptok": 3460, "gtok": 262}
+{"id": "2hop__747952_75878", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 16, 38, 39, 62, 70, 76, 97], "calls": 2, "ptok": 1032, "gtok": 104}
+{"id": "2hop__772944_47314", "answerable": true, "pred": "Tim McGraw", "retrieved": [1, 12, 23, 31, 37, 38, 65], "calls": 5, "ptok": 2309, "gtok": 175}
+{"id": "2hop__772944_47314", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 6, 10, 12, 15, 24, 71, 84], "calls": 2, "ptok": 832, "gtok": 93}
+{"id": "2hop__778900_37261", "answerable": true, "pred": "unanswerable", "retrieved": [6, 15, 32, 51, 69, 78, 88], "calls": 6, "ptok": 3731, "gtok": 502}
+{"id": "2hop__778900_37261", "answerable": false, "pred": "unanswerable", "retrieved": [6, 30, 49, 52, 58, 61, 87], "calls": 5, "ptok": 3005, "gtok": 330}
+{"id": "2hop__778900_37927", "answerable": true, "pred": "second-largest city", "retrieved": [8, 36, 42, 74, 87, 98], "calls": 5, "ptok": 2912, "gtok": 358}
+{"id": "2hop__778900_37927", "answerable": false, "pred": "unanswerable", "retrieved": [20, 40, 46, 47, 56, 58, 99], "calls": 6, "ptok": 3713, "gtok": 486}
+{"id": "2hop__791983_84477", "answerable": true, "pred": "1934", "retrieved": [4, 24, 26, 52, 64, 76, 84], "calls": 5, "ptok": 2201, "gtok": 262}
+{"id": "2hop__791983_84477", "answerable": false, "pred": "unanswerable", "retrieved": [6, 11, 14, 36, 45, 47, 89, 96], "calls": 5, "ptok": 2121, "gtok": 241}
+{"id": "2hop__792779_42548", "answerable": true, "pred": "2009", "retrieved": [22, 44, 50, 59, 78], "calls": 5, "ptok": 4494, "gtok": 186}
+{"id": "2hop__792779_42548", "answerable": false, "pred": "unanswerable", "retrieved": [1, 8, 13, 46, 69, 91, 97], "calls": 3, "ptok": 999, "gtok": 183}
+{"id": "2hop__797666_558469", "answerable": true, "pred": "unanswerable", "retrieved": [1, 12, 21, 47, 53, 54, 70, 82, 85, 89], "calls": 5, "ptok": 3129, "gtok": 289}
+{"id": "2hop__797666_558469", "answerable": false, "pred": "unanswerable", "retrieved": [8, 28, 42, 50, 55, 57, 58, 69, 71, 99], "calls": 4, "ptok": 2390, "gtok": 228}
+{"id": "2hop__804809_47824", "answerable": true, "pred": "Istanbul", "retrieved": [4, 23, 43, 45, 61, 67, 77, 88, 94], "calls": 6, "ptok": 3819, "gtok": 439}
+{"id": "2hop__804809_47824", "answerable": false, "pred": "unanswerable", "retrieved": [16, 21, 23, 44, 51, 77, 84], "calls": 2, "ptok": 994, "gtok": 162}
+{"id": "2hop__805108_406192", "answerable": true, "pred": "New Haven County", "retrieved": [10, 11, 44, 71, 86, 93], "calls": 5, "ptok": 2021, "gtok": 215}
+{"id": "2hop__805108_406192", "answerable": false, "pred": "Franklin", "retrieved": [0, 1, 4, 17, 43, 65, 93], "calls": 4, "ptok": 1163, "gtok": 139}
+{"id": "2hop__812789_55566", "answerable": true, "pred": "unanswerable", "retrieved": [8, 19, 34, 56, 60, 68, 71, 93], "calls": 3, "ptok": 1160, "gtok": 196}
+{"id": "2hop__812789_55566", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 6, 19, 30, 40, 44, 51, 90, 97], "calls": 3, "ptok": 1229, "gtok": 186}
+{"id": "2hop__816536_90697", "answerable": true, "pred": "unanswerable", "retrieved": [37, 44, 46, 56, 58, 60, 90], "calls": 4, "ptok": 1319, "gtok": 148}
+{"id": "2hop__816536_90697", "answerable": false, "pred": "unanswerable", "retrieved": [4, 11, 25, 41, 43, 47, 68, 85], "calls": 2, "ptok": 807, "gtok": 66}
+{"id": "2hop__820625_75671", "answerable": true, "pred": "Rev. Philip Rahming", "retrieved": [7, 17, 34, 36, 43, 77, 92, 97], "calls": 6, "ptok": 2726, "gtok": 295}
+{"id": "2hop__820625_75671", "answerable": false, "pred": "unanswerable", "retrieved": [7, 9, 13, 19, 50, 51, 60, 76], "calls": 5, "ptok": 2138, "gtok": 230}
+{"id": "2hop__824753_55257", "answerable": true, "pred": "No team played in World Series last year as Marisnick was with Houston Astros.", "retrieved": [0, 5, 17, 23], "calls": 3, "ptok": 1171, "gtok": 98}
+{"id": "2hop__824753_55257", "answerable": false, "pred": "Philadelphia Phillies", "retrieved": [36, 40, 47, 89], "calls": 3, "ptok": 1783, "gtok": 50}
+{"id": "2hop__827128_88123", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 3, 17, 24, 32, 46, 63, 70, 81, 87, 93, 99], "calls": 4, "ptok": 1632, "gtok": 313}
+{"id": "2hop__827128_88123", "answerable": false, "pred": "unanswerable", "retrieved": [0, 7, 12, 31, 43, 70, 71, 74, 77, 92, 96], "calls": 4, "ptok": 2275, "gtok": 277}
+{"id": "2hop__840603_126711", "answerable": true, "pred": "1985", "retrieved": [4, 29, 42, 57, 77, 85, 90], "calls": 4, "ptok": 1850, "gtok": 138}
+{"id": "2hop__840603_126711", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 21, 37, 47, 62, 64, 72, 82], "calls": 2, "ptok": 1043, "gtok": 92}
+{"id": "2hop__843217_160798", "answerable": true, "pred": "Sir Michael Ogio", "retrieved": [1, 11, 20, 28, 72, 87, 91], "calls": 4, "ptok": 1357, "gtok": 190}
+{"id": "2hop__843217_160798", "answerable": false, "pred": "unanswerable", "retrieved": [0, 31, 40, 41, 42, 56, 67, 85], "calls": 2, "ptok": 795, "gtok": 62}
+{"id": "2hop__850079_160798", "answerable": true, "pred": "Sir Michael Ogio", "retrieved": [10, 28, 30, 32, 53, 67, 76, 79, 88], "calls": 7, "ptok": 3208, "gtok": 299}
+{"id": "2hop__850079_160798", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 3, 42, 43, 55, 56, 61, 79, 81, 91, 94], "calls": 7, "ptok": 2538, "gtok": 396}
+{"id": "2hop__850946_46077", "answerable": true, "pred": "Saint Petersburg", "retrieved": [0, 33, 45, 54, 62, 78, 88], "calls": 6, "ptok": 2436, "gtok": 282}
+{"id": "2hop__850946_46077", "answerable": false, "pred": "unanswerable", "retrieved": [6, 7, 13, 36, 51, 54, 65, 76, 81, 87, 97], "calls": 3, "ptok": 1275, "gtok": 141}
+{"id": "2hop__851754_135045", "answerable": true, "pred": "Janet Ellis", "retrieved": [22, 44, 61, 63, 74, 77, 89], "calls": 4, "ptok": 2005, "gtok": 188}
+{"id": "2hop__851754_135045", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 8, 12, 54, 64, 69, 81, 86], "calls": 2, "ptok": 1148, "gtok": 110}
+{"id": "2hop__852030_80728", "answerable": true, "pred": "unanswerable", "retrieved": [4, 12, 30, 63, 69, 97], "calls": 5, "ptok": 1862, "gtok": 234}
+{"id": "2hop__852030_80728", "answerable": false, "pred": "unanswerable", "retrieved": [1, 3, 11, 28, 55, 76], "calls": 5, "ptok": 1764, "gtok": 237}
+{"id": "2hop__8809_8607", "answerable": true, "pred": "Portsmouth", "retrieved": [12, 20, 37, 38, 54, 61, 84], "calls": 5, "ptok": 2592, "gtok": 231}
+{"id": "2hop__8809_8607", "answerable": false, "pred": "Hampton Roads", "retrieved": [0, 1, 3, 14, 60, 63, 86], "calls": 4, "ptok": 1693, "gtok": 178}
+{"id": "2hop__90325_159363", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 18, 32, 42, 47, 60, 86], "calls": 6, "ptok": 5716, "gtok": 576}
+{"id": "2hop__90325_159363", "answerable": false, "pred": "unanswerable", "retrieved": [20, 28, 33, 45, 54, 60, 93, 96], "calls": 2, "ptok": 1043, "gtok": 70}
+{"id": "2hop__9129_91206", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 7, 40, 44, 46, 47, 52, 92], "calls": 2, "ptok": 929, "gtok": 84}
+{"id": "2hop__9129_91206", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 13, 23, 31, 35, 46, 75, 79, 81], "calls": 3, "ptok": 1503, "gtok": 136}
+{"id": "2hop__91724_607800", "answerable": true, "pred": "unanswerable", "retrieved": [14, 28, 48, 64, 66, 81, 87, 94], "calls": 2, "ptok": 964, "gtok": 149}
+{"id": "2hop__91724_607800", "answerable": false, "pred": "unanswerable", "retrieved": [4, 11, 17, 24, 28, 35, 37, 39, 43, 45, 47, 84, 92, 96], "calls": 9, "ptok": 7067, "gtok": 707}
+{"id": "2hop__92405_607800", "answerable": true, "pred": "Kansas", "retrieved": [9, 16, 30, 32, 44, 46, 50, 57, 59, 87, 94], "calls": 8, "ptok": 4966, "gtok": 490}
+{"id": "2hop__92405_607800", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 8, 9, 10, 34, 40, 55, 57, 74, 77, 85], "calls": 5, "ptok": 2732, "gtok": 305}
+{"id": "3hop1__10725_695397_50211", "answerable": true, "pred": "UK", "retrieved": [8, 23, 24, 32, 35, 36, 47, 75, 77, 78, 97], "calls": 6, "ptok": 3317, "gtok": 316}
+{"id": "3hop1__10725_695397_50211", "answerable": false, "pred": "20%", "retrieved": [1, 2, 39, 46, 55, 64, 74, 82, 86, 95], "calls": 5, "ptok": 2360, "gtok": 248}
+{"id": "3hop1__107322_77757_753032", "answerable": true, "pred": "unanswerable", "retrieved": [0, 6, 15, 22, 25, 27, 31, 38, 39, 56, 74, 78, 87, 94], "calls": 3, "ptok": 1516, "gtok": 213}
+{"id": "3hop1__107322_77757_753032", "answerable": false, "pred": "unanswerable", "retrieved": [6, 22, 36, 40, 52, 69, 76, 78, 87, 96, 99], "calls": 3, "ptok": 1784, "gtok": 164}
+{"id": "3hop1__107322_799_85088", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 26, 40, 42, 52, 63, 68, 82, 87, 96], "calls": 3, "ptok": 2205, "gtok": 248}
+{"id": "3hop1__107322_799_85088", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 15, 16, 17, 22, 23, 41, 42, 74, 79, 92], "calls": 4, "ptok": 2856, "gtok": 286}
+{"id": "3hop1__108181_144910_3684", "answerable": true, "pred": "unanswerable", "retrieved": [1, 4, 11, 16, 26, 28, 33, 47, 55, 61, 72, 84, 94], "calls": 3, "ptok": 1715, "gtok": 188}
+{"id": "3hop1__108181_144910_3684", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 28, 36, 38, 64, 74, 76, 85], "calls": 3, "ptok": 2226, "gtok": 162}
+{"id": "3hop1__108629_217516_76921", "answerable": true, "pred": "unanswerable", "retrieved": [0, 14, 20, 39, 41, 61, 70, 83], "calls": 2, "ptok": 941, "gtok": 146}
+{"id": "3hop1__108629_217516_76921", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 12, 14, 58, 64, 68, 91], "calls": 2, "ptok": 843, "gtok": 124}
+{"id": "3hop1__108791_217516_76921", "answerable": true, "pred": "unanswerable", "retrieved": [0, 7, 9, 14, 36, 38, 87], "calls": 2, "ptok": 861, "gtok": 119}
+{"id": "3hop1__108791_217516_76921", "answerable": false, "pred": "unanswerable", "retrieved": [9, 22, 47, 65, 67, 90, 93], "calls": 2, "ptok": 863, "gtok": 119}
+{"id": "3hop1__121331_164954_75527", "answerable": true, "pred": "unanswerable", "retrieved": [20, 24, 32, 54, 63, 79], "calls": 6, "ptok": 3126, "gtok": 339}
+{"id": "3hop1__121331_164954_75527", "answerable": false, "pred": "unanswerable", "retrieved": [31, 45, 46, 57, 58, 65, 94], "calls": 2, "ptok": 924, "gtok": 177}
+{"id": "3hop1__125874_618888_221665", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 4, 14, 21, 29, 40, 52, 53, 61, 68, 78, 83, 84, 94, 97], "calls": 5, "ptok": 2644, "gtok": 352}
+{"id": "3hop1__125874_618888_221665", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 3, 23, 24, 40, 50, 54, 63, 74, 76, 89], "calls": 4, "ptok": 1877, "gtok": 297}
+{"id": "3hop1__129307_85073_74809", "answerable": true, "pred": "unanswerable", "retrieved": [23, 25, 37, 38, 53, 85, 87], "calls": 4, "ptok": 1605, "gtok": 174}
+{"id": "3hop1__129307_85073_74809", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 5, 41, 57, 64, 65, 78, 90], "calls": 3, "ptok": 1654, "gtok": 194}
+{"id": "3hop1__130320_548096_527472", "answerable": true, "pred": "Lewis Range", "retrieved": [17, 24, 45, 62, 72], "calls": 6, "ptok": 2027, "gtok": 249}
+{"id": "3hop1__130320_548096_527472", "answerable": false, "pred": "Lewis Range", "retrieved": [13, 38, 42, 60, 72, 76, 90], "calls": 4, "ptok": 1439, "gtok": 138}
+{"id": "3hop1__131450_587553_527472", "answerable": true, "pred": "Lewis Range", "retrieved": [1, 16, 31, 44, 52, 63, 64, 70, 80], "calls": 9, "ptok": 4148, "gtok": 462}
+{"id": "3hop1__131450_587553_527472", "answerable": false, "pred": "unanswerable", "retrieved": [2, 5, 7, 15, 31, 32, 34, 43, 53, 56, 58, 59, 66, 96, 99], "calls": 8, "ptok": 4217, "gtok": 372}
+{"id": "3hop1__145491_5960_52356", "answerable": true, "pred": "1994", "retrieved": [3, 20, 23, 26, 33, 44, 58, 77, 78, 86], "calls": 6, "ptok": 2637, "gtok": 411}
+{"id": "3hop1__145491_5960_52356", "answerable": false, "pred": "unanswerable", "retrieved": [2, 5, 8, 57, 61, 67, 70, 74, 80, 89], "calls": 2, "ptok": 825, "gtok": 124}
+{"id": "3hop1__157468_500985_207465", "answerable": true, "pred": "unanswerable", "retrieved": [59, 70, 74, 86, 89, 91], "calls": 5, "ptok": 2443, "gtok": 253}
+{"id": "3hop1__157468_500985_207465", "answerable": false, "pred": "unanswerable", "retrieved": [17, 19, 23, 53, 54, 80, 87], "calls": 5, "ptok": 1849, "gtok": 266}
+{"id": "3hop1__157704_833580_61459", "answerable": true, "pred": "3 May 1915", "retrieved": [0, 3, 29, 40, 42, 43, 60, 69, 72, 86, 91], "calls": 9, "ptok": 4498, "gtok": 460}
+{"id": "3hop1__157704_833580_61459", "answerable": false, "pred": "unanswerable", "retrieved": [9, 34, 35, 41, 43, 56, 74, 75, 82, 88, 92, 99], "calls": 5, "ptok": 2225, "gtok": 305}
+{"id": "3hop1__157791_1887_88077", "answerable": true, "pred": "unanswerable", "retrieved": [1, 4, 6, 14, 24, 40, 41, 69, 72, 90, 96], "calls": 7, "ptok": 3935, "gtok": 359}
+{"id": "3hop1__157791_1887_88077", "answerable": false, "pred": "New York", "retrieved": [2, 18, 31, 38, 39, 40, 63, 67, 68, 72, 85], "calls": 6, "ptok": 3424, "gtok": 365}
+{"id": "3hop1__157791_56750_44492", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 17, 24, 41, 45, 69, 73], "calls": 2, "ptok": 931, "gtok": 127}
+{"id": "3hop1__157791_56750_44492", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 10, 12, 14, 23, 29, 78, 84], "calls": 2, "ptok": 792, "gtok": 127}
+{"id": "3hop1__158678_48408_37038", "answerable": true, "pred": "unanswerable", "retrieved": [3, 9, 13, 15, 18, 25, 73, 86, 90, 97], "calls": 2, "ptok": 903, "gtok": 157}
+{"id": "3hop1__158678_48408_37038", "answerable": false, "pred": "unanswerable", "retrieved": [19, 21, 26, 39, 46, 63, 68, 75, 83, 93], "calls": 2, "ptok": 1059, "gtok": 153}
+{"id": "3hop1__158834_84298_53741", "answerable": true, "pred": "unanswerable", "retrieved": [9, 22, 26, 40, 44, 69, 80, 88, 93, 99], "calls": 2, "ptok": 1190, "gtok": 123}
+{"id": "3hop1__158834_84298_53741", "answerable": false, "pred": "unanswerable", "retrieved": [14, 43, 46, 47, 59, 79, 89, 96], "calls": 3, "ptok": 1920, "gtok": 250}
+{"id": "3hop1__159600_48408_37038", "answerable": true, "pred": "unanswerable", "retrieved": [0, 21, 32, 37, 46, 72, 89, 91, 92], "calls": 3, "ptok": 1429, "gtok": 239}
+{"id": "3hop1__159600_48408_37038", "answerable": false, "pred": "unanswerable", "retrieved": [35, 53, 59, 64, 66, 79, 80, 89], "calls": 2, "ptok": 1159, "gtok": 130}
+{"id": "3hop1__161632_466282_70752", "answerable": true, "pred": "Arlanda", "retrieved": [0, 7, 16, 18, 26, 40, 46, 47, 64, 75, 79], "calls": 8, "ptok": 5033, "gtok": 445}
+{"id": "3hop1__161632_466282_70752", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 6, 7, 8, 11, 21, 30, 45, 68, 81, 83], "calls": 4, "ptok": 2573, "gtok": 323}
+{"id": "3hop1__161946_29217_759627", "answerable": true, "pred": "unanswerable", "retrieved": [4, 16, 18, 34, 40, 46, 50, 63, 71, 84, 97], "calls": 4, "ptok": 2774, "gtok": 141}
+{"id": "3hop1__161946_29217_759627", "answerable": false, "pred": "unanswerable", "retrieved": [11, 17, 58, 86, 93, 95, 96], "calls": 5, "ptok": 2759, "gtok": 182}
+{"id": "3hop1__162325_11248_3752", "answerable": true, "pred": "April 17, 2008", "retrieved": [20, 28, 43, 47, 50, 68, 79, 88, 93, 99], "calls": 5, "ptok": 3841, "gtok": 305}
+{"id": "3hop1__162325_11248_3752", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 19, 58, 64, 72, 89], "calls": 3, "ptok": 1178, "gtok": 193}
+{"id": "3hop1__205937_144938_29562", "answerable": true, "pred": "unanswerable", "retrieved": [6, 29, 31, 39, 42, 50, 61, 62, 80], "calls": 2, "ptok": 993, "gtok": 112}
+{"id": "3hop1__205937_144938_29562", "answerable": false, "pred": "unanswerable", "retrieved": [4, 12, 23, 32, 38, 64, 72, 86, 93], "calls": 2, "ptok": 707, "gtok": 112}
+{"id": "3hop1__22952_69948_617898", "answerable": true, "pred": "None", "retrieved": [7, 19, 36, 40, 47, 56, 61, 75, 85, 88, 89], "calls": 7, "ptok": 4149, "gtok": 639}
+{"id": "3hop1__22952_69948_617898", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 11, 24, 46, 49, 69, 85], "calls": 2, "ptok": 889, "gtok": 176}
+{"id": "3hop1__231584_498071_60108", "answerable": true, "pred": "unanswerable", "retrieved": [14, 30, 33, 71, 74, 81, 98], "calls": 7, "ptok": 3285, "gtok": 359}
+{"id": "3hop1__231584_498071_60108", "answerable": false, "pred": "unanswerable", "retrieved": [12, 14, 17, 31, 37, 49, 55, 79], "calls": 7, "ptok": 3564, "gtok": 357}
+{"id": "3hop1__26118_522892_63191", "answerable": true, "pred": "May 1, 2010", "retrieved": [2, 6, 22, 32, 37, 52, 95, 96, 99], "calls": 6, "ptok": 3742, "gtok": 295}
+{"id": "3hop1__26118_522892_63191", "answerable": false, "pred": "unanswerable", "retrieved": [5, 6, 17, 20, 47, 51, 59, 68, 87], "calls": 6, "ptok": 3080, "gtok": 307}
+{"id": "3hop1__272409_176452_40239", "answerable": true, "pred": "unanswerable", "retrieved": [1, 10, 15, 57, 63, 84, 87], "calls": 5, "ptok": 2212, "gtok": 274}
+{"id": "3hop1__272409_176452_40239", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 27, 29, 37, 46, 51, 62, 96], "calls": 2, "ptok": 868, "gtok": 95}
+{"id": "3hop1__275459_229859_5303", "answerable": true, "pred": "RCA Records", "retrieved": [22, 29, 34, 55, 59, 63, 72], "calls": 5, "ptok": 2197, "gtok": 201}
+{"id": "3hop1__275459_229859_5303", "answerable": false, "pred": "unanswerable", "retrieved": [8, 13, 25, 35, 69, 73, 88], "calls": 5, "ptok": 2337, "gtok": 198}
+{"id": "3hop1__289_439667_40232", "answerable": true, "pred": "Bærum", "retrieved": [0, 18, 29, 30, 36, 48, 61, 74, 89, 94], "calls": 7, "ptok": 4376, "gtok": 442}
+{"id": "3hop1__289_439667_40232", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 20, 55, 58, 67, 75, 82, 83, 93, 99], "calls": 7, "ptok": 7052, "gtok": 314}
+{"id": "3hop1__29335_30907_130836", "answerable": true, "pred": "unanswerable", "retrieved": [7, 9, 25, 27, 29, 32, 37, 55, 67, 74, 75, 81, 88, 91], "calls": 6, "ptok": 4076, "gtok": 379}
+{"id": "3hop1__29335_30907_130836", "answerable": false, "pred": "unanswerable", "retrieved": [6, 38, 45, 48, 51, 53, 54, 56, 57, 58, 63, 70, 72, 90], "calls": 6, "ptok": 4337, "gtok": 433}
+{"id": "3hop1__327415_777020_24607", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 12, 39, 43, 46, 55, 56, 70, 71, 75, 77, 78, 97], "calls": 4, "ptok": 2421, "gtok": 282}
+{"id": "3hop1__327415_777020_24607", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 17, 18, 27, 38, 42, 65, 66, 68, 75, 82, 86, 96], "calls": 5, "ptok": 3357, "gtok": 286}
+{"id": "3hop1__368999_4658_63911", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 8, 11, 15, 28, 31, 60, 72, 83, 94], "calls": 4, "ptok": 2336, "gtok": 188}
+{"id": "3hop1__368999_4658_63911", "answerable": false, "pred": "unanswerable", "retrieved": [9, 13, 15, 33, 36, 45, 76, 90], "calls": 2, "ptok": 1058, "gtok": 132}
+{"id": "3hop1__37149_52584_61968", "answerable": true, "pred": "332 BC", "retrieved": [11, 17, 21, 28, 58, 66, 88, 95], "calls": 5, "ptok": 3334, "gtok": 236}
+{"id": "3hop1__37149_52584_61968", "answerable": false, "pred": "525 BC", "retrieved": [26, 32, 44, 52, 54, 65, 66], "calls": 4, "ptok": 2202, "gtok": 168}
+{"id": "3hop1__374907_183029_831331", "answerable": true, "pred": "Clermont County", "retrieved": [3, 13, 56, 70, 72], "calls": 6, "ptok": 2218, "gtok": 364}
+{"id": "3hop1__374907_183029_831331", "answerable": false, "pred": "unanswerable", "retrieved": [2, 20, 38, 44, 47, 58, 71, 93], "calls": 2, "ptok": 790, "gtok": 121}
+{"id": "3hop1__37727_37586_81010", "answerable": true, "pred": "1638", "retrieved": [5, 21, 27, 33, 39, 40, 42, 59, 82], "calls": 6, "ptok": 3396, "gtok": 364}
+{"id": "3hop1__37727_37586_81010", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 3, 8, 27, 36, 42, 44, 64], "calls": 4, "ptok": 2500, "gtok": 232}
+{"id": "3hop1__400851_797479_81829", "answerable": true, "pred": "98", "retrieved": [28, 31, 43, 47, 67, 73, 83, 86, 88, 89, 90], "calls": 6, "ptok": 3600, "gtok": 258}
+{"id": "3hop1__400851_797479_81829", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 10, 18, 44, 51, 52, 70, 77], "calls": 2, "ptok": 867, "gtok": 122}
+{"id": "3hop1__425452_780678_366897", "answerable": true, "pred": "unanswerable", "retrieved": [6, 30, 52, 64, 66, 89, 97, 98], "calls": 3, "ptok": 1576, "gtok": 209}
+{"id": "3hop1__425452_780678_366897", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 3, 16, 25, 47, 73, 80, 84], "calls": 3, "ptok": 1034, "gtok": 167}
+{"id": "3hop1__434518_136629_55288", "answerable": true, "pred": "16 September 1941", "retrieved": [6, 9, 41, 42, 50, 59, 64, 67], "calls": 5, "ptok": 2613, "gtok": 364}
+{"id": "3hop1__434518_136629_55288", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 24, 33, 34, 47, 50, 56, 77, 83, 86], "calls": 4, "ptok": 2414, "gtok": 187}
+{"id": "3hop1__451052_780678_366897", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 16, 29, 50, 54, 60, 82, 91], "calls": 3, "ptok": 1064, "gtok": 205}
+{"id": "3hop1__451052_780678_366897", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 12, 16, 29, 34, 38, 44, 54, 55, 56, 82, 94, 95], "calls": 6, "ptok": 3230, "gtok": 265}
+{"id": "3hop1__465348_750612_131877", "answerable": true, "pred": "Boston Harbor", "retrieved": [14, 26, 32, 72, 84, 90, 94], "calls": 5, "ptok": 2602, "gtok": 341}
+{"id": "3hop1__465348_750612_131877", "answerable": false, "pred": "unanswerable", "retrieved": [3, 5, 31, 58, 72, 87, 94], "calls": 5, "ptok": 2178, "gtok": 243}
+{"id": "3hop1__467932_852454_26118", "answerable": true, "pred": "unanswerable", "retrieved": [0, 6, 7, 13, 19, 20, 27, 56, 92, 95, 98], "calls": 4, "ptok": 1665, "gtok": 202}
+{"id": "3hop1__467932_852454_26118", "answerable": false, "pred": "unanswerable", "retrieved": [0, 4, 21, 25, 36, 41, 53, 58, 60, 68, 73, 79, 85], "calls": 7, "ptok": 4191, "gtok": 309}
+{"id": "3hop1__475407_84467_63942", "answerable": true, "pred": "Show Me State", "retrieved": [20, 22, 32, 40, 47, 53, 99], "calls": 5, "ptok": 2854, "gtok": 336}
+{"id": "3hop1__475407_84467_63942", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 3, 16, 23, 43, 60, 75, 85, 88, 93], "calls": 3, "ptok": 1316, "gtok": 244}
+{"id": "3hop1__48727_58005_126090", "answerable": true, "pred": "unanswerable", "retrieved": [1, 11, 18, 21, 27, 31, 39, 62, 75, 79, 87, 89, 90, 94], "calls": 7, "ptok": 5123, "gtok": 367}
+{"id": "3hop1__48727_58005_126090", "answerable": false, "pred": "unanswerable", "retrieved": [0, 5, 10, 12, 21, 44, 48, 49, 59, 60, 86, 89], "calls": 3, "ptok": 1602, "gtok": 230}
+{"id": "3hop1__4880_656113_40239", "answerable": true, "pred": "unanswerable", "retrieved": [15, 17, 29, 39, 75, 94], "calls": 6, "ptok": 2903, "gtok": 376}
+{"id": "3hop1__4880_656113_40239", "answerable": false, "pred": "unanswerable", "retrieved": [6, 17, 26, 55, 63, 67, 72, 89, 90], "calls": 3, "ptok": 1620, "gtok": 214}
+{"id": "3hop1__518624_66618_440465", "answerable": true, "pred": "Governor", "retrieved": [11, 18, 26, 34, 35, 53, 59, 74, 78, 93], "calls": 5, "ptok": 2841, "gtok": 215}
+{"id": "3hop1__518624_66618_440465", "answerable": false, "pred": "unanswerable", "retrieved": [0, 2, 15, 25, 65, 67, 73, 77, 79, 80, 89, 95, 97], "calls": 3, "ptok": 1883, "gtok": 155}
+{"id": "3hop1__546793_365852_307099", "answerable": true, "pred": "Lincoln County", "retrieved": [6, 9, 28, 42, 88, 92, 93], "calls": 7, "ptok": 3155, "gtok": 282}
+{"id": "3hop1__546793_365852_307099", "answerable": false, "pred": "Jackson", "retrieved": [9, 18, 19, 26, 34, 57, 76, 92], "calls": 6, "ptok": 2436, "gtok": 277}
+{"id": "3hop1__5639_374149_160113", "answerable": true, "pred": "unanswerable", "retrieved": [17, 33, 43, 47, 70, 79, 91, 98], "calls": 8, "ptok": 3748, "gtok": 610}
+{"id": "3hop1__5639_374149_160113", "answerable": false, "pred": "unanswerable", "retrieved": [1, 12, 21, 27, 39, 53], "calls": 8, "ptok": 3534, "gtok": 624}
+{"id": "3hop1__564909_668347_492654", "answerable": true, "pred": "unanswerable", "retrieved": [9, 12, 30, 45, 48, 60, 72, 80, 97], "calls": 4, "ptok": 1857, "gtok": 241}
+{"id": "3hop1__564909_668347_492654", "answerable": false, "pred": "unanswerable", "retrieved": [30, 34, 45, 60, 64, 75, 87], "calls": 2, "ptok": 751, "gtok": 156}
+{"id": "3hop1__572916_803028_485952", "answerable": true, "pred": "United States", "retrieved": [10, 24, 53, 60, 74], "calls": 5, "ptok": 1569, "gtok": 177}
+{"id": "3hop1__572916_803028_485952", "answerable": false, "pred": "unanswerable", "retrieved": [2, 14, 30, 39, 41, 47, 57, 83], "calls": 2, "ptok": 877, "gtok": 57}
+{"id": "3hop1__577583_509046_308059", "answerable": true, "pred": "unanswerable", "retrieved": [1, 5, 10, 16, 35, 44, 49, 61, 67, 74, 75], "calls": 8, "ptok": 5529, "gtok": 499}
+{"id": "3hop1__577583_509046_308059", "answerable": false, "pred": "John, King of England", "retrieved": [4, 14, 19, 29, 34, 40, 47, 59, 66, 73, 75, 79, 80, 88, 90], "calls": 9, "ptok": 6336, "gtok": 638}
+{"id": "3hop1__594788_725273_69489", "answerable": true, "pred": "18", "retrieved": [7, 20, 26, 34, 50, 56, 68], "calls": 5, "ptok": 2053, "gtok": 252}
+{"id": "3hop1__594788_725273_69489", "answerable": false, "pred": "unanswerable", "retrieved": [20, 59, 60, 64, 72, 79, 95], "calls": 5, "ptok": 2384, "gtok": 251}
+{"id": "3hop1__61181_677201_90941", "answerable": true, "pred": "unanswerable", "retrieved": [5, 6, 9, 19, 20, 30, 33, 36, 58, 66, 78, 87, 88, 91, 95], "calls": 4, "ptok": 2440, "gtok": 255}
+{"id": "3hop1__61181_677201_90941", "answerable": false, "pred": "unanswerable", "retrieved": [15, 19, 24, 36, 40, 43, 47, 48, 51, 64, 67, 83, 89], "calls": 4, "ptok": 1868, "gtok": 270}
+{"id": "3hop1__632667_544161_63634", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 3, 8, 19, 20, 30, 41, 49, 50, 51, 63, 65, 80, 87, 88], "calls": 4, "ptok": 2080, "gtok": 204}
+{"id": "3hop1__632667_544161_63634", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 3, 26, 39, 45, 47, 63, 67, 76, 93], "calls": 4, "ptok": 1950, "gtok": 196}
+{"id": "3hop1__644541_603923_43805", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 5, 29, 31, 45, 53, 55, 64, 69, 72, 77, 85, 90, 99], "calls": 3, "ptok": 1738, "gtok": 172}
+{"id": "3hop1__644541_603923_43805", "answerable": false, "pred": "unanswerable", "retrieved": [8, 12, 14, 23, 32, 35, 49, 96], "calls": 2, "ptok": 794, "gtok": 111}
+{"id": "3hop1__659125_39490_67374", "answerable": true, "pred": "unanswerable", "retrieved": [0, 14, 19, 31, 33, 57, 77, 97], "calls": 2, "ptok": 897, "gtok": 151}
+{"id": "3hop1__659125_39490_67374", "answerable": false, "pred": "unanswerable", "retrieved": [14, 27, 28, 29, 52, 56, 79, 93, 94], "calls": 2, "ptok": 957, "gtok": 149}
+{"id": "3hop1__661_26424_581618", "answerable": true, "pred": "unanswerable", "retrieved": [1, 9, 18, 37, 40, 53, 68, 76, 96], "calls": 3, "ptok": 1861, "gtok": 188}
+{"id": "3hop1__661_26424_581618", "answerable": false, "pred": "Bravo Giovanni", "retrieved": [7, 24, 27, 39, 45, 47, 63, 65, 82], "calls": 7, "ptok": 4209, "gtok": 345}
+{"id": "3hop1__678937_786384_42990", "answerable": true, "pred": "unanswerable", "retrieved": [8, 25, 51, 52, 63, 71, 74, 84, 92], "calls": 3, "ptok": 1664, "gtok": 171}
+{"id": "3hop1__678937_786384_42990", "answerable": false, "pred": "unanswerable", "retrieved": [7, 17, 21, 27, 43, 53, 55, 72], "calls": 3, "ptok": 1251, "gtok": 125}
+{"id": "3hop1__698_669_90553", "answerable": true, "pred": "1996", "retrieved": [12, 14, 15, 46, 81, 88, 97, 98], "calls": 5, "ptok": 3557, "gtok": 266}
+{"id": "3hop1__698_669_90553", "answerable": false, "pred": "1850", "retrieved": [3, 22, 47, 48, 49, 55, 60, 87, 88, 97, 99], "calls": 5, "ptok": 3099, "gtok": 219}
+{"id": "3hop1__701129_146907_1860", "answerable": true, "pred": "17", "retrieved": [8, 18, 37, 38, 48, 59, 60, 79, 81, 94, 98], "calls": 5, "ptok": 3293, "gtok": 260}
+{"id": "3hop1__701129_146907_1860", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 4, 14, 23, 28, 31, 62, 97], "calls": 2, "ptok": 1307, "gtok": 130}
+{"id": "3hop1__706183_20196_21082", "answerable": true, "pred": "5.7 million", "retrieved": [1, 11, 14, 20, 22, 35, 41, 57, 76, 88, 91, 95], "calls": 10, "ptok": 8811, "gtok": 678}
+{"id": "3hop1__706183_20196_21082", "answerable": false, "pred": "unanswerable", "retrieved": [3, 12, 17, 25, 51, 67, 78, 84, 88, 95, 96], "calls": 5, "ptok": 3736, "gtok": 365}
+{"id": "3hop1__724652_146982_4653", "answerable": true, "pred": "unanswerable", "retrieved": [1, 14, 32, 39, 67, 79, 85, 98], "calls": 2, "ptok": 913, "gtok": 216}
+{"id": "3hop1__724652_146982_4653", "answerable": false, "pred": "unanswerable", "retrieved": [16, 20, 32, 42, 50, 52, 57, 83, 94, 97], "calls": 4, "ptok": 2577, "gtok": 519}
+{"id": "3hop1__735871_284171_771594", "answerable": true, "pred": "Venezuela", "retrieved": [12, 28, 33, 38, 47, 53, 72, 77, 84, 91], "calls": 8, "ptok": 4334, "gtok": 478}
+{"id": "3hop1__735871_284171_771594", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 8, 32, 33, 36, 66, 68, 74, 84, 92], "calls": 3, "ptok": 2130, "gtok": 227}
+{"id": "3hop1__74698_99741_82322", "answerable": true, "pred": "unanswerable", "retrieved": [1, 4, 30, 37, 64, 66, 68, 93], "calls": 4, "ptok": 1974, "gtok": 175}
+{"id": "3hop1__74698_99741_82322", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 31, 51, 70, 72, 94, 96], "calls": 2, "ptok": 893, "gtok": 89}
+{"id": "3hop1__75023_58494_1860", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 3, 20, 24, 29, 36, 53, 59, 66, 69, 76, 81, 82, 92], "calls": 7, "ptok": 6281, "gtok": 380}
+{"id": "3hop1__75023_58494_1860", "answerable": false, "pred": "unanswerable", "retrieved": [13, 19, 20, 22, 39, 43, 47, 70, 73, 78, 98], "calls": 4, "ptok": 3231, "gtok": 292}
+{"id": "3hop1__75023_58494_56363", "answerable": true, "pred": "21", "retrieved": [14, 19, 21, 40, 42, 76, 79, 93], "calls": 5, "ptok": 2833, "gtok": 326}
+{"id": "3hop1__75023_58494_56363", "answerable": false, "pred": "21", "retrieved": [20, 25, 37, 58, 60, 61, 72], "calls": 5, "ptok": 2824, "gtok": 231}
+{"id": "3hop1__75023_58494_69056", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 17, 27, 40, 41, 45, 54, 68, 79, 88, 93, 94, 98], "calls": 4, "ptok": 2450, "gtok": 231}
+{"id": "3hop1__75023_58494_69056", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 3, 30, 40, 44, 56, 57, 66, 73, 75, 83], "calls": 4, "ptok": 2616, "gtok": 282}
+{"id": "3hop1__758286_687273_47054", "answerable": true, "pred": "1984", "retrieved": [0, 1, 14, 35, 44, 46, 54, 64, 67, 73, 79, 80, 93], "calls": 5, "ptok": 2670, "gtok": 220}
+{"id": "3hop1__758286_687273_47054", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 31, 32, 53, 58, 80, 86, 95], "calls": 3, "ptok": 1243, "gtok": 159}
+{"id": "3hop1__765211_832324_795274", "answerable": true, "pred": "unanswerable", "retrieved": [2, 24, 51, 53, 70, 92, 95], "calls": 5, "ptok": 2263, "gtok": 212}
+{"id": "3hop1__765211_832324_795274", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 13, 20, 21, 60, 72], "calls": 2, "ptok": 912, "gtok": 136}
+{"id": "3hop1__771325_102146_53999", "answerable": true, "pred": "unanswerable", "retrieved": [1, 28, 48, 53, 65, 68, 74, 80, 84, 85], "calls": 8, "ptok": 3711, "gtok": 499}
+{"id": "3hop1__771325_102146_53999", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 18, 32, 37, 62, 77, 79, 87], "calls": 2, "ptok": 737, "gtok": 111}
+{"id": "3hop1__77965_41885_233357", "answerable": true, "pred": "unanswerable", "retrieved": [3, 5, 32, 39, 51, 53, 63, 65, 85, 86], "calls": 4, "ptok": 2916, "gtok": 210}
+{"id": "3hop1__77965_41885_233357", "answerable": false, "pred": "unanswerable", "retrieved": [0, 4, 30, 46, 66, 75, 79, 88], "calls": 5, "ptok": 2646, "gtok": 339}
+{"id": "3hop1__780087_848839_275064", "answerable": true, "pred": "unanswerable", "retrieved": [0, 10, 13, 16, 42, 63, 66, 70, 89, 97], "calls": 5, "ptok": 2984, "gtok": 305}
+{"id": "3hop1__780087_848839_275064", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 9, 11, 17, 40, 65, 79, 93], "calls": 4, "ptok": 2652, "gtok": 241}
+{"id": "3hop1__800194_544161_92922", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 12, 13, 40, 57, 61, 64, 77, 84], "calls": 4, "ptok": 2199, "gtok": 200}
+{"id": "3hop1__800194_544161_92922", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 12, 15, 23, 33, 41, 69, 81, 85], "calls": 4, "ptok": 2070, "gtok": 123}
+{"id": "3hop1__80558_84298_53741", "answerable": true, "pred": "1794", "retrieved": [10, 15, 31, 41, 48, 85, 86, 88], "calls": 8, "ptok": 4381, "gtok": 587}
+{"id": "3hop1__80558_84298_53741", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 9, 10, 27, 31, 50, 59, 80], "calls": 2, "ptok": 677, "gtok": 141}
+{"id": "3hop1__83469_71250_135051", "answerable": true, "pred": "Gens Marcia", "retrieved": [3, 8, 12, 24, 38, 45, 89], "calls": 5, "ptok": 3970, "gtok": 277}
+{"id": "3hop1__83469_71250_135051", "answerable": false, "pred": "unanswerable", "retrieved": [8, 9, 10, 31, 56, 88, 99], "calls": 2, "ptok": 1075, "gtok": 182}
+{"id": "3hop1__84597_548096_527472", "answerable": true, "pred": "Lewis Range, Glacier National Park, Montana", "retrieved": [18, 35, 38, 40, 45, 48, 70, 75, 77, 97], "calls": 6, "ptok": 3101, "gtok": 269}
+{"id": "3hop1__84597_548096_527472", "answerable": false, "pred": "unanswerable", "retrieved": [9, 13, 17, 18, 24, 29, 47, 67, 73, 74], "calls": 8, "ptok": 4474, "gtok": 415}
+{"id": "3hop1__848495_236435_246895", "answerable": true, "pred": "United States", "retrieved": [4, 18, 24, 36, 57, 67, 69], "calls": 4, "ptok": 1374, "gtok": 178}
+{"id": "3hop1__848495_236435_246895", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 5, 45, 61, 73, 83, 85, 95], "calls": 3, "ptok": 1224, "gtok": 232}
+{"id": "3hop1__858308_102146_90553", "answerable": true, "pred": "unanswerable", "retrieved": [1, 5, 16, 23, 30, 34, 84, 89, 93], "calls": 6, "ptok": 3716, "gtok": 296}
+{"id": "3hop1__858308_102146_90553", "answerable": false, "pred": "unanswerable", "retrieved": [6, 10, 28, 30, 33, 38, 46, 66, 77, 82, 86, 90], "calls": 4, "ptok": 2293, "gtok": 292}
+{"id": "3hop1__9131_56765_148411", "answerable": true, "pred": "unanswerable", "retrieved": [18, 21, 34, 55, 66, 79], "calls": 2, "ptok": 1161, "gtok": 137}
+{"id": "3hop1__9131_56765_148411", "answerable": false, "pred": "unanswerable", "retrieved": [1, 10, 11, 61, 65, 96], "calls": 6, "ptok": 3251, "gtok": 310}
+{"id": "3hop1__94154_247017_684026", "answerable": true, "pred": "unanswerable", "retrieved": [0, 6, 16, 17, 24, 28, 35, 51, 82, 92], "calls": 8, "ptok": 3939, "gtok": 477}
+{"id": "3hop1__94154_247017_684026", "answerable": false, "pred": "unanswerable", "retrieved": [3, 5, 6, 20, 27, 32, 44, 57], "calls": 2, "ptok": 673, "gtok": 81}
+{"id": "3hop1__94551_65225_91649", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 4, 5, 10, 39, 50, 68, 75, 84], "calls": 4, "ptok": 2439, "gtok": 162}
+{"id": "3hop1__94551_65225_91649", "answerable": false, "pred": "unanswerable", "retrieved": [3, 7, 28, 31, 36, 39, 62, 98], "calls": 5, "ptok": 2914, "gtok": 175}
+{"id": "3hop2__10222_36646_18364", "answerable": true, "pred": "Soviet Union", "retrieved": [1, 6, 47, 51, 62, 75, 77, 81, 82], "calls": 6, "ptok": 4091, "gtok": 396}
+{"id": "3hop2__10222_36646_18364", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 18, 21, 23, 35, 43, 44, 56, 62, 68, 73, 76, 78], "calls": 3, "ptok": 2020, "gtok": 237}
+{"id": "3hop2__106404_34135_35312", "answerable": true, "pred": "0%", "retrieved": [37, 40, 58, 74], "calls": 4, "ptok": 1942, "gtok": 190}
+{"id": "3hop2__106404_34135_35312", "answerable": false, "pred": "0%", "retrieved": [34, 68, 71, 72], "calls": 3, "ptok": 1156, "gtok": 114}
+{"id": "3hop2__130734_751076_834843", "answerable": true, "pred": "unanswerable", "retrieved": [9, 27, 29, 34, 53, 62, 72, 78, 84, 87, 96], "calls": 4, "ptok": 1708, "gtok": 250}
+{"id": "3hop2__130734_751076_834843", "answerable": false, "pred": "unanswerable", "retrieved": [8, 18, 29, 41, 61, 68, 70, 72, 73, 75, 79, 95, 96], "calls": 4, "ptok": 2024, "gtok": 268}
+{"id": "3hop2__136850_51280_242202", "answerable": true, "pred": "hotel", "retrieved": [17, 21, 33, 47, 65, 85, 86, 93], "calls": 6, "ptok": 3044, "gtok": 334}
+{"id": "3hop2__136850_51280_242202", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 32, 35, 53, 60, 77, 83, 90, 99], "calls": 4, "ptok": 2151, "gtok": 279}
+{"id": "3hop2__21987_106350_831253", "answerable": true, "pred": "unanswerable", "retrieved": [1, 30, 31, 33, 34, 37, 51, 57, 58, 59, 68], "calls": 7, "ptok": 4693, "gtok": 385}
+{"id": "3hop2__21987_106350_831253", "answerable": false, "pred": "unanswerable", "retrieved": [1, 4, 11, 16, 19, 24, 28, 32, 55, 64, 93], "calls": 4, "ptok": 2458, "gtok": 340}
+{"id": "3hop2__25582_75408_21116", "answerable": true, "pred": "6.4 million", "retrieved": [3, 11, 16, 23, 25, 46, 68, 70, 82], "calls": 8, "ptok": 6216, "gtok": 462}
+{"id": "3hop2__25582_75408_21116", "answerable": false, "pred": "unanswerable", "retrieved": [1, 26, 29, 35, 40, 61, 64, 65, 89, 91, 98], "calls": 6, "ptok": 4316, "gtok": 295}
+{"id": "3hop2__255983_69760_609883", "answerable": true, "pred": "United Kingdom", "retrieved": [0, 9, 10, 13, 18, 27, 58, 62, 67, 73, 86, 98], "calls": 8, "ptok": 4430, "gtok": 424}
+{"id": "3hop2__255983_69760_609883", "answerable": false, "pred": "unanswerable", "retrieved": [6, 13, 24, 37, 60, 66, 74, 75, 87], "calls": 3, "ptok": 1405, "gtok": 185}
+{"id": "3hop2__30654_232739_89329", "answerable": true, "pred": "unanswerable", "retrieved": [21, 30, 37, 54, 63, 67, 69, 72, 95, 99], "calls": 6, "ptok": 3479, "gtok": 285}
+{"id": "3hop2__30654_232739_89329", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 13, 23, 24, 36, 49, 60, 77], "calls": 3, "ptok": 1627, "gtok": 179}
+{"id": "3hop2__63595_40844_53125", "answerable": true, "pred": "unanswerable", "retrieved": [9, 12, 16, 17, 24, 35, 45, 46, 61, 88], "calls": 5, "ptok": 3294, "gtok": 263}
+{"id": "3hop2__63595_40844_53125", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 11, 38, 39, 54, 58, 69, 70, 73, 99], "calls": 4, "ptok": 2431, "gtok": 272}
+{"id": "3hop2__843278_63595_53125", "answerable": true, "pred": "SEC", "retrieved": [0, 9, 13, 19, 28, 56, 61, 69, 92], "calls": 4, "ptok": 2268, "gtok": 159}
+{"id": "3hop2__843278_63595_53125", "answerable": false, "pred": "unanswerable", "retrieved": [0, 14, 23, 44, 50, 54, 71], "calls": 4, "ptok": 1595, "gtok": 148}
+{"id": "3hop2__8509_159915_19700", "answerable": true, "pred": "unanswerable", "retrieved": [1, 5, 30, 61, 71, 76, 89, 91, 95], "calls": 3, "ptok": 1352, "gtok": 287}
+{"id": "3hop2__8509_159915_19700", "answerable": false, "pred": "unanswerable", "retrieved": [4, 8, 20, 29, 31, 33, 35, 58, 63, 69, 75, 81, 83, 84], "calls": 5, "ptok": 3561, "gtok": 549}
+{"id": "3hop2__89818_741084_4107", "answerable": true, "pred": "hogeschool", "retrieved": [9, 14, 15, 61, 76, 94], "calls": 5, "ptok": 2471, "gtok": 296}
+{"id": "3hop2__89818_741084_4107", "answerable": false, "pred": "hogescholen", "retrieved": [0, 16, 18, 23, 33, 40, 59], "calls": 6, "ptok": 3799, "gtok": 601}
+{"id": "4hop1__103077_10079_503957_720028", "answerable": true, "pred": "unanswerable", "retrieved": [4, 34, 42, 58, 79, 82, 95, 99], "calls": 4, "ptok": 1750, "gtok": 189}
+{"id": "4hop1__103077_10079_503957_720028", "answerable": false, "pred": "unanswerable", "retrieved": [9, 10, 23, 53, 59, 69, 86, 98], "calls": 5, "ptok": 2401, "gtok": 245}
+{"id": "4hop1__11290_86983_444296_179769", "answerable": true, "pred": "unanswerable", "retrieved": [3, 20, 28, 34, 42, 48, 51, 58, 61, 73, 84, 85], "calls": 5, "ptok": 2951, "gtok": 380}
+{"id": "4hop1__11290_86983_444296_179769", "answerable": false, "pred": "unanswerable", "retrieved": [18, 19, 28, 32, 33, 56, 60, 80, 83, 86, 88], "calls": 6, "ptok": 3825, "gtok": 452}
+{"id": "4hop1__11697_35341_71250_135051", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 11, 26, 50, 52, 68, 76, 81, 85, 99], "calls": 5, "ptok": 4857, "gtok": 321}
+{"id": "4hop1__11697_35341_71250_135051", "answerable": false, "pred": "unanswerable", "retrieved": [3, 10, 17, 35, 40, 56, 57, 75, 76, 80, 82], "calls": 7, "ptok": 5945, "gtok": 541}
+{"id": "4hop1__122303_539917_832557_5583", "answerable": true, "pred": "unanswerable", "retrieved": [5, 10, 30, 34, 67, 81, 91, 98], "calls": 5, "ptok": 3048, "gtok": 236}
+{"id": "4hop1__122303_539917_832557_5583", "answerable": false, "pred": "unanswerable", "retrieved": [6, 8, 14, 27, 31, 58, 74, 97], "calls": 4, "ptok": 1994, "gtok": 209}
+{"id": "4hop1__130341_85073_830682_68600", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 3, 31, 39, 47, 70, 77, 87, 92, 98], "calls": 3, "ptok": 1254, "gtok": 150}
+{"id": "4hop1__130341_85073_830682_68600", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 13, 32, 35, 45, 51, 73, 78], "calls": 2, "ptok": 752, "gtok": 107}
+{"id": "4hop1__137037_31258_43153_32993", "answerable": true, "pred": "Appalachians", "retrieved": [10, 27, 35, 37, 47, 52, 76, 85, 88, 92], "calls": 8, "ptok": 5630, "gtok": 503}
+{"id": "4hop1__137037_31258_43153_32993", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 16, 18, 39, 52, 62, 63, 64, 69, 70], "calls": 6, "ptok": 4875, "gtok": 408}
+{"id": "4hop1__16401_4520_65397_52251", "answerable": true, "pred": "United States House of Representatives", "retrieved": [2, 11, 25, 29, 64, 77, 85, 96], "calls": 7, "ptok": 5067, "gtok": 558}
+{"id": "4hop1__16401_4520_65397_52251", "answerable": false, "pred": "United States House of Representatives", "retrieved": [7, 9, 10, 17, 20, 60, 62, 70, 75, 78, 98], "calls": 6, "ptok": 3337, "gtok": 341}
+{"id": "4hop1__231402_783837_136629_85446", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 7, 10, 35, 42, 52, 53, 55, 61, 64, 70, 75, 90], "calls": 7, "ptok": 3800, "gtok": 565}
+{"id": "4hop1__231402_783837_136629_85446", "answerable": false, "pred": "unanswerable", "retrieved": [17, 21, 22, 30, 58, 62, 66, 72, 77, 78, 81, 85, 86], "calls": 8, "ptok": 5053, "gtok": 534}
+{"id": "4hop1__29661_10079_503957_720028", "answerable": true, "pred": "China", "retrieved": [25, 42, 54, 59, 86, 90, 95], "calls": 4, "ptok": 2115, "gtok": 171}
+{"id": "4hop1__29661_10079_503957_720028", "answerable": false, "pred": "China", "retrieved": [33, 35, 36, 53, 55, 76, 84, 90], "calls": 4, "ptok": 2088, "gtok": 171}
+{"id": "4hop1__3129_7258_65293_48285", "answerable": true, "pred": "unanswerable", "retrieved": [4, 23, 27, 34, 36, 62, 74, 77, 86, 95, 97], "calls": 5, "ptok": 3344, "gtok": 261}
+{"id": "4hop1__3129_7258_65293_48285", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 28, 36, 37, 55, 75, 83, 86, 96], "calls": 5, "ptok": 3625, "gtok": 504}
+{"id": "4hop1__322597_452185_53858_162531", "answerable": true, "pred": "unanswerable", "retrieved": [13, 45, 48, 56, 59, 64, 65, 69, 77, 79], "calls": 2, "ptok": 972, "gtok": 149}
+{"id": "4hop1__322597_452185_53858_162531", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 8, 16, 18, 41, 49, 50, 57], "calls": 2, "ptok": 764, "gtok": 132}
+{"id": "4hop1__32903_103178_69867_20314", "answerable": true, "pred": "unanswerable", "retrieved": [2, 3, 5, 17, 32, 34, 40, 55, 70, 80, 85, 89, 90], "calls": 8, "ptok": 8172, "gtok": 706}
+{"id": "4hop1__32903_103178_69867_20314", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 5, 7, 20, 28, 38, 39, 56, 62, 76, 78, 87, 96], "calls": 5, "ptok": 3915, "gtok": 472}
+{"id": "4hop1__32903_103178_799_3807", "answerable": true, "pred": "0", "retrieved": [1, 55, 88, 91], "calls": 4, "ptok": 2355, "gtok": 188}
+{"id": "4hop1__32903_103178_799_3807", "answerable": false, "pred": "0", "retrieved": [13, 25, 42, 83], "calls": 4, "ptok": 2561, "gtok": 188}
+{"id": "4hop1__383692_434040_830682_68600", "answerable": true, "pred": "unanswerable", "retrieved": [10, 24, 25, 26, 29, 50, 56, 68, 72, 76, 86, 90], "calls": 5, "ptok": 2674, "gtok": 377}
+{"id": "4hop1__383692_434040_830682_68600", "answerable": false, "pred": "1994", "retrieved": [5, 8, 11, 30, 34, 37, 40, 45, 53, 54, 58, 61, 77, 89, 96], "calls": 6, "ptok": 3527, "gtok": 344}
+{"id": "4hop1__385156_9522_41885_126049", "answerable": true, "pred": "Switzerland", "retrieved": [0, 18, 21, 25, 26, 32, 37, 41, 60, 66, 68, 75, 90, 97], "calls": 9, "ptok": 4853, "gtok": 540}
+{"id": "4hop1__385156_9522_41885_126049", "answerable": false, "pred": "unanswerable", "retrieved": [0, 15, 19, 21, 40, 47, 50, 66, 71, 80, 81, 87, 93, 96, 98, 99], "calls": 8, "ptok": 4327, "gtok": 420}
+{"id": "4hop1__389932_344284_86983_516763", "answerable": true, "pred": "unanswerable", "retrieved": [20, 36, 38, 45, 52, 54, 71, 78, 81, 82], "calls": 8, "ptok": 4882, "gtok": 561}
+{"id": "4hop1__389932_344284_86983_516763", "answerable": false, "pred": "unanswerable", "retrieved": [2, 13, 24, 30, 39, 43, 53, 62, 63], "calls": 3, "ptok": 1819, "gtok": 187}
+{"id": "4hop1__404363_705261_41881_8111", "answerable": true, "pred": "unanswerable", "retrieved": [0, 3, 10, 11, 24, 29, 34, 39, 41, 61, 62, 75, 78, 87, 95], "calls": 7, "ptok": 6222, "gtok": 366}
+{"id": "4hop1__404363_705261_41881_8111", "answerable": false, "pred": "High German", "retrieved": [14, 35, 42, 47, 54, 70, 71, 77], "calls": 7, "ptok": 4226, "gtok": 358}
+{"id": "4hop1__447053_301282_65293_48285", "answerable": true, "pred": "unanswerable", "retrieved": [3, 12, 20, 21, 23, 29, 30, 31, 33, 40, 69, 73, 74, 87, 89], "calls": 6, "ptok": 3348, "gtok": 354}
+{"id": "4hop1__447053_301282_65293_48285", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 4, 5, 9, 19, 22, 30, 38, 54, 60, 71, 99], "calls": 6, "ptok": 3161, "gtok": 352}
+{"id": "4hop1__50578_84360_334118_21414", "answerable": true, "pred": "unanswerable", "retrieved": [26, 28, 35, 39, 59, 67, 73, 78, 79, 95, 99], "calls": 8, "ptok": 4682, "gtok": 706}
+{"id": "4hop1__50578_84360_334118_21414", "answerable": false, "pred": "unanswerable", "retrieved": [0, 3, 8, 12, 14, 27, 37, 53, 93], "calls": 4, "ptok": 3022, "gtok": 288}
+{"id": "4hop1__524030_829000_51791_4659", "answerable": true, "pred": "unanswerable", "retrieved": [10, 26, 54, 76, 78, 83, 84, 88], "calls": 8, "ptok": 5682, "gtok": 583}
+{"id": "4hop1__524030_829000_51791_4659", "answerable": false, "pred": "unanswerable", "retrieved": [2, 11, 29, 46, 66, 70, 83, 84, 94], "calls": 7, "ptok": 4378, "gtok": 423}
+{"id": "4hop1__577566_252313_26424_581618", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 5, 7, 11, 14, 18, 26, 28, 29, 54, 58, 60, 83, 98], "calls": 4, "ptok": 2742, "gtok": 259}
+{"id": "4hop1__577566_252313_26424_581618", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 12, 16, 22, 44, 56, 65, 72, 82, 98], "calls": 5, "ptok": 3173, "gtok": 469}
+{"id": "4hop1__632232_164954_6975_6891", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 4, 21, 55, 64, 67, 74, 90, 94], "calls": 3, "ptok": 1903, "gtok": 211}
+{"id": "4hop1__632232_164954_6975_6891", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 3, 19, 24, 36, 48, 66, 70], "calls": 4, "ptok": 1859, "gtok": 279}
+{"id": "4hop1__642304_829000_51791_58575", "answerable": true, "pred": "unanswerable", "retrieved": [31, 36, 41, 43, 47, 61, 64, 71, 84], "calls": 3, "ptok": 1977, "gtok": 239}
+{"id": "4hop1__642304_829000_51791_58575", "answerable": false, "pred": "unanswerable", "retrieved": [4, 28, 47, 56, 62, 63, 69], "calls": 5, "ptok": 3657, "gtok": 442}
+{"id": "4hop1__66475_83359_48661_15069", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 3, 11, 15, 23, 30, 34, 36, 54, 75, 99], "calls": 3, "ptok": 1742, "gtok": 199}
+{"id": "4hop1__66475_83359_48661_15069", "answerable": false, "pred": "unanswerable", "retrieved": [8, 10, 21, 23, 45, 52, 61, 64, 79, 80, 84, 97], "calls": 4, "ptok": 2058, "gtok": 300}
+{"id": "4hop1__698_669_158722_76674", "answerable": true, "pred": "unanswerable", "retrieved": [0, 13, 16, 26, 43, 49, 50, 63, 74, 78, 92, 99], "calls": 6, "ptok": 4675, "gtok": 357}
+{"id": "4hop1__698_669_158722_76674", "answerable": false, "pred": "unanswerable", "retrieved": [0, 15, 26, 36, 65, 74, 82, 87, 90, 92], "calls": 3, "ptok": 2195, "gtok": 228}
+{"id": "4hop1__698_669_158722_81270", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 3, 10, 12, 14, 19, 25, 31, 50, 67, 87], "calls": 8, "ptok": 8125, "gtok": 619}
+{"id": "4hop1__698_669_158722_81270", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 15, 18, 36, 45, 67, 80, 90], "calls": 2, "ptok": 1093, "gtok": 174}
+{"id": "4hop1__708978_84360_334118_85185", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 33, 43, 45, 47, 59, 64, 65, 80, 85, 88, 89, 96], "calls": 8, "ptok": 5524, "gtok": 592}
+{"id": "4hop1__708978_84360_334118_85185", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 3, 7, 13, 16, 42, 50, 81], "calls": 3, "ptok": 1729, "gtok": 352}
+{"id": "4hop1__7312_84360_334118_21414", "answerable": true, "pred": "unanswerable", "retrieved": [10, 12, 22, 24, 65, 82, 87], "calls": 6, "ptok": 3167, "gtok": 426}
+{"id": "4hop1__7312_84360_334118_21414", "answerable": false, "pred": "unanswerable", "retrieved": [10, 17, 26, 29, 43, 69, 81], "calls": 6, "ptok": 2973, "gtok": 406}
+{"id": "4hop1__75023_58494_56750_1891", "answerable": true, "pred": "unanswerable", "retrieved": [4, 12, 15, 16, 25, 36, 41, 42, 59, 72, 85, 91, 94], "calls": 8, "ptok": 4714, "gtok": 572}
+{"id": "4hop1__75023_58494_56750_1891", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 30, 33, 51, 59, 83, 98], "calls": 2, "ptok": 1012, "gtok": 251}
+{"id": "4hop1__800993_7258_65293_48285", "answerable": true, "pred": "unanswerable", "retrieved": [1, 10, 33, 42, 54, 61, 68, 72, 80, 81, 83, 96, 99], "calls": 8, "ptok": 5211, "gtok": 477}
+{"id": "4hop1__800993_7258_65293_48285", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 10, 15, 18, 36, 38, 40, 45, 48, 52, 66, 91, 98], "calls": 6, "ptok": 3774, "gtok": 401}
+{"id": "4hop2__339729_22831_51791_66355", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 15, 16, 23, 30, 46, 61, 62, 72, 83, 95, 99], "calls": 8, "ptok": 7353, "gtok": 578}
+{"id": "4hop2__339729_22831_51791_66355", "answerable": false, "pred": "unanswerable", "retrieved": [0, 8, 11, 18, 21, 22, 30, 37, 41, 43, 44, 49, 67, 74, 93], "calls": 9, "ptok": 7208, "gtok": 670}
+{"id": "4hop2__53235_50525_57802_311656", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 11, 17, 28, 29, 48, 54, 60, 65, 85, 86, 87, 94, 97, 98, 99], "calls": 6, "ptok": 6328, "gtok": 318}
+{"id": "4hop2__53235_50525_57802_311656", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 10, 15, 24, 27, 38, 44, 55, 64, 81, 84, 91, 95], "calls": 4, "ptok": 3036, "gtok": 251}
+{"id": "4hop2__773503_5537_91861_124556", "answerable": true, "pred": "Prince Henry the Navigator", "retrieved": [6, 10, 15, 16, 20, 36, 38, 40, 46, 50, 68, 69, 78, 82, 87], "calls": 7, "ptok": 5546, "gtok": 641}
+{"id": "4hop2__773503_5537_91861_124556", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 7, 11, 35, 44, 45, 46, 52, 67, 71, 73, 77, 79, 89, 97], "calls": 7, "ptok": 6850, "gtok": 449}
+{"id": "4hop3__106705_38788_25582_21116", "answerable": true, "pred": "unanswerable", "retrieved": [5, 16, 23, 31, 47, 78, 84, 99], "calls": 3, "ptok": 1768, "gtok": 246}
+{"id": "4hop3__106705_38788_25582_21116", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 3, 21, 42, 55, 60, 69, 70, 77, 80, 83], "calls": 5, "ptok": 3087, "gtok": 257}
+{"id": "4hop3__231402_783837_162189_73761", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 6, 23, 35, 48, 50, 58, 62, 66, 68, 70, 91, 99], "calls": 8, "ptok": 5390, "gtok": 480}
+{"id": "4hop3__231402_783837_162189_73761", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 3, 8, 27, 57, 58, 77, 86, 94], "calls": 3, "ptok": 1369, "gtok": 251}
+{"id": "4hop3__3157_3356_11988_24628", "answerable": true, "pred": "unanswerable", "retrieved": [2, 18, 29, 43, 47, 52, 57, 62, 71], "calls": 6, "ptok": 3431, "gtok": 274}
+{"id": "4hop3__3157_3356_11988_24628", "answerable": false, "pred": "unanswerable", "retrieved": [0, 6, 30, 52, 57, 59, 71, 76, 77, 84], "calls": 2, "ptok": 1051, "gtok": 128}
+{"id": "4hop3__31642_754527_344915_20507", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 4, 5, 13, 16, 21, 25, 26, 35, 43, 75, 84, 87, 88, 89, 97], "calls": 4, "ptok": 2527, "gtok": 272}
+{"id": "4hop3__31642_754527_344915_20507", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 8, 49, 50, 52, 70, 91, 99], "calls": 2, "ptok": 851, "gtok": 145}
+{"id": "4hop3__370066_20196_9998_46960", "answerable": true, "pred": "Near East", "retrieved": [18, 20, 35, 40, 42, 43, 46, 68, 69, 78, 79, 95], "calls": 6, "ptok": 4339, "gtok": 412}
+{"id": "4hop3__370066_20196_9998_46960", "answerable": false, "pred": "Norwegian cartographers", "retrieved": [8, 13, 20, 21, 28, 39, 46, 50, 80, 94, 98], "calls": 6, "ptok": 3711, "gtok": 533}
+{"id": "4hop3__393686_620110_61746_261712", "answerable": true, "pred": "United States", "retrieved": [7, 14, 25, 42, 72, 88], "calls": 8, "ptok": 3352, "gtok": 469}
+{"id": "4hop3__393686_620110_61746_261712", "answerable": false, "pred": "unanswerable", "retrieved": [0, 16, 17, 24, 33, 54, 60, 61, 81, 82, 84, 95], "calls": 3, "ptok": 1695, "gtok": 191}
+{"id": "4hop3__401611_100414_18393_54090", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 3, 11, 15, 17, 19, 24, 31, 37, 44, 66, 70, 77, 91, 92, 96, 97], "calls": 5, "ptok": 3468, "gtok": 323}
+{"id": "4hop3__401611_100414_18393_54090", "answerable": false, "pred": "unanswerable", "retrieved": [0, 4, 16, 17, 19, 23, 29, 32, 39, 48, 50, 54, 62, 65, 77, 85, 87, 95, 97], "calls": 6, "ptok": 3613, "gtok": 414}
+{"id": "4hop3__418854_100414_35260_54090", "answerable": true, "pred": "unanswerable", "retrieved": [24, 27, 42, 57, 63, 81, 84], "calls": 2, "ptok": 1240, "gtok": 292}
+{"id": "4hop3__418854_100414_35260_54090", "answerable": false, "pred": "unanswerable", "retrieved": [16, 20, 39, 87, 88, 90, 91, 97], "calls": 2, "ptok": 957, "gtok": 109}
+{"id": "4hop3__430026_280480_58096_606586", "answerable": true, "pred": "United States", "retrieved": [0, 1, 3, 30, 35, 36, 56, 58, 62, 76, 79], "calls": 5, "ptok": 2740, "gtok": 253}
+{"id": "4hop3__430026_280480_58096_606586", "answerable": false, "pred": "United States", "retrieved": [0, 22, 24, 29, 31, 38, 49, 51, 55, 60, 73, 74, 81, 83], "calls": 6, "ptok": 4275, "gtok": 403}
+{"id": "4hop3__453094_280480_160165_606586", "answerable": true, "pred": "unanswerable", "retrieved": [17, 21, 29, 33, 37, 54, 60, 70, 79, 91], "calls": 8, "ptok": 5114, "gtok": 483}
+{"id": "4hop3__453094_280480_160165_606586", "answerable": false, "pred": "unanswerable", "retrieved": [6, 7, 11, 45, 66, 81, 88, 91, 93], "calls": 7, "ptok": 4308, "gtok": 569}
+{"id": "4hop3__486463_75897_8509_19700", "answerable": true, "pred": "unanswerable", "retrieved": [9, 17, 22, 28, 32, 36, 43, 57, 59, 75, 87], "calls": 6, "ptok": 4477, "gtok": 316}
+{"id": "4hop3__486463_75897_8509_19700", "answerable": false, "pred": "unanswerable", "retrieved": [3, 14, 15, 39, 47, 63, 86, 93, 94], "calls": 2, "ptok": 1217, "gtok": 148}
+{"id": "4hop3__493046_620110_68869_261712", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 7, 11, 17, 25, 28, 41, 44, 51, 75, 83, 92], "calls": 5, "ptok": 2244, "gtok": 331}
+{"id": "4hop3__493046_620110_68869_261712", "answerable": false, "pred": "unanswerable", "retrieved": [8, 12, 14, 23, 26, 34, 46, 49, 63, 69, 78, 89, 96], "calls": 5, "ptok": 2795, "gtok": 295}
+{"id": "4hop3__546494_461200_68869_261712", "answerable": true, "pred": "USA", "retrieved": [25, 35, 39, 49, 50, 68, 78, 80, 89, 99], "calls": 8, "ptok": 4021, "gtok": 411}
+{"id": "4hop3__546494_461200_68869_261712", "answerable": false, "pred": "USA", "retrieved": [2, 3, 15, 39, 42, 50, 58, 72, 85, 94], "calls": 9, "ptok": 4472, "gtok": 448}
+{"id": "4hop3__566317_578030_177838_41384", "answerable": true, "pred": "medium", "retrieved": [11, 20, 37, 38, 39, 42, 43, 54, 59, 62, 78], "calls": 9, "ptok": 6526, "gtok": 379}
+{"id": "4hop3__566317_578030_177838_41384", "answerable": false, "pred": "unanswerable", "retrieved": [8, 33, 35, 39, 49, 59, 68, 70], "calls": 4, "ptok": 2448, "gtok": 384}
+{"id": "4hop3__630162_632690_682571_65370", "answerable": true, "pred": "1705", "retrieved": [2, 5, 6, 11, 21, 23, 28, 36, 42, 54, 55, 74, 84, 85], "calls": 9, "ptok": 4626, "gtok": 693}
+{"id": "4hop3__630162_632690_682571_65370", "answerable": false, "pred": "1800", "retrieved": [17, 21, 24, 28, 31, 36, 45, 46, 49, 58, 65, 81, 96], "calls": 8, "ptok": 4153, "gtok": 339}
+{"id": "4hop3__659125_39490_56933_831253", "answerable": true, "pred": "unanswerable", "retrieved": [10, 17, 32, 36, 50, 52, 55, 60, 67, 71, 74], "calls": 6, "ptok": 3897, "gtok": 390}
+{"id": "4hop3__659125_39490_56933_831253", "answerable": false, "pred": "unanswerable", "retrieved": [0, 23, 31, 39, 44, 46, 51, 73, 75, 78, 82], "calls": 4, "ptok": 2053, "gtok": 316}
+{"id": "4hop3__703974_789671_804098_24137", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 11, 17, 18, 32, 36, 48, 56, 58, 67, 82, 90, 91], "calls": 6, "ptok": 4262, "gtok": 455}
+{"id": "4hop3__703974_789671_804098_24137", "answerable": false, "pred": "unanswerable", "retrieved": [1, 5, 37, 43, 50, 63, 71, 76, 80, 88, 92], "calls": 6, "ptok": 4312, "gtok": 579}
+{"id": "4hop3__757904_461200_68869_261712", "answerable": true, "pred": "United States", "retrieved": [11, 17, 22, 25, 41, 51, 52, 75, 83, 92], "calls": 7, "ptok": 2853, "gtok": 314}
+{"id": "4hop3__757904_461200_68869_261712", "answerable": false, "pred": "unanswerable", "retrieved": [2, 5, 9, 12, 25, 47, 65, 71, 77, 92], "calls": 6, "ptok": 2851, "gtok": 314}
+{"id": "4hop3__778278_796114_130540_242202", "answerable": true, "pred": "unanswerable", "retrieved": [9, 13, 16, 23, 33, 36, 39, 48, 51, 53, 61, 65, 66, 67, 77, 80], "calls": 6, "ptok": 2994, "gtok": 263}
+{"id": "4hop3__778278_796114_130540_242202", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 7, 13, 17, 38, 48, 54, 58, 69, 78, 95, 98], "calls": 3, "ptok": 1341, "gtok": 165}

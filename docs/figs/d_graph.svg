@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" font-family="Malgun Gothic, Noto Sans KR, sans-serif" font-size="13">
+<rect width="1000" height="330" fill="white"/>
+<rect x="20" y="60" width="120" height="56" rx="8" fill="#eef4ff" stroke="#335" stroke-width="1.2"/><text x="80.0" y="85.0" text-anchor="middle" font-weight="bold">plan</text><text x="80.0" y="103.0" text-anchor="middle" font-size="11" fill="#444">LLM 1회: 하위 질문</text>
+<rect x="210" y="60" width="160" height="56" rx="8" fill="#eef4ff" stroke="#335" stroke-width="1.2"/><text x="290.0" y="85.0" text-anchor="middle" font-weight="bold">search_step</text><text x="290.0" y="103.0" text-anchor="middle" font-size="11" fill="#444">BM25 검색 + 사슬 검사</text>
+<rect x="450" y="60" width="140" height="56" rx="8" fill="#eef4ff" stroke="#335" stroke-width="1.2"/><text x="520.0" y="85.0" text-anchor="middle" font-weight="bold">extract</text><text x="520.0" y="103.0" text-anchor="middle" font-size="11" fill="#444">LLM: 근거·답 추출</text>
+<rect x="670" y="60" width="120" height="56" rx="8" fill="#eef4ff" stroke="#335" stroke-width="1.2"/><text x="730.0" y="85.0" text-anchor="middle" font-weight="bold">reader</text><text x="730.0" y="103.0" text-anchor="middle" font-size="11" fill="#444">LLM 1회: 최종 답</text>
+<rect x="860" y="60" width="125" height="56" rx="8" fill="#eef4ff" stroke="#335" stroke-width="1.2"/><text x="922.5" y="85.0" text-anchor="middle" font-weight="bold">final_check</text><text x="922.5" y="103.0" text-anchor="middle" font-size="11" fill="#444">코드: 답·다리 공존</text>
+<rect x="210" y="200" width="160" height="56" rx="8" fill="#fff4e5" stroke="#335" stroke-width="1.2"/><text x="290.0" y="225.0" text-anchor="middle" font-weight="bold">research</text><text x="290.0" y="243.0" text-anchor="middle" font-size="11" fill="#444">다리 개체로 재검색 (도구 1회)</text>
+<rect x="520" y="230" width="150" height="56" rx="8" fill="#fdecea" stroke="#335" stroke-width="1.2"/><text x="595.0" y="255.0" text-anchor="middle" font-weight="bold">abstain</text><text x="595.0" y="273.0" text-anchor="middle" font-size="11" fill="#444">조기 기권 (호출 0)</text>
+<line x1="140" y1="88.0" x2="210" y2="88.0" stroke="#333" stroke-width="1.6"/><polygon points="210.0,88.0 200.0,83.0 200.0,93.0" fill="#333"/>
+<line x1="370" y1="88.0" x2="450" y2="88.0" stroke="#333" stroke-width="1.6"/><polygon points="450.0,88.0 440.0,83.0 440.0,93.0" fill="#333"/>
+<rect x="389.8" y="68.0" width="40.5" height="16" fill="white"/><text x="410.0" y="80.0" text-anchor="middle" font-size="11" fill="#a33">이어짐</text>
+<line x1="590" y1="88.0" x2="670" y2="88.0" stroke="#333" stroke-width="1.6"/><polygon points="670.0,88.0 660.0,83.0 660.0,93.0" fill="#333"/>
+<rect x="592.5" y="68.0" width="75.0" height="16" fill="white"/><text x="630.0" y="80.0" text-anchor="middle" font-size="11" fill="#a33">마지막 단계</text>
+<line x1="790" y1="88.0" x2="860" y2="88.0" stroke="#333" stroke-width="1.6"/><polygon points="860.0,88.0 850.0,83.0 850.0,93.0" fill="#333"/>
+<path d="M 520 60 C 520 15, 290 15, 290 48" fill="none" stroke="#333" stroke-width="1.6"/>
+<polygon points="290.0,60.0 295.0,50.0 285.0,50.0" fill="#333"/>
+<rect x="373.2" y="18" width="63.5" height="16" fill="white"/><text x="405.0" y="30" text-anchor="middle" font-size="11" fill="#444">남은 단계</text>
+<line x1="290" y1="116" x2="290" y2="200" stroke="#333" stroke-width="1.6"/><polygon points="290.0,200.0 295.0,190.0 285.0,190.0" fill="#333"/>
+<rect x="295.0" y="148" width="29.0" height="16" fill="white"/><text x="298" y="160" text-anchor="start" font-size="11" fill="#a33">끊김</text>
+<line x1="370" y1="215" x2="490" y2="116" stroke="#333" stroke-width="1.6"/><polygon points="490.0,116.0 479.1,118.5 485.5,126.2" fill="#333"/>
+<rect x="427.0" y="158" width="40.5" height="16" fill="white"/><text x="430" y="170" text-anchor="start" font-size="11" fill="#a33">이어짐</text>
+<line x1="370" y1="240" x2="520" y2="258" stroke="#333" stroke-width="1.6"/><polygon points="520.0,258.0 510.7,251.8 509.5,261.8" fill="#333"/>
+<rect x="397.0" y="256" width="75.0" height="16" fill="white"/><text x="400" y="268" text-anchor="start" font-size="11" fill="#a33">그래도 끊김</text>
+<line x1="922" y1="116" x2="922" y2="175" stroke="#333" stroke-width="1.6"/><polygon points="922.0,175.0 927.0,165.0 917.0,165.0" fill="#333"/>
+<text x="922" y="195" text-anchor="middle" font-size="12">통과: 답</text>
+<text x="922" y="213" text-anchor="middle" font-size="12">실패: 기권</text>
+<text x="20" y="318" font-size="11" fill="#444">LLM 호출이 있는 노드: plan, extract, reader. 사슬 검사, 재검색, 조기 기권, 최종 검사는 코드다(LLM 호출 0).</text>
+</svg>

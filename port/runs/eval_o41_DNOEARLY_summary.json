@@ -1,0 +1,86 @@
+{
+ "cond": "DNOEARLY",
+ "backend": "ollama",
+ "model": "qwen2.5-7b-pinned",
+ "split": "/root/vtool/eval/orders/o41",
+ "n_items": 150,
+ "workers": 1,
+ "wall_s": 895.0730357170105,
+ "peak_vram_gb": 6.9873046875,
+ "metrics": {
+  "EM": 0.36666666666666664,
+  "F1": 0.4097113997113997,
+  "EM_answerable": 0.16,
+  "F1_answerable": 0.2460894660894661,
+  "abstain_acc_unanswerable": 0.5733333333333334,
+  "false_abstain_rate": 0.49333333333333335,
+  "pair_joint_acc": 0.08,
+  "evidence_all_hit": 0.56,
+  "evidence_recall": 0.7999999999999996,
+  "EM_2hop": 0.34615384615384615,
+  "EM_answerable_2hop": 0.1794871794871795,
+  "EM_3hop": 0.41304347826086957,
+  "EM_answerable_3hop": 0.21739130434782608,
+  "EM_4hop": 0.34615384615384615,
+  "EM_answerable_4hop": 0.0,
+  "mean_calls": 5.526666666666666,
+  "mean_ptok": 3433.5466666666666,
+  "mean_gtok": 310.47333333333336,
+  "mean_latency_s": 5.966973861058553,
+  "peak_vram_gb": 6.9873046875,
+  "n_items": 150,
+  "correct_total": 55.0,
+  "correct_answerable": 12.0,
+  "correct_unanswerable": 43.0,
+  "false_abstain": 37,
+  "pair_joint": 6,
+  "AnSf": 13.73275613275613,
+  "answered_rate": 0.4666666666666667,
+  "acc_when_answered": 0.17142857142857143,
+  "abstain_precision": 0.5375,
+  "abstain_recall": 0.5733333333333334
+ },
+ "cost": {
+  "mean_calls": 5.526666666666666,
+  "mean_ptok": 3433.5466666666666,
+  "mean_gtok": 310.47333333333336,
+  "mean_latency_s": 5.966973861058553,
+  "wall_s_per_item": 5.967153571446737,
+  "sum_latency_s": 895.046079158783
+ },
+ "context": {
+  "num_ctx": 8192,
+  "max_input_counted": 1720,
+  "max_input_plus_max_output": 1920,
+  "items_over_limit": 0,
+  "n_calls": 829,
+  "calls_reported_ne_counted": 0,
+  "calls_reported_lt_counted": 0,
+  "max_abs_diff_reported_vs_counted": 0
+ },
+ "signature": {
+  "graph": "m_graph",
+  "qent": true,
+  "early": false,
+  "reader_node": "kept_reader",
+  "prompt_sha": {
+   "plan": "cd03651ebd37a6ee",
+   "extract": "c4561e9c8ba0ba16",
+   "reader": "559613a01c10a21d"
+  }
+ },
+ "signature_id": "639a69fddd573bdc",
+ "signature_ids_in_trace": [
+  "639a69fddd573bdc"
+ ],
+ "events": {
+  "items": 150,
+  "early_abstain_items": 0,
+  "items_continued_after_broken_chain": 88,
+  "question_entity_skips": 14,
+  "items_with_question_entity_skip": 13,
+  "cot_reader_items": 0,
+  "kept_reader_items": 150
+ },
+ "resumed_from": 0
+}

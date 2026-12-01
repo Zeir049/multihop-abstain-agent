@@ -1,0 +1,88 @@
+{
+ "cond": "SOFTFIX",
+ "backend": "ollama",
+ "model": "qwen2.5-7b-pinned",
+ "split": "/root/vtool/eval/orders/o41",
+ "n_items": 150,
+ "workers": 1,
+ "wall_s": 490.1410822868347,
+ "peak_vram_gb": 7.4873046875,
+ "metrics": {
+  "EM": 0.52,
+  "F1": 0.5453157894736843,
+  "EM_answerable": 0.13333333333333333,
+  "F1_answerable": 0.18396491228070175,
+  "abstain_acc_unanswerable": 0.9066666666666666,
+  "false_abstain_rate": 0.6666666666666666,
+  "pair_joint_acc": 0.12,
+  "evidence_all_hit": 0.26666666666666666,
+  "evidence_recall": 0.5844444444444444,
+  "EM_2hop": 0.5128205128205128,
+  "EM_answerable_2hop": 0.15384615384615385,
+  "EM_3hop": 0.5434782608695652,
+  "EM_answerable_3hop": 0.08695652173913043,
+  "EM_4hop": 0.5,
+  "EM_answerable_4hop": 0.15384615384615385,
+  "mean_calls": 3.3533333333333335,
+  "mean_ptok": 3202.233333333333,
+  "mean_gtok": 160.9,
+  "mean_latency_s": 3.267426377932231,
+  "peak_vram_gb": 7.4873046875,
+  "n_items": 150,
+  "correct_total": 78.0,
+  "correct_answerable": 10.0,
+  "correct_unanswerable": 68.0,
+  "false_abstain": 50,
+  "pair_joint": 9,
+  "AnSf": 15.8,
+  "answered_rate": 0.21333333333333335,
+  "acc_when_answered": 0.3125,
+  "abstain_precision": 0.576271186440678,
+  "abstain_recall": 0.9066666666666666
+ },
+ "cost": {
+  "mean_calls": 3.3533333333333335,
+  "mean_ptok": 3202.233333333333,
+  "mean_gtok": 160.9,
+  "mean_latency_s": 3.267426377932231,
+  "wall_s_per_item": 3.267607215245565,
+  "sum_latency_s": 490.1139566898346
+ },
+ "context": {
+  "num_ctx": 8192,
+  "max_input_counted": 4332,
+  "max_input_plus_max_output": 4732,
+  "items_over_limit": 0,
+  "n_calls": 503,
+  "calls_reported_ne_counted": 0,
+  "calls_reported_lt_counted": 0,
+  "max_abs_diff_reported_vs_counted": 0
+ },
+ "fix": {
+  "items_triggered": 26,
+  "triggers": 26,
+  "results": {
+   "action": 9,
+   "final_answer": 17
+  }
+ },
+ "signature": {
+  "graph": "p1_graph",
+  "rule": "soft",
+  "fix": true,
+  "prompt_sha": {
+   "system": "71e15488c07b4223"
+  },
+  "stop": [
+   "Observation:",
+   "\nObservation"
+  ],
+  "max_searches": 6
+ },
+ "signature_id": "4d6ca2c98f08b892",
+ "signature_ids_in_trace": [
+  "4d6ca2c98f08b892"
+ ],
+ "events": null,
+ "resumed_from": 0
+}

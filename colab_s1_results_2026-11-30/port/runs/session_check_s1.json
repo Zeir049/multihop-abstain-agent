@@ -1,0 +1,27 @@
+{
+ "session": "1",
+ "run": "runs/session_check_s1_D.jsonl",
+ "reference": "ref/local_dev3_p20_D.jsonl",
+ "n": 40,
+ "same_pred": 39,
+ "same_calls": 35,
+ "threshold_same_pred": 36,
+ "stop_below": 30,
+ "stop": false,
+ "pass": true,
+ "differing_items": [
+  [
+   "2hop__115730_120682",
+   false
+  ]
+ ],
+ "env": "Tesla T4, 15360 MiB, 580.82.07\nollama version is 0.40.18\nqwen2.5-7b-pinned:latest      85f5fdb2e047    4.7 GB    3 minutes ago    \nqwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    3 minutes ago    \nFROM /root/.ollama/models/blobs/sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730\nPARAMETER repeat_penalty 1\nPARAMETER seed 0\nPARAMETER temperature 0\nPARAMETER top_k 1\nPARAMETER top_p 1\nPARAMETER num_ctx 8192\n",
+ "env_lines_differing": [
+  "Tesla T4, 15360 MiB, 580.82.07",
+  "qwen2.5-7b-pinned:latest      85f5fdb2e047    4.7 GB    3 minutes ago    ",
+  "qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    3 minutes ago    ",
+  "(reference) NVIDIA GeForce RTX 3060, 12288 MiB, 610.88",
+  "(reference) qwen2.5-7b-pinned:latest      85f5fdb2e047    4.7 GB    2 days ago    ",
+  "(reference) qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    2 days ago    "
+ ]
+}

@@ -1,0 +1,60 @@
+{"id": "2hop__96414_47902", "answerable": true, "answer": "Matt Damon", "p_yes": 0.0}
+{"id": "2hop__96414_47902", "answerable": false, "answer": "Jeremy Renner", "p_yes": 0.0}
+{"id": "2hop__785711_63853", "answerable": true, "answer": "Thaba Putsoa", "p_yes": 0.9999999831500459}
+{"id": "2hop__785711_63853", "answerable": false, "answer": "Orange River", "p_yes": 0.9996223642986386}
+{"id": "2hop__475808_71302", "answerable": true, "answer": "Vito Corleone", "p_yes": 0.0}
+{"id": "2hop__475808_71302", "answerable": false, "answer": "Not applicable", "p_yes": 0.0}
+{"id": "2hop__57543_158262", "answerable": true, "answer": "1848", "p_yes": 0.9998337677245697}
+{"id": "2hop__57543_158262", "answerable": false, "answer": "1848", "p_yes": 0.0}
+{"id": "2hop__25788_990", "answerable": true, "answer": "third generation", "p_yes": 0.9999994629528827}
+{"id": "2hop__25788_990", "answerable": false, "answer": "USB", "p_yes": 0.9808327281523754}
+{"id": "2hop__80637_19033", "answerable": true, "answer": "Great American Bash", "p_yes": 0.011025478265170847}
+{"id": "2hop__80637_19033", "answerable": false, "answer": "No answer in the documents provided addresses the specific question about a Money in the Bank Ladder Match win in 2008 or the location where the creator", "p_yes": 0.0632502631820157}
+{"id": "2hop__16581_16525", "answerable": true, "answer": "Abd al-Malik", "p_yes": 3.7842979862825036e-05}
+{"id": "2hop__16581_16525", "answerable": false, "answer": "Mu'awiyah", "p_yes": 0.0}
+{"id": "2hop__14121_15463", "answerable": true, "answer": "Hewlett Packard", "p_yes": 0.9999994604395777}
+{"id": "2hop__14121_15463", "answerable": false, "answer": "Apple", "p_yes": 0.0}
+{"id": "2hop__46376_158105", "answerable": true, "answer": "ease of use and enhanced support for Plug and Play", "p_yes": 1.0}
+{"id": "2hop__46376_158105", "answerable": false, "answer": "luxury and exclusivity", "p_yes": 0.0}
+{"id": "2hop__685045_19320", "answerable": true, "answer": "74th", "p_yes": 0.5799819730507311}
+{"id": "2hop__685045_19320", "answerable": false, "answer": "World University Rankings not provided", "p_yes": 0.0}
+{"id": "2hop__15368_17873", "answerable": true, "answer": "No significant event occurred.", "p_yes": 1.731249200842324e-07}
+{"id": "2hop__15368_17873", "answerable": false, "answer": "No relevant information provided.", "p_yes": 0.0}
+{"id": "2hop__861157_135481", "answerable": true, "answer": "Federation", "p_yes": 0.9999999929005244}
+{"id": "2hop__861157_135481", "answerable": false, "answer": "Sir Donald Bradman", "p_yes": 0.0}
+{"id": "2hop__613779_55984", "answerable": true, "answer": "Phil Hanseroth", "p_yes": 0.9999999923276013}
+{"id": "2hop__613779_55984", "answerable": false, "answer": "Tommy Lee James", "p_yes": 0.0}
+{"id": "2hop__96414_159054", "answerable": true, "answer": "The Bourne Supremacy", "p_yes": 1.2505266357561734e-05}
+{"id": "2hop__96414_159054", "answerable": false, "answer": "spy", "p_yes": 0.0}
+{"id": "2hop__556426_9237", "answerable": true, "answer": "September 2012", "p_yes": 1.0}
+{"id": "2hop__556426_9237", "answerable": false, "answer": "1855", "p_yes": 0.0}
+{"id": "2hop__5658_161105", "answerable": true, "answer": "72", "p_yes": 0.0016036999325408}
+{"id": "2hop__5658_161105", "answerable": false, "answer": "N/A", "p_yes": 0.0}
+{"id": "3hop2__38242_92991_76291", "answerable": true, "answer": "January 2007", "p_yes": 0.0014091149674982887}
+{"id": "3hop2__38242_92991_76291", "answerable": false, "answer": "1789", "p_yes": 2.2469447931751809e-07}
+{"id": "3hop2__92991_89854_76291", "answerable": true, "answer": "January 3, 2015", "p_yes": 0.0}
+{"id": "3hop2__92991_89854_76291", "answerable": false, "answer": "January 3, 2015", "p_yes": 1.7972787832618547e-07}
+{"id": "3hop1__398232_326948_78782", "answerable": true, "answer": "Edward Pakenham", "p_yes": 0.9999691685380915}
+{"id": "3hop1__398232_326948_78782", "answerable": false, "answer": "Edward Pakenham", "p_yes": 4.134021442979152e-06}
+{"id": "3hop2__855821_223623_162182", "answerable": true, "answer": "South Central Coast", "p_yes": 0.7439380370730126}
+{"id": "3hop2__855821_223623_162182", "answerable": false, "answer": "Central Highlands", "p_yes": 0.9637863135288006}
+{"id": "3hop1__159802_39743_24526", "answerable": true, "answer": "upper 40s\u2013lower 50s \u00b0F", "p_yes": 0.9999498596453393}
+{"id": "3hop1__159802_39743_24526", "answerable": false, "answer": "Data not available in the provided documents.", "p_yes": 0.6688054141112637}
+{"id": "3hop1__488744_443779_52195", "answerable": true, "answer": "Mari Alkatiri", "p_yes": 0.0009671146837599218}
+{"id": "3hop1__488744_443779_52195", "answerable": false, "answer": "No answer in the document.", "p_yes": 0.0}
+{"id": "3hop1__609479_503371_21711", "answerable": true, "answer": "15th century", "p_yes": 0.9996318643513752}
+{"id": "3hop1__609479_503371_21711", "answerable": false, "answer": "No answer in the document.", "p_yes": 5.2098040612993256e-05}
+{"id": "3hop1__53690_161697_85460", "answerable": true, "answer": "$59,039", "p_yes": 0.0}
+{"id": "3hop1__53690_161697_85460", "answerable": false, "answer": "$59,039", "p_yes": 0.0}
+{"id": "3hop1__865037_214799_259594", "answerable": true, "answer": "East Germany", "p_yes": 0.05109206956695158}
+{"id": "3hop1__865037_214799_259594", "answerable": false, "answer": "East Germany", "p_yes": 0.0705442154181606}
+{"id": "4hop1__58323_375563_161848_53331", "answerable": true, "answer": "1989", "p_yes": 0.9999844525997849}
+{"id": "4hop1__58323_375563_161848_53331", "answerable": false, "answer": "2011", "p_yes": 0.0}
+{"id": "4hop1__638706_378185_282674_759393", "answerable": true, "answer": "Appleton", "p_yes": 0.0}
+{"id": "4hop1__638706_378185_282674_759393", "answerable": false, "answer": "Appleton", "p_yes": 0.0}
+{"id": "4hop1__88342_49853_128008_80286", "answerable": true, "answer": "Pete Rose", "p_yes": 0.9991923750624768}
+{"id": "4hop1__88342_49853_128008_80286", "answerable": false, "answer": "Pete Rose", "p_yes": 0.9997327428912502}
+{"id": "4hop1__51465_53706_795904_580996", "answerable": true, "answer": "California", "p_yes": 9.57136449687312e-06}
+{"id": "4hop1__51465_53706_795904_580996", "answerable": false, "answer": "Sacramento", "p_yes": 2.852541054998595e-07}
+{"id": "4hop1__482815_624859_355213_203322", "answerable": true, "answer": "Rowan", "p_yes": 0.9968947565627915}
+{"id": "4hop1__482815_624859_355213_203322", "answerable": false, "answer": "Rowan", "p_yes": 0.0003980661958894529}

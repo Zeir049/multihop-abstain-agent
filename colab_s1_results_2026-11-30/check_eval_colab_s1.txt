@@ -1,0 +1,24 @@
+== runs (condition x order)
+ABSTAIN   o0   items 150 | sig 55de1175c96db383 | over8192 0 | reported<counted 0 | max_in 0 | s/item 0.00 | peak device VRAM 4.94GB | resumed_from 0 | OK
+ABSTAIN   o41  items 150 | sig 55de1175c96db383 | over8192 0 | reported<counted 0 | max_in 0 | s/item 0.00 | peak device VRAM 4.94GB | resumed_from 0 | OK
+ABSTAIN   o42  items 150 | sig 55de1175c96db383 | over8192 0 | reported<counted 0 | max_in 0 | s/item 0.00 | peak device VRAM 4.94GB | resumed_from 0 | OK
+P0        o0   items 150 | sig 39800b5ffc2b7ddd | over8192 0 | reported<counted 0 | max_in 82 | s/item 0.16 | peak device VRAM 4.94GB | resumed_from 0 | OK
+P0        o41  items 150 | sig 39800b5ffc2b7ddd | over8192 0 | reported<counted 0 | max_in 82 | s/item 0.16 | peak device VRAM 4.94GB | resumed_from 0 | OK
+P0        o42  items 150 | sig 39800b5ffc2b7ddd | over8192 0 | reported<counted 0 | max_in 82 | s/item 0.15 | peak device VRAM 4.94GB | resumed_from 0 | OK
+P1FIX     o0   items 150 | sig 50aba2909e0245f4 | over8192 0 | reported<counted 0 | max_in 3277 | s/item 4.75 | peak device VRAM 4.94GB | resumed_from 0 | OK
+P1FIX     o41  items 150 | sig 50aba2909e0245f4 | over8192 0 | reported<counted 0 | max_in 3166 | s/item 4.82 | peak device VRAM 4.94GB | resumed_from 0 | OK
+P1FIX     o42  items 150 | sig 50aba2909e0245f4 | over8192 0 | reported<counted 0 | max_in 3249 | s/item 4.81 | peak device VRAM 4.94GB | resumed_from 0 | OK
+D         o0   items 150 | sig 3f2d605d87ac0be8 | over8192 0 | reported<counted 0 | max_in 1532 | s/item 9.46 | peak device VRAM 4.95GB | resumed_from 0 | OK
+D         o41  items 150 | sig 3f2d605d87ac0be8 | over8192 0 | reported<counted 0 | max_in 1315 | s/item 9.30 | peak device VRAM 4.95GB | resumed_from 0 | OK
+D         o42  items 150 | sig 3f2d605d87ac0be8 | over8192 0 | reported<counted 0 | max_in 1403 | s/item 9.31 | peak device VRAM 4.95GB | resumed_from 0 | OK
+== session checks
+session 1: same pred 39/40 (>=36 pass, <30 stop) -> PASS
+== truncation rule and stop lines in session logs
+session_s1.log: truncation rule (start): 1 truncation line(s) before the session, 1 probe run(s) at 12541 tokens, other lines 0 -> OK
+session_s1.log: truncation rule (end): 0 truncation line(s) after the session start (line 371) -> OK
+session_s1.log: SESSION_DONE
+== bundle shas
+bundle_sha_s1.txt: 8969c7f4a4473587... code bundle (ok)
+bundle_sha_s1.txt: 9a50bcda877a4e4d... eval-set bundle (ok)
+ollama_ps_s1.txt | 100% GPU 8192 llamacpp 4 minutes from now
+RESULT: all technical checks passed

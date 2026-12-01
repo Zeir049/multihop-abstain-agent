@@ -1,0 +1,2 @@
+﻿P1 {'ref': 'runs/dev3_p20_local_P1.jsonl', 'identical_pred': 30, 'identical_calls': 36, 'n': 40} correct_total 16.0
+D {'ref': 'runs/dev3_p20_local_D.jsonl', 'identical_pred': 36, 'identical_calls': 31, 'n': 40} correct_total 23.0

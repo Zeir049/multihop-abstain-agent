@@ -1,0 +1,42 @@
+{
+ "seed": 2027,
+ "pool_k": 5,
+ "source": "musique_full_v1.0_dev.jsonl",
+ "source_sha256": "8cab31d56a3a1c4ef491b205a8dab3f1ac9c66e472098c6cf1de4e20294f7a4a",
+ "pairs": 30,
+ "n_items": 60,
+ "n_pools": 12,
+ "paragraphs_per_pool": [
+  100,
+  100,
+  100,
+  91,
+  100,
+  100,
+  100,
+  100,
+  99,
+  100,
+  100,
+  99
+ ],
+ "unanswerable_pool_draws": [
+  {
+   "attempt": 0,
+   "leaky_pools": 1,
+   "leaks": [
+    {
+     "item": "2hop__96414_47902",
+     "title": "The Bourne Ultimatum",
+     "kind": "same_text"
+    }
+   ]
+  },
+  {
+   "attempt": 1,
+   "leaky_pools": 0,
+   "leaks": []
+  }
+ ],
+ "final_leaks": 0
+}

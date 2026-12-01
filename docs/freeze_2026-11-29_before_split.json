@@ -1,0 +1,26 @@
+{
+ "frozen_at": "2026-11-29 20:08 KST",
+ "sha256": {
+  "port/run_port.py": "7d067ebf0216af6bbdab72a04800cd92ced777ce41907011caeed9abe8bc147d",
+  "port/m_graph.py": "1346065913f4edf309367889e04d4a85e4342c43778aa37d3699f996d4d433b7",
+  "port/p1_graph.py": "b7944711d362fda729fb40722a35f0477971ad3b21e68ec23b536427fd2b9aa8",
+  "port/p0_graph.py": "e8ab2a0b5d4b9cf6d27de6cb69883a938e79a67884c77464b49c2a51bc06d1c4",
+  "port/signature.py": "ccd6e9e86a7431ab68c3b3ad0ca41245a57bf967df921a76cf77a154084af965",
+  "port/backend.py": "76faf0e30b8e705dd5c1f00830560dfa43b50694b4c80d668336a3ff6b2b5b48",
+  "port/Modelfile": "0f1c7c2a7c816aad21249dc49c903046af6d9787af43c325a8455ae43043ac0d",
+  "port/ollama_setup_model.sh": "4a789dbcf08a4c6ee84e491a9fc85e49d64212b3b4aa8fbe28057f5f2d4f878c",
+  "port/run_dev3_full_seq.sh": "ea025c4382231e36b4c7c3bfb94ec2c6fb9a3303763e2ff42561f623c4ee5604",
+  "port/run_session.sh": "ef6b27f8731926f13ebe2e0c896856e7c56a645bbcd5dc577e014d60c8fd202e",
+  "port/session_check.py": "ebc1764c4e5488042391f16139265532a4abe29decd9dcd2f44a36a0f2772a7c",
+  "port/build_orders.py": "1486327c088a3b1bf7eaaea2427e6571386d45ecb2c6bf3dc9bcc64e3ce998f5",
+  "dev2/build_dev2.py": "dcbef9d39d8604fcb6cc419902e56179e0ce23b5aa6f5e4c611242f3d41e3a5f",
+  "agent/m_proto.py": "071c1def27481606a7923bf558265e39261935f11abb52a0e438e28a33de3563",
+  "agent/p1.py": "9fe5b0bbc1c76da7830eb5b061690a2950ae1873857eb71fa90ad0fda43740b0",
+  "agent/common.py": "f4fb47814280152be5f716088d82d850328d16c41980de781d4cd08c27a60f26",
+  "agent/fullread_probe.py": "245ba3116eb01062f0913d67e15c9e706871ffc5cb845ae30683a16b85044668",
+  "react/pilot.py": "9e07758fd7ffc54e5c2c8847cb2bf0bcde46d21888ed8732d78cd9041ae93e34",
+  "eval/scoring.py": "a5e21417f505a2a1ad7f352d8f365800cb25b6fcb9567b0eb0c02a5971c85aad",
+  "eval/scoring_v2.py": "4428e105cff4c0549344768741ec788c61ab2039234f1c58e35031923d417b91",
+  "docs/eval_analysis_plan.md": "5cbb0f23623e046181a8f465fa1e08e3b318b249b7b38fab47029021948963e8"
+ }
+}

@@ -1,0 +1,24 @@
+﻿{
+ "counted_input_tokens": 12541,
+ "num_ctx": 8192,
+ "num_predict": 32,
+ "reported_prompt_eval_count": 4098,
+ "response": "You09",
+ "done_reason": "stop",
+ "timing": {
+  "total_duration": 2.15,
+  "load_duration": 0.0,
+  "prompt_eval_count": 4098,
+  "prompt_eval_cached_count": 4,
+  "prompt_eval_duration": 2.07,
+  "eval_count": 4,
+  "eval_duration": 0.05
+ }
+}
+server log lines mentioning truncation:
+slot      release: id  2 | task 347 | stop processing: n_tokens = 713, truncated = 0
+slot      release: id  0 | task 407 | stop processing: n_tokens = 150, truncated = 0
+slot      release: id  1 | task 413 | stop processing: n_tokens = 190, truncated = 0
+time=2026-11-26T18:02:00.273+09:00 level=WARN source=llama_server.go:350 msg="truncating input prompt" limit=4098 prompt=12541 keep=4 new=4098
+slot      release: id  3 | task 585 | stop processing: n_tokens = 4101, truncated = 0
+

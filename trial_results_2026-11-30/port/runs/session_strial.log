@@ -1,0 +1,26 @@
+unchanged since freeze
+Tesla T4, 15360 MiB, 580.82.07
+ollama version is 0.40.18
+qwen2.5-7b-pinned:latest      85f5fdb2e047    4.7 GB    3 minutes ago    
+qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    3 minutes ago    
+FROM /root/.ollama/models/blobs/sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730
+PARAMETER top_p 1
+PARAMETER num_ctx 8192
+PARAMETER repeat_penalty 1
+PARAMETER seed 0
+PARAMETER temperature 0
+PARAMETER top_k 1
+{"cond": "D", "n_items": 40, "correct_total": 25.0, "correct_answerable": 7.0, "correct_unanswerable": 18.0, "false_abstain": 13, "pair_joint": 6, "AnSf": 30.0, "answered_rate": 0.225, "acc_when_answe
+session trial: same pred 39/40, same calls 35/40 -> PASS
+environment lines that differ: ['Tesla T4, 15360 MiB, 580.82.07', 'qwen2.5-7b-pinned:latest      85f5fdb2e047    4.7 GB    3 minutes ago    ', 'qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    3 minutes ago    ', '(reference) NVIDIA GeForce RTX 3060, 12288 MiB, 610.88', '(reference) qwen2.5-7b-pinned:latest      85f5fdb2e047    4.7 GB    2 days ago    ', '(reference) qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    2 days ago    ']
+{"cond": "ABSTAIN", "n_items": 10, "correct_total": 5.0, "correct_answerable": 0.0, "correct_unanswerable": 5.0, "false_abstain": 5, "pair_joint": 0, "AnSf": 0.0, "answered_rate": 0.0, "acc_when_answe
+{"cond": "P0", "n_items": 10, "correct_total": 4.0, "correct_answerable": 0.0, "correct_unanswerable": 4.0, "false_abstain": 4, "pair_joint": 0, "AnSf": 0.0, "answered_rate": 0.2, "acc_when_answered":
+{"cond": "P1", "n_items": 10, "correct_total": 3.0, "correct_answerable": 1.0, "correct_unanswerable": 2.0, "false_abstain": 3, "pair_joint": 0, "AnSf": 0.0, "answered_rate": 0.5, "acc_when_answered":
+{"cond": "P1FIX", "n_items": 10, "correct_total": 3.0, "correct_answerable": 1.0, "correct_unanswerable": 2.0, "false_abstain": 4, "pair_joint": 0, "AnSf": 0.0, "answered_rate": 0.4, "acc_when_answere
+{"cond": "SOFTFIX", "n_items": 10, "correct_total": 7.0, "correct_answerable": 2.0, "correct_unanswerable": 5.0, "false_abstain": 2, "pair_joint": 2, "AnSf": 40.0, "answered_rate": 0.3, "acc_when_answ
+{"cond": "D", "n_items": 10, "correct_total": 4.0, "correct_answerable": 0.0, "correct_unanswerable": 4.0, "false_abstain": 5, "pair_joint": 0, "AnSf": 0.0, "answered_rate": 0.1, "acc_when_answered": 
+{"cond": "DNOQENT", "n_items": 10, "correct_total": 4.0, "correct_answerable": 0.0, "correct_unanswerable": 4.0, "false_abstain": 5, "pair_joint": 0, "AnSf": 0.0, "answered_rate": 0.1, "acc_when_answe
+{"cond": "DNOEARLY", "n_items": 10, "correct_total": 3.0, "correct_answerable": 0.0, "correct_unanswerable": 3.0, "false_abstain": 5, "pair_joint": 0, "AnSf": 0.0, "answered_rate": 0.2, "acc_when_answ
+{"cond": "A", "n_items": 10, "correct_total": 5.0, "correct_answerable": 0.0, "correct_unanswerable": 5.0, "false_abstain": 3, "pair_joint": 0, "AnSf": 13.333, "answered_rate": 0.2, "acc_when_answered
+truncation warnings in server log: 1
+SESSION_DONE

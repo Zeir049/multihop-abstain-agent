@@ -1,0 +1,29 @@
+# environments and caches
+.venv/
+.venv-port/
+__pycache__/
+*.pyc
+
+# model weights (download separately; see port/README.md)
+models/
+
+# third-party data and code (MuSiQue raw files, CauAudit); fetch from their sources
+ext/
+
+# Ollama server logs (hundreds of MB, no results in them)
+logs/
+*ollama_serve*.log
+
+# large result archives whose contents are already in the repository
+local_eval_results_*.zip
+colab_s1_results_*/colab_results_s1.zip
+
+# kept local only: team documents and files containing local machine paths/usernames
+docs/team_proposal_merged.pdf
+docs/team_proposal_v5.pdf
+docs/NEXT_SESSION_PROMPT.md
+port/refreeze_bundle.sh
+port/rebuild_notebook.sh
+port/refreeze_stop30.sh
+port/copy_docs.sh
+docs/build/

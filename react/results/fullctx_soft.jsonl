@@ -1,0 +1,60 @@
+{"id": "2hop__96414_47902", "answerable": true, "final": "Matt Damon", "ptok": 2199, "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__96414_47902", "answerable": false, "final": "unanswerable", "ptok": 1844, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__785711_63853", "answerable": true, "final": "Orange River", "ptok": 1864, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__785711_63853", "answerable": false, "final": "unanswerable", "ptok": 1286, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__475808_71302", "answerable": true, "final": "Fredo Corleone", "ptok": 1857, "correct": false, "f1": 0.5, "abstained": false}
+{"id": "2hop__475808_71302", "answerable": false, "final": "unanswerable", "ptok": 1750, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__57543_158262", "answerable": true, "final": "1848", "ptok": 2557, "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__57543_158262", "answerable": false, "final": "unanswerable", "ptok": 2168, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__25788_990", "answerable": true, "final": "third generation", "ptok": 2992, "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__25788_990", "answerable": false, "final": "USB", "ptok": 2248, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__80637_19033", "answerable": true, "final": "unanswerable", "ptok": 3270, "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__80637_19033", "answerable": false, "final": "unanswerable", "ptok": 3278, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__16581_16525", "answerable": true, "final": "Abd al-Malik", "ptok": 4083, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__16581_16525", "answerable": false, "final": "unanswerable", "ptok": 3477, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__14121_15463", "answerable": true, "final": "unanswerable", "ptok": 3611, "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__14121_15463", "answerable": false, "final": "unanswerable", "ptok": 2669, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__46376_158105", "answerable": true, "final": "unanswerable", "ptok": 2858, "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__46376_158105", "answerable": false, "final": "unanswerable", "ptok": 2808, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__685045_19320", "answerable": true, "final": "unanswerable", "ptok": 2350, "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__685045_19320", "answerable": false, "final": "unanswerable", "ptok": 2299, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__15368_17873", "answerable": true, "final": "unanswerable", "ptok": 2985, "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__15368_17873", "answerable": false, "final": "unanswerable", "ptok": 3144, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__861157_135481", "answerable": true, "final": "Federation", "ptok": 3041, "correct": false, "f1": 0.5, "abstained": false}
+{"id": "2hop__861157_135481", "answerable": false, "final": "unanswerable", "ptok": 2263, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__613779_55984", "answerable": true, "final": "Phil Hanseroth", "ptok": 2128, "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__613779_55984", "answerable": false, "final": "unanswerable", "ptok": 2362, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__96414_159054", "answerable": true, "final": "unanswerable", "ptok": 2512, "correct": false, "f1": 0.0, "abstained": true}
+{"id": "2hop__96414_159054", "answerable": false, "final": "unanswerable", "ptok": 2633, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__556426_9237", "answerable": true, "final": "1914", "ptok": 2366, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "2hop__556426_9237", "answerable": false, "final": "unanswerable", "ptok": 2409, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "2hop__5658_161105", "answerable": true, "final": "72", "ptok": 2675, "correct": true, "f1": 1.0, "abstained": false}
+{"id": "2hop__5658_161105", "answerable": false, "final": "unanswerable", "ptok": 2624, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop2__38242_92991_76291", "answerable": true, "final": "unanswerable", "ptok": 2905, "correct": false, "f1": 0.0, "abstained": true}
+{"id": "3hop2__38242_92991_76291", "answerable": false, "final": "unanswerable", "ptok": 2790, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop2__92991_89854_76291", "answerable": true, "final": "unanswerable", "ptok": 2790, "correct": false, "f1": 0.0, "abstained": true}
+{"id": "3hop2__92991_89854_76291", "answerable": false, "final": "114th United States Congress", "ptok": 2897, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "3hop1__398232_326948_78782", "answerable": true, "final": "unanswerable", "ptok": 2383, "correct": false, "f1": 0.0, "abstained": true}
+{"id": "3hop1__398232_326948_78782", "answerable": false, "final": "unanswerable", "ptok": 2587, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop2__855821_223623_162182", "answerable": true, "final": "South Central Coast", "ptok": 1883, "correct": true, "f1": 1.0, "abstained": false}
+{"id": "3hop2__855821_223623_162182", "answerable": false, "final": "unanswerable", "ptok": 2027, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop1__159802_39743_24526", "answerable": true, "final": "40°F", "ptok": 4216, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "3hop1__159802_39743_24526", "answerable": false, "final": "47°F", "ptok": 2816, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "3hop1__488744_443779_52195", "answerable": true, "final": "Susilo Bambang Yudhoyono", "ptok": 3201, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "3hop1__488744_443779_52195", "answerable": false, "final": "unanswerable", "ptok": 2630, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop1__609479_503371_21711", "answerable": true, "final": "1400s", "ptok": 2534, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "3hop1__609479_503371_21711", "answerable": false, "final": "unanswerable", "ptok": 2200, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop1__53690_161697_85460", "answerable": true, "final": "unanswerable", "ptok": 2178, "correct": false, "f1": 0.0, "abstained": true}
+{"id": "3hop1__53690_161697_85460", "answerable": false, "final": "unanswerable", "ptok": 2226, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "3hop1__865037_214799_259594", "answerable": true, "final": "East Germany", "ptok": 2054, "correct": true, "f1": 1.0, "abstained": false}
+{"id": "3hop1__865037_214799_259594", "answerable": false, "final": "unanswerable", "ptok": 2271, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "4hop1__58323_375563_161848_53331", "answerable": true, "final": "1998", "ptok": 2657, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "4hop1__58323_375563_161848_53331", "answerable": false, "final": "1998", "ptok": 2528, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "4hop1__638706_378185_282674_759393", "answerable": true, "final": "Green Bay", "ptok": 1836, "correct": true, "f1": 1.0, "abstained": false}
+{"id": "4hop1__638706_378185_282674_759393", "answerable": false, "final": "unanswerable", "ptok": 1830, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "4hop1__88342_49853_128008_80286", "answerable": true, "final": "unanswerable", "ptok": 4410, "correct": false, "f1": 0.0, "abstained": true}
+{"id": "4hop1__88342_49853_128008_80286", "answerable": false, "final": "Pete Rose", "ptok": 3548, "correct": false, "f1": 0.0, "abstained": false}
+{"id": "4hop1__51465_53706_795904_580996", "answerable": true, "final": "unanswerable", "ptok": 2367, "correct": false, "f1": 0.0, "abstained": true}
+{"id": "4hop1__51465_53706_795904_580996", "answerable": false, "final": "unanswerable", "ptok": 2328, "correct": true, "f1": 1.0, "abstained": true}
+{"id": "4hop1__482815_624859_355213_203322", "answerable": true, "final": "unanswerable", "ptok": 1962, "correct": false, "f1": 0.0, "abstained": true}
+{"id": "4hop1__482815_624859_355213_203322", "answerable": false, "final": "unanswerable", "ptok": 2013, "correct": true, "f1": 1.0, "abstained": true}

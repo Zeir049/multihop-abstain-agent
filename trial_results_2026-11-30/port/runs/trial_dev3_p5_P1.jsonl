@@ -1,0 +1,10 @@
+{"id": "2hop__100274_14948", "answerable": true, "pred": "unanswerable", "retrieved": [45, 57, 81, 90], "calls": 2, "ptok": 709, "gtok": 120, "ctx_need_max": 975, "latency_s": 5.1110827922821045, "peak_vram_gb": 4.9423828125}
+{"id": "2hop__100274_14948", "answerable": false, "pred": "67°N", "retrieved": [28, 47, 83, 84], "calls": 2, "ptok": 816, "gtok": 165, "ctx_need_max": 1082, "latency_s": 7.179191589355469, "peak_vram_gb": 4.9423828125}
+{"id": "2hop__103162_48335", "answerable": true, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 129, "gtok": 47, "ctx_need_max": 529, "latency_s": 2.067012310028076, "peak_vram_gb": 4.9423828125}
+{"id": "2hop__103162_48335", "answerable": false, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 129, "gtok": 47, "ctx_need_max": 529, "latency_s": 2.0763726234436035, "peak_vram_gb": 4.9423828125}
+{"id": "2hop__103724_90561", "answerable": true, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 128, "gtok": 38, "ctx_need_max": 528, "latency_s": 1.7384428977966309, "peak_vram_gb": 4.9423828125}
+{"id": "2hop__103724_90561", "answerable": false, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 128, "gtok": 38, "ctx_need_max": 528, "latency_s": 1.771543264389038, "peak_vram_gb": 4.9423828125}
+{"id": "2hop__106929_9902", "answerable": true, "pred": "East Indies", "retrieved": [4, 15, 46, 71], "calls": 2, "ptok": 771, "gtok": 126, "ctx_need_max": 1034, "latency_s": 6.442166566848755, "peak_vram_gb": 4.9423828125}
+{"id": "2hop__106929_9902", "answerable": false, "pred": "", "retrieved": [1, 6, 13, 54], "calls": 2, "ptok": 725, "gtok": 70, "ctx_need_max": 988, "latency_s": 3.697211265563965, "peak_vram_gb": 4.9423828125}
+{"id": "2hop__10692_33145", "answerable": true, "pred": "", "retrieved": [16, 48, 70, 90], "calls": 2, "ptok": 891, "gtok": 51, "ctx_need_max": 1155, "latency_s": 2.954368829727173, "peak_vram_gb": 4.9423828125}
+{"id": "2hop__10692_33145", "answerable": false, "pred": "", "retrieved": [44, 48, 72, 92], "calls": 2, "ptok": 891, "gtok": 51, "ctx_need_max": 1155, "latency_s": 2.826888084411621, "peak_vram_gb": 4.9423828125}

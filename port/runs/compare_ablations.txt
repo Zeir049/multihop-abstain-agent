@@ -1,0 +1,6 @@
+D (refactored) vs frozen m3_research_qent_fc: same pred 98/100, same calls 100/100
+D-qent before final check vs frozen m3_research (no qent, no fc): same pred 98/100, same calls 100/100
+D-qent vs D (same backend): same pred 96/100, items where qent mattered in D (rule fired in D-qent only): 6
+D-early invariance: D did not abstain early on 50 items, same pred there 49/50; D abstained early on 50: D-early answered 19, steps marked chain_broken in D-early 50/50
+A vs offline A (dev3 first 50 pairs): same pred 99/100; items whose D part matched the frozen D run (same early-abstain decision and retrieved set) 98, same pred there 98/98; same raw CoT answer there 51/52
+P0 vs week-1 pilot P0: same pred 60/60

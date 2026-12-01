@@ -1,0 +1,96 @@
+{
+ "counted_input_tokens": 4141,
+ "num_ctx": 8192,
+ "num_predict": 32,
+ "reported_prompt_eval_count": 4141,
+ "response": "PELICAN-42",
+ "done_reason": "stop",
+ "timing": {
+  "total_duration": 155.93,
+  "load_duration": 60.52,
+  "prompt_eval_count": 4141,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 72.36,
+  "eval_count": 8,
+  "eval_duration": 23.01
+ }
+}
+server log lines mentioning truncation:
+llama_context: n_outputs_max_per_seq = 1
+llama_context: n_ctx_seq (8192) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+llama_context:  CUDA_Host  output buffer size =     0.58 MiB
+srv    load_model: context checkpoints enabled, max = 32, min spacing = 8192
+slot      release: id  0 | task 0 | stop processing: n_tokens = 4148, truncated = 0
+
+{
+ "counted_input_tokens": 5961,
+ "num_ctx": 8192,
+ "num_predict": 32,
+ "reported_prompt_eval_count": 5961,
+ "response": "PELICAN-42",
+ "done_reason": "stop",
+ "timing": {
+  "total_duration": 2.09,
+  "load_duration": 0.0,
+  "prompt_eval_count": 5961,
+  "prompt_eval_cached_count": 4116,
+  "prompt_eval_duration": 1.85,
+  "eval_count": 8,
+  "eval_duration": 0.21
+ }
+}
+server log lines mentioning truncation:
+llama_context: n_ctx_seq (8192) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+llama_context:  CUDA_Host  output buffer size =     0.58 MiB
+srv    load_model: context checkpoints enabled, max = 32, min spacing = 8192
+slot      release: id  0 | task 0 | stop processing: n_tokens = 4148, truncated = 0
+slot      release: id  0 | task 13 | stop processing: n_tokens = 5968, truncated = 0
+
+{
+ "counted_input_tokens": 7501,
+ "num_ctx": 8192,
+ "num_predict": 32,
+ "reported_prompt_eval_count": 7501,
+ "response": "PELICAN-42",
+ "done_reason": "stop",
+ "timing": {
+  "total_duration": 1.94,
+  "load_duration": 0.0,
+  "prompt_eval_count": 7501,
+  "prompt_eval_cached_count": 5936,
+  "prompt_eval_duration": 1.68,
+  "eval_count": 8,
+  "eval_duration": 0.22
+ }
+}
+server log lines mentioning truncation:
+llama_context:  CUDA_Host  output buffer size =     0.58 MiB
+srv    load_model: context checkpoints enabled, max = 32, min spacing = 8192
+slot      release: id  0 | task 0 | stop processing: n_tokens = 4148, truncated = 0
+slot      release: id  0 | task 13 | stop processing: n_tokens = 5968, truncated = 0
+slot      release: id  0 | task 23 | stop processing: n_tokens = 7508, truncated = 0
+
+{
+ "counted_input_tokens": 12541,
+ "num_ctx": 8192,
+ "num_predict": 32,
+ "reported_prompt_eval_count": 4098,
+ "response": "system",
+ "done_reason": "stop",
+ "timing": {
+  "total_duration": 3.83,
+  "load_duration": 0.0,
+  "prompt_eval_count": 4098,
+  "prompt_eval_cached_count": 4,
+  "prompt_eval_duration": 3.5,
+  "eval_count": 2,
+  "eval_duration": 0.02
+ }
+}
+server log lines mentioning truncation:
+slot      release: id  0 | task 0 | stop processing: n_tokens = 4148, truncated = 0
+slot      release: id  0 | task 13 | stop processing: n_tokens = 5968, truncated = 0
+slot      release: id  0 | task 23 | stop processing: n_tokens = 7508, truncated = 0
+time=2026-11-30T05:28:12.078Z level=WARN source=llama_server.go:350 msg="truncating input prompt" limit=4098 prompt=12541 keep=4 new=4098
+slot      release: id  0 | task 33 | stop processing: n_tokens = 4099, truncated = 0
+

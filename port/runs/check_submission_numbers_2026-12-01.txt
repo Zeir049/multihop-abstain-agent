@@ -1,0 +1,38 @@
+37/37 recomputed values found in the report as written
+OK      §5.2 Ollama Q4_K_M, scoring v2, D: | D | 335 | 64 | 271 | 171 | 59 | 22.8 | 0 |
+OK      §5.2 Ollama Q4_K_M, scoring v2, D 반복: | D 반복 | 333 | 64 | 269 | 171 | 57 | 22.0 | 0 |
+OK      §5.2 Ollama Q4_K_M, scoring v2, 전부 기권: | 전부 기권 | 300 | 0 | 300 | 300 | 0 | 0 | 0 |
+OK      §5.2 Ollama Q4_K_M, scoring v2, P1-fix: | P1-fix | 289 | 46 | 243 | 208 | 31 | 11.4 | 0 |
+OK      §5.2 Ollama Q4_K_M, scoring v2, P1-fix 반복: | P1-fix 반복 | 289 | 44 | 245 | 212 | 28 | 10.5 | 0 |
+OK      §5.2 Ollama Q4_K_M, scoring v2, 동결 P1: | 동결 P1 | 256 | 45 | 211 | 193 | 19 | 7.2 | 54 |
+OK      §6 Ollama, scoring v2, D (overall/ans/unans/false abstain/pair joint): 335 / 64 / 271 / 171 / 59
+OK      §6 Ollama, scoring v2, D − 최종 사슬 검사 (overall/ans/unans/false abstain/pair joint): 297 / 71 / 226 / 102 / 53
+OK      §6 Ollama, scoring v2, D − 질문 속 개체 제외 (overall/ans/unans/false abstain/pair joint): 329 / 64 / 265 / 168 / 56
+OK      §6 Ollama, scoring v2, D − 조기 기권 (overall/ans/unans/false abstain/pair joint): 264 / 81 / 183 / 125 / 42
+OK      §6 Ollama, scoring v2, A (overall/ans/unans/false abstain/pair joint): 346 / 76 / 270 / 170 / 67
+OK      §6 Ollama, scoring v2, 완화 P1-fix (overall/ans/unans/false abstain/pair joint): 300 / 80 / 220 / 149 / 50
+OK      §6 Ollama, scoring v2, P0 (overall/ans/unans/false abstain/pair joint): 258 / 10 / 248 / 248 / 0
+OK      §6 Ollama, scoring v2, 전부 기권 (overall/ans/unans/false abstain/pair joint): 300 / 0 / 300 / 300 / 0
+OK      §6 Ollama, scoring v2, P1-fix (overall/ans/unans/false abstain/pair joint): 289 / 46 / 243 / 208 / 31
+OK      §6 Ollama, scoring v2, 동결 P1 (overall/ans/unans/false abstain/pair joint): 256 / 45 / 211 / 193 / 19
+OK      §6 paired, Ollama, scoring v2, D vs − 최종 사슬 검사: overall [95%] | p: | +38 [+26, +51] | 7e-08 |
+OK      §6 paired, Ollama, scoring v2, D vs − 최종 사슬 검사: answerable | unanswerable cells of that row: −7 | +45 (report row: −7 | +45)
+OK      §6 paired, Ollama, scoring v2, D vs − 질문 속 개체 제외: overall [95%] | p: | +6 [−3, +15] | 0.29 |
+OK      §6 paired, Ollama, scoring v2, D vs − 질문 속 개체 제외: answerable | unanswerable cells of that row: 0 | +6 (report row: 0 | +6)
+OK      §6 paired, Ollama, scoring v2, D vs − 조기 기권: overall [95%] | p: | +71 [+53, +90] | 3.5e-11 |
+OK      §6 paired, Ollama, scoring v2, D vs − 조기 기권: answerable | unanswerable cells of that row: −17 | +88 (report row: −17 | +88)
+OK      §6 paired, Ollama, scoring v2, D vs A: overall [95%] | p: | −11 [−25, +3] | 0.16 |
+OK      §6 paired, Ollama, scoring v2, D vs A: answerable | unanswerable cells of that row: −12 | +1 (report row: −12 (p=0.043) | +1)
+OK      §6 paired, Ollama, scoring v2, D vs P1-fix: overall [95%] | p: | +46 [+26, +66] | 8.7e-05 |
+OK      §6 paired, Ollama, scoring v2, D vs P1-fix: answerable | unanswerable cells of that row: +18 | +28 (report row: +18 | +28)
+OK      §6 paired, Ollama, scoring v2, D vs 완화 P1-fix: overall [95%] | p: | +35 [+11, +59] | 0.0091 |
+OK      §6 paired, Ollama, scoring v2, D vs 완화 P1-fix: answerable | unanswerable cells of that row: −16 | +51 (report row: −16 | +51)
+OK      §6 paired, Ollama, scoring v2, D vs P0: overall [95%] | p: | +77 [+56, +98] | 2.4e-11 |
+OK      §6 paired, Ollama, scoring v2, D vs P0: answerable | unanswerable cells of that row: +54 | +23 (report row: +54 | +23)
+OK      §5.2 Ollama, scoring v2, H1 false abstain D vs P1-fix, sign test: H1 171 대 208, p=0.0011
+OK      §5.2 Ollama, scoring v2, H2 answerable D vs P1-fix, sign test: H2 64 대 46, p=0.03
+OK      §5.1 AWQ, scoring v1, D row: | D | 319 | 61 | 258 | 162 |
+OK      §5.1 AWQ, scoring v1, P1 row: | P1 | 270 | 31 | 239 | 214 |
+OK      §5.1 AWQ, scoring v2, D vs P1-fix total: 319 대 296
+OK      §5.1 AWQ, scoring v2, P1-fix false abstain (H1): H1 162 대 225
+OK      §5.1 AWQ, scoring v2, P1-fix (table §6 AWQ column): 296 / 36 / 260

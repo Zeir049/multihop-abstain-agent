@@ -1,0 +1,49 @@
+ollama_version: ollama version is 0.40.18
+--- ollama list
+NAME                          ID              SIZE      MODIFIED               
+qwen2.5-7b-pinned:latest      85f5fdb2e047    4.7 GB    Less than a second ago    
+qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    Less than a second ago    
+--- ollama show qwen2.5-7b-pinned
+  Model
+    architecture        qwen2          
+    parameters          7.6B           
+    context length      32768          
+    embedding length    3584           
+    quantization        Q4_K_M         
+    template source     go_template    
+
+  Capabilities
+    completion    
+    tools         
+
+  Parameters
+    top_k             1       
+    top_p             1       
+    num_ctx           8192    
+    repeat_penalty    1       
+    seed              0       
+    temperature       0       
+
+  System
+    You are Qwen, created by Alibaba Cloud. You are a helpful assistant.    
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
+--- Modelfile used
+FROM qwen2.5:7b-instruct-q4_K_M
+PARAMETER num_ctx 8192
+PARAMETER repeat_penalty 1.0
+PARAMETER temperature 0
+PARAMETER seed 0
+PARAMETER top_k 1
+PARAMETER top_p 1.0
+--- base model blob (GGUF)
+FROM /root/.ollama/models/blobs/sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730
+--- server env
+OLLAMA_NUM_PARALLEL=1 OLLAMA_CONTEXT_LENGTH=8192
+--- gpu
+name, memory.total [MiB], driver_version
+NVIDIA GeForce RTX 3060, 12288 MiB, 610.88

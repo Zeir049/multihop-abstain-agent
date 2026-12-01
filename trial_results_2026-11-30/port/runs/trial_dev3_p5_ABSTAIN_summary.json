@@ -1,0 +1,66 @@
+{
+ "cond": "ABSTAIN",
+ "backend": "ollama",
+ "model": null,
+ "split": "/root/vtool/dev3",
+ "n_items": 10,
+ "workers": 1,
+ "wall_s": 0.02460455894470215,
+ "peak_vram_gb": 4.9423828125,
+ "metrics": {
+  "EM": 0.5,
+  "F1": 0.5,
+  "EM_answerable": 0.0,
+  "F1_answerable": 0.0,
+  "abstain_acc_unanswerable": 1.0,
+  "false_abstain_rate": 1.0,
+  "pair_joint_acc": 0.0,
+  "evidence_all_hit": 0.0,
+  "evidence_recall": 0.0,
+  "EM_2hop": 0.5,
+  "EM_answerable_2hop": 0.0,
+  "mean_calls": 0.0,
+  "mean_ptok": 0.0,
+  "mean_gtok": 0.0,
+  "mean_latency_s": 3.314018249511719e-06,
+  "peak_vram_gb": 0.0,
+  "n_items": 10,
+  "correct_total": 5.0,
+  "correct_answerable": 0.0,
+  "correct_unanswerable": 5.0,
+  "false_abstain": 5,
+  "pair_joint": 0,
+  "AnSf": 0.0,
+  "answered_rate": 0.0,
+  "acc_when_answered": NaN,
+  "abstain_precision": 0.5,
+  "abstain_recall": 1.0
+ },
+ "cost": {
+  "mean_calls": 0.0,
+  "mean_ptok": 0.0,
+  "mean_gtok": 0.0,
+  "mean_latency_s": 3.314018249511719e-06,
+  "wall_s_per_item": 0.0024604558944702148,
+  "sum_latency_s": 3.314018249511719e-05
+ },
+ "context": {
+  "num_ctx": 8192,
+  "max_input_counted": 0,
+  "max_input_plus_max_output": 0,
+  "items_over_limit": 0,
+  "n_calls": 0,
+  "calls_reported_ne_counted": 0,
+  "calls_reported_lt_counted": 0,
+  "max_abs_diff_reported_vs_counted": 0
+ },
+ "signature": {
+  "graph": null
+ },
+ "signature_id": "55de1175c96db383",
+ "signature_ids_in_trace": [
+  "55de1175c96db383"
+ ],
+ "events": null,
+ "resumed_from": 0
+}

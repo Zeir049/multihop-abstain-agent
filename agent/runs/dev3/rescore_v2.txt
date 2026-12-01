@@ -1,0 +1,6 @@
+﻿sha256 check of frozen scoring.py is unchanged: see docs; v2 only wraps it
+cot_gatefree.jsonl               changed items 0  overall v1 111 -> v2 111  []
+m3_research.jsonl                changed items 0  overall v1 261 -> v2 261  []
+m3_research_qent_fc.jsonl        changed items 0  overall v1 319 -> v2 319  []
+p1_text_strict.jsonl             changed items 1  overall v1 270 -> v2 269  [('2hop__136294_84128', True)]
+fixed P1 overall: worst 269, best 305, expected 288.6 (non-empty correct rate answerable 0.105, unanswerable 0.857); D 319 -> D lead worst +14, expected +30.4, best +50

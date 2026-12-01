@@ -1,0 +1,86 @@
+{
+ "cond": "DNOQENT",
+ "backend": "ollama",
+ "model": "qwen2.5-7b-pinned",
+ "split": "/root/vtool/eval/orders/o41",
+ "n_items": 150,
+ "workers": 1,
+ "wall_s": 630.3688805103302,
+ "peak_vram_gb": 6.666015625,
+ "metrics": {
+  "EM": 0.52,
+  "F1": 0.5592352092352093,
+  "EM_answerable": 0.14666666666666667,
+  "F1_answerable": 0.22513708513708514,
+  "abstain_acc_unanswerable": 0.8933333333333333,
+  "false_abstain_rate": 0.6133333333333333,
+  "pair_joint_acc": 0.13333333333333333,
+  "evidence_all_hit": 0.5466666666666666,
+  "evidence_recall": 0.7766666666666664,
+  "EM_2hop": 0.5128205128205128,
+  "EM_answerable_2hop": 0.15384615384615385,
+  "EM_3hop": 0.5434782608695652,
+  "EM_answerable_3hop": 0.21739130434782608,
+  "EM_4hop": 0.5,
+  "EM_answerable_4hop": 0.0,
+  "mean_calls": 3.7666666666666666,
+  "mean_ptok": 2109.133333333333,
+  "mean_gtok": 225.70666666666668,
+  "mean_latency_s": 4.202273106575012,
+  "peak_vram_gb": 6.666015625,
+  "n_items": 150,
+  "correct_total": 78.0,
+  "correct_answerable": 11.0,
+  "correct_unanswerable": 67.0,
+  "false_abstain": 46,
+  "pair_joint": 10,
+  "AnSf": 20.7994227994228,
+  "answered_rate": 0.24666666666666667,
+  "acc_when_answered": 0.2972972972972973,
+  "abstain_precision": 0.5929203539823009,
+  "abstain_recall": 0.8933333333333333
+ },
+ "cost": {
+  "mean_calls": 3.7666666666666666,
+  "mean_ptok": 2109.133333333333,
+  "mean_gtok": 225.70666666666668,
+  "mean_latency_s": 4.202273106575012,
+  "wall_s_per_item": 4.202459203402201,
+  "sum_latency_s": 630.3409659862518
+ },
+ "context": {
+  "num_ctx": 8192,
+  "max_input_counted": 1622,
+  "max_input_plus_max_output": 1822,
+  "items_over_limit": 0,
+  "n_calls": 565,
+  "calls_reported_ne_counted": 0,
+  "calls_reported_lt_counted": 0,
+  "max_abs_diff_reported_vs_counted": 0
+ },
+ "signature": {
+  "graph": "m_graph",
+  "qent": false,
+  "early": true,
+  "reader_node": "kept_reader",
+  "prompt_sha": {
+   "plan": "cd03651ebd37a6ee",
+   "extract": "c4561e9c8ba0ba16",
+   "reader": "559613a01c10a21d"
+  }
+ },
+ "signature_id": "fddff43443d54213",
+ "signature_ids_in_trace": [
+  "fddff43443d54213"
+ ],
+ "events": {
+  "items": 150,
+  "early_abstain_items": 89,
+  "items_continued_after_broken_chain": 0,
+  "question_entity_skips": 0,
+  "items_with_question_entity_skip": 0,
+  "cot_reader_items": 0,
+  "kept_reader_items": 61
+ },
+ "resumed_from": 0
+}

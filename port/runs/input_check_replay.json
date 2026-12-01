@@ -1,0 +1,142 @@
+[
+ {
+  "id": "2hop__106929_9902",
+  "answerable": true,
+  "distinct": 1,
+  "existing": 0,
+  "confirmation": 5
+ },
+ {
+  "id": "2hop__157699_56335",
+  "answerable": true,
+  "distinct": 1,
+  "existing": 0,
+  "confirmation": 5
+ },
+ {
+  "id": "2hop__299366_404718",
+  "answerable": true,
+  "distinct": 1,
+  "existing": 0,
+  "confirmation": 5
+ },
+ {
+  "id": "2hop__5453_665779",
+  "answerable": true,
+  "distinct": 1,
+  "existing": 0,
+  "confirmation": 5
+ },
+ {
+  "id": "2hop__67755_76249",
+  "answerable": false,
+  "distinct": 1,
+  "existing": 0,
+  "confirmation": 5
+ },
+ {
+  "id": "2hop__68083_86951",
+  "answerable": true,
+  "distinct": 2,
+  "existing": 4,
+  "confirmation": 1
+ },
+ {
+  "id": "2hop__70082_2578",
+  "answerable": true,
+  "distinct": 2,
+  "existing": 0,
+  "confirmation": 1
+ },
+ {
+  "id": "2hop__92405_607800",
+  "answerable": true,
+  "distinct": 1,
+  "existing": 5,
+  "confirmation": 0
+ },
+ {
+  "id": "3hop1__157791_56750_44492",
+  "answerable": false,
+  "distinct": 1,
+  "existing": 0,
+  "confirmation": 5
+ },
+ {
+  "id": "3hop1__161632_466282_70752",
+  "answerable": true,
+  "distinct": 2,
+  "existing": 0,
+  "confirmation": 1
+ },
+ {
+  "id": "3hop1__465348_750612_131877",
+  "answerable": true,
+  "distinct": 2,
+  "existing": 4,
+  "confirmation": 1
+ },
+ {
+  "id": "3hop1__61181_677201_90941",
+  "answerable": true,
+  "distinct": 1,
+  "existing": 0,
+  "confirmation": 5
+ },
+ {
+  "id": "3hop1__701129_146907_1860",
+  "answerable": true,
+  "distinct": 1,
+  "existing": 0,
+  "confirmation": 5
+ },
+ {
+  "id": "3hop1__706183_20196_21082",
+  "answerable": false,
+  "distinct": 2,
+  "existing": 1,
+  "confirmation": 4
+ },
+ {
+  "id": "3hop1__75023_58494_56363",
+  "answerable": false,
+  "distinct": 2,
+  "existing": 1,
+  "confirmation": 4
+ },
+ {
+  "id": "3hop1__94551_65225_91649",
+  "answerable": true,
+  "distinct": 1,
+  "existing": 0,
+  "confirmation": 5
+ },
+ {
+  "id": "3hop1__94551_65225_91649",
+  "answerable": false,
+  "distinct": 1,
+  "existing": 0,
+  "confirmation": 5
+ },
+ {
+  "id": "3hop2__136850_51280_242202",
+  "answerable": true,
+  "distinct": 2,
+  "existing": 4,
+  "confirmation": 1
+ },
+ {
+  "id": "4hop3__370066_20196_9998_46960",
+  "answerable": true,
+  "distinct": 2,
+  "existing": 0,
+  "confirmation": 1
+ },
+ {
+  "id": "4hop3__401611_100414_18393_54090",
+  "answerable": false,
+  "distinct": 1,
+  "existing": 0,
+  "confirmation": 5
+ }
+]

@@ -1,0 +1,100 @@
+{"id": "2hop__103203_23142", "answerable": true, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 126, "gtok": 42}
+{"id": "2hop__103203_23142", "answerable": false, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 126, "gtok": 42}
+{"id": "2hop__106439_3836", "answerable": true, "pred": "unanswerable", "retrieved": [0, 13, 43, 53], "calls": 2, "ptok": 822, "gtok": 73}
+{"id": "2hop__106439_3836", "answerable": false, "pred": "unanswerable", "retrieved": [4, 7, 9, 53], "calls": 2, "ptok": 914, "gtok": 73}
+{"id": "2hop__127596_34874", "answerable": true, "pred": "unanswerable", "retrieved": [6, 26, 28, 35], "calls": 2, "ptok": 846, "gtok": 119}
+{"id": "2hop__127596_34874", "answerable": false, "pred": "unanswerable", "retrieved": [31, 40, 43, 56, 59, 61, 73, 91], "calls": 4, "ptok": 4883, "gtok": 262}
+{"id": "2hop__129510_68900", "answerable": true, "pred": "unanswerable", "retrieved": [2, 13, 59, 86], "calls": 2, "ptok": 966, "gtok": 73}
+{"id": "2hop__129510_68900", "answerable": false, "pred": "unanswerable", "retrieved": [9, 21, 27, 29, 37, 40, 71, 82], "calls": 7, "ptok": 11809, "gtok": 278}
+{"id": "2hop__143763_619679", "answerable": true, "pred": "Impulse!", "retrieved": [24, 65, 83, 92], "calls": 2, "ptok": 564, "gtok": 84}
+{"id": "2hop__143763_619679", "answerable": false, "pred": "unanswerable", "retrieved": [12, 41, 52, 87], "calls": 2, "ptok": 925, "gtok": 87}
+{"id": "2hop__167272_53519", "answerable": true, "pred": "hydroelectric power", "retrieved": [3, 28, 46, 53, 60, 76, 90], "calls": 4, "ptok": 3764, "gtok": 210}
+{"id": "2hop__167272_53519", "answerable": false, "pred": "unanswerable", "retrieved": [25, 29, 39, 48], "calls": 2, "ptok": 675, "gtok": 112}
+{"id": "2hop__226582_79562", "answerable": true, "pred": "unanswerable", "retrieved": [33, 75, 80, 98], "calls": 2, "ptok": 697, "gtok": 95}
+{"id": "2hop__226582_79562", "answerable": false, "pred": "unanswerable", "retrieved": [11, 24, 91, 97], "calls": 2, "ptok": 608, "gtok": 95}
+{"id": "2hop__227658_542971", "answerable": true, "pred": "unanswerable", "retrieved": [26, 40, 50, 55], "calls": 2, "ptok": 1103, "gtok": 108}
+{"id": "2hop__227658_542971", "answerable": false, "pred": "unanswerable", "retrieved": [4, 14, 51, 60, 72, 79, 83, 97], "calls": 3, "ptok": 1580, "gtok": 150}
+{"id": "2hop__242740_5365", "answerable": true, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 126, "gtok": 49}
+{"id": "2hop__242740_5365", "answerable": false, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 126, "gtok": 49}
+{"id": "2hop__2542_44959", "answerable": true, "pred": "unanswerable", "retrieved": [5, 74, 90, 92, 93], "calls": 4, "ptok": 4559, "gtok": 98}
+{"id": "2hop__2542_44959", "answerable": false, "pred": "unanswerable", "retrieved": [9, 18, 43, 88], "calls": 2, "ptok": 1000, "gtok": 112}
+{"id": "2hop__255095_126102", "answerable": true, "pred": "President Hassan Sheikh Mohamud and Prime Minister Abdiweli Sheikh Ahmed control Somalia.", "retrieved": [11, 14, 33, 39, 42, 54], "calls": 3, "ptok": 1515, "gtok": 153}
+{"id": "2hop__255095_126102", "answerable": false, "pred": "the Armed Forces of Somalia", "retrieved": [20, 21, 26, 50, 57, 91], "calls": 3, "ptok": 1764, "gtok": 135}
+{"id": "2hop__26310_83050", "answerable": true, "pred": "unanswerable", "retrieved": [15, 44, 47, 51], "calls": 2, "ptok": 973, "gtok": 69}
+{"id": "2hop__26310_83050", "answerable": false, "pred": "unanswerable", "retrieved": [58, 75, 84, 98], "calls": 2, "ptok": 913, "gtok": 69}
+{"id": "2hop__27372_34883", "answerable": true, "pred": "unanswerable", "retrieved": [1, 24, 30, 38], "calls": 2, "ptok": 1052, "gtok": 113}
+{"id": "2hop__27372_34883", "answerable": false, "pred": "unanswerable", "retrieved": [12, 28, 35, 38], "calls": 2, "ptok": 890, "gtok": 119}
+{"id": "2hop__28974_59154", "answerable": true, "pred": "unanswerable", "retrieved": [26, 71, 82, 83], "calls": 2, "ptok": 1108, "gtok": 172}
+{"id": "2hop__28974_59154", "answerable": false, "pred": "unanswerable", "retrieved": [18, 56, 61, 88], "calls": 2, "ptok": 854, "gtok": 170}
+{"id": "2hop__340854_60047", "answerable": true, "pred": "", "retrieved": [10, 15, 58, 60], "calls": 2, "ptok": 753, "gtok": 76}
+{"id": "2hop__340854_60047", "answerable": false, "pred": "", "retrieved": [60, 61, 87, 96], "calls": 2, "ptok": 753, "gtok": 76}
+{"id": "2hop__347539_158749", "answerable": true, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 133, "gtok": 60}
+{"id": "2hop__347539_158749", "answerable": false, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 133, "gtok": 60}
+{"id": "2hop__424739_36741", "answerable": true, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 127, "gtok": 46}
+{"id": "2hop__424739_36741", "answerable": false, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 127, "gtok": 46}
+{"id": "2hop__441819_82027", "answerable": true, "pred": "unanswerable", "retrieved": [1, 12, 79, 99], "calls": 2, "ptok": 893, "gtok": 117}
+{"id": "2hop__441819_82027", "answerable": false, "pred": "unanswerable", "retrieved": [16, 48, 65, 67], "calls": 2, "ptok": 988, "gtok": 102}
+{"id": "2hop__549360_37261", "answerable": true, "pred": "unanswerable", "retrieved": [23, 25, 62, 81], "calls": 2, "ptok": 955, "gtok": 94}
+{"id": "2hop__549360_37261", "answerable": false, "pred": "unanswerable", "retrieved": [18, 33, 65, 96], "calls": 2, "ptok": 1008, "gtok": 89}
+{"id": "2hop__599824_47878", "answerable": true, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 127, "gtok": 66}
+{"id": "2hop__599824_47878", "answerable": false, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 127, "gtok": 66}
+{"id": "2hop__621697_351187", "answerable": true, "pred": "Bernalillo County, New Mexico", "retrieved": [12, 61, 64, 90], "calls": 2, "ptok": 840, "gtok": 85}
+{"id": "2hop__621697_351187", "answerable": false, "pred": "unanswerable", "retrieved": [34, 56, 63, 90], "calls": 2, "ptok": 572, "gtok": 92}
+{"id": "2hop__660296_36180", "answerable": true, "pred": "unanswerable", "retrieved": [12, 46, 66, 82], "calls": 2, "ptok": 595, "gtok": 72}
+{"id": "2hop__660296_36180", "answerable": false, "pred": "unanswerable", "retrieved": [8, 45, 81, 93], "calls": 2, "ptok": 901, "gtok": 84}
+{"id": "2hop__765430_776926", "answerable": true, "pred": "Urner Alps", "retrieved": [0, 1, 56, 74], "calls": 2, "ptok": 739, "gtok": 79}
+{"id": "2hop__765430_776926", "answerable": false, "pred": "Eifel range", "retrieved": [0, 1, 2, 3], "calls": 2, "ptok": 610, "gtok": 98}
+{"id": "2hop__828369_276103", "answerable": true, "pred": "Washington County", "retrieved": [6, 21, 31, 43], "calls": 2, "ptok": 845, "gtok": 53}
+{"id": "2hop__828369_276103", "answerable": false, "pred": "North Kingstown", "retrieved": [67, 68, 83, 86], "calls": 2, "ptok": 643, "gtok": 54}
+{"id": "2hop__8531_24846", "answerable": true, "pred": "unanswerable", "retrieved": [2, 25, 79, 89], "calls": 2, "ptok": 988, "gtok": 107}
+{"id": "2hop__8531_24846", "answerable": false, "pred": "unanswerable", "retrieved": [17, 21, 43, 80], "calls": 2, "ptok": 1044, "gtok": 107}
+{"id": "2hop__96774_127733", "answerable": true, "pred": "unanswerable", "retrieved": [4, 14, 30, 33, 35, 68, 95], "calls": 4, "ptok": 3174, "gtok": 195}
+{"id": "2hop__96774_127733", "answerable": false, "pred": "unanswerable", "retrieved": [6, 43, 47, 81], "calls": 2, "ptok": 786, "gtok": 98}
+{"id": "3hop1__14045_93667_666248", "answerable": true, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 138, "gtok": 82}
+{"id": "3hop1__14045_93667_666248", "answerable": false, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 138, "gtok": 82}
+{"id": "3hop1__151220_121192_318073", "answerable": true, "pred": "unanswerable", "retrieved": [34, 67, 73, 88], "calls": 3, "ptok": 1877, "gtok": 122}
+{"id": "3hop1__151220_121192_318073", "answerable": false, "pred": "unanswerable", "retrieved": [11, 14, 23, 73], "calls": 3, "ptok": 1703, "gtok": 122}
+{"id": "3hop1__32375_56765_148411", "answerable": true, "pred": "unanswerable", "retrieved": [37, 55, 58, 87], "calls": 2, "ptok": 763, "gtok": 144}
+{"id": "3hop1__32375_56765_148411", "answerable": false, "pred": "unanswerable", "retrieved": [54, 64, 75, 76], "calls": 2, "ptok": 688, "gtok": 144}
+{"id": "3hop1__339367_707133_33297", "answerable": true, "pred": "unanswerable", "retrieved": [3, 51, 84, 85], "calls": 2, "ptok": 584, "gtok": 84}
+{"id": "3hop1__339367_707133_33297", "answerable": false, "pred": "unanswerable", "retrieved": [3, 68, 89, 94], "calls": 2, "ptok": 584, "gtok": 84}
+{"id": "3hop1__382240_434040_92389", "answerable": true, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 133, "gtok": 74}
+{"id": "3hop1__382240_434040_92389", "answerable": false, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 133, "gtok": 74}
+{"id": "3hop1__478606_751065_666248", "answerable": true, "pred": "Buckingham Palace", "retrieved": [14, 49, 52, 54, 71, 85, 98, 99], "calls": 3, "ptok": 1735, "gtok": 100}
+{"id": "3hop1__478606_751065_666248", "answerable": false, "pred": "Windsor Castle", "retrieved": [20, 29, 30, 39, 61, 66, 82, 96], "calls": 3, "ptok": 1620, "gtok": 96}
+{"id": "3hop1__575510_144910_3684", "answerable": true, "pred": "unanswerable", "retrieved": [20, 36, 41, 50, 60, 65, 75, 88, 93, 96, 98], "calls": 6, "ptok": 9817, "gtok": 336}
+{"id": "3hop1__575510_144910_3684", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 13, 20, 22, 26, 73, 76, 85, 86, 93], "calls": 7, "ptok": 12049, "gtok": 159}
+{"id": "3hop1__599353_365852_307099", "answerable": true, "pred": "unanswerable", "retrieved": [48, 56, 66, 89, 97, 98], "calls": 5, "ptok": 4287, "gtok": 216}
+{"id": "3hop1__599353_365852_307099", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 16, 32, 34, 65, 69, 73, 76, 83, 95], "calls": 6, "ptok": 5950, "gtok": 282}
+{"id": "3hop1__63235_64942_386638", "answerable": true, "pred": "unanswerable", "retrieved": [2, 13, 25, 35, 39, 54, 81, 86, 90, 94], "calls": 4, "ptok": 5229, "gtok": 201}
+{"id": "3hop1__63235_64942_386638", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 5, 17, 25, 56, 59], "calls": 4, "ptok": 3876, "gtok": 260}
+{"id": "3hop1__65149_55814_632017", "answerable": true, "pred": "unanswerable", "retrieved": [18, 28, 31, 42], "calls": 2, "ptok": 867, "gtok": 109}
+{"id": "3hop1__65149_55814_632017", "answerable": false, "pred": "unanswerable", "retrieved": [16, 47, 54, 59], "calls": 2, "ptok": 837, "gtok": 93}
+{"id": "3hop1__662041_818753_71981", "answerable": true, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 139, "gtok": 80}
+{"id": "3hop1__662041_818753_71981", "answerable": false, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 139, "gtok": 80}
+{"id": "3hop1__725408_101762_161232", "answerable": true, "pred": "1949", "retrieved": [4, 5, 21, 47, 52, 70, 83, 84], "calls": 3, "ptok": 1693, "gtok": 175}
+{"id": "3hop1__725408_101762_161232", "answerable": false, "pred": "1949", "retrieved": [1, 2, 16, 46, 48, 56, 64, 78], "calls": 3, "ptok": 1792, "gtok": 195}
+{"id": "3hop1__808857_861630_87032", "answerable": true, "pred": "unanswerable", "retrieved": [42, 62, 65, 91], "calls": 2, "ptok": 876, "gtok": 88}
+{"id": "3hop1__808857_861630_87032", "answerable": false, "pred": "unanswerable", "retrieved": [13, 14, 67, 99], "calls": 2, "ptok": 1192, "gtok": 100}
+{"id": "3hop1__92903_53576_21544", "answerable": true, "pred": "1377", "retrieved": [1, 41, 51, 58], "calls": 2, "ptok": 998, "gtok": 134}
+{"id": "3hop1__92903_53576_21544", "answerable": false, "pred": "1377", "retrieved": [29, 36, 94, 97], "calls": 2, "ptok": 1051, "gtok": 133}
+{"id": "3hop1__94551_65225_158841", "answerable": true, "pred": "unanswerable", "retrieved": [0, 1, 2, 23, 36, 48, 83], "calls": 3, "ptok": 2494, "gtok": 186}
+{"id": "3hop1__94551_65225_158841", "answerable": false, "pred": "unanswerable", "retrieved": [5, 32, 34, 57], "calls": 2, "ptok": 869, "gtok": 117}
+{"id": "4hop1__14045_93667_695397_82365", "answerable": true, "pred": "unanswerable", "retrieved": [3, 6, 8, 14, 26, 42, 45, 64, 68, 79], "calls": 5, "ptok": 7373, "gtok": 233}
+{"id": "4hop1__14045_93667_695397_82365", "answerable": false, "pred": "", "retrieved": [10, 35, 71, 80], "calls": 2, "ptok": 850, "gtok": 47}
+{"id": "4hop1__404363_705261_41881_22347", "answerable": true, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 143, "gtok": 110}
+{"id": "4hop1__404363_705261_41881_22347", "answerable": false, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 143, "gtok": 110}
+{"id": "4hop1__493923_300471_136629_808442", "answerable": true, "pred": "unanswerable", "retrieved": [2, 42, 55, 77], "calls": 2, "ptok": 1003, "gtok": 150}
+{"id": "4hop1__493923_300471_136629_808442", "answerable": false, "pred": "unanswerable", "retrieved": [23, 47, 60, 71], "calls": 2, "ptok": 1141, "gtok": 151}
+{"id": "4hop1__50730_237961_439667_40232", "answerable": true, "pred": "", "retrieved": [11, 24, 46, 63], "calls": 2, "ptok": 788, "gtok": 90}
+{"id": "4hop1__50730_237961_439667_40232", "answerable": false, "pred": "unanswerable", "retrieved": [1, 3, 51, 81], "calls": 4, "ptok": 3519, "gtok": 262}
+{"id": "4hop2__10725_41193_484788_26397", "answerable": true, "pred": "hospital", "retrieved": [2, 7, 11, 14, 24, 25, 27, 31, 35, 45, 50, 81], "calls": 4, "ptok": 3923, "gtok": 206}
+{"id": "4hop2__10725_41193_484788_26397", "answerable": false, "pred": "academic health science centre", "retrieved": [20, 21, 25, 27, 30, 55, 59, 63, 67, 71, 74, 98], "calls": 4, "ptok": 3925, "gtok": 193}
+{"id": "4hop2__724536_733536_75897_36009", "answerable": true, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 141, "gtok": 77}
+{"id": "4hop2__724536_733536_75897_36009", "answerable": false, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 141, "gtok": 77}
+{"id": "4hop3__100784_75897_8509_19700", "answerable": true, "pred": "unanswerable", "retrieved": [11, 29, 37, 48], "calls": 2, "ptok": 1118, "gtok": 148}
+{"id": "4hop3__100784_75897_8509_19700", "answerable": false, "pred": "unanswerable", "retrieved": [0, 10, 11, 17, 48, 51, 60, 72], "calls": 3, "ptok": 2771, "gtok": 187}
+{"id": "4hop3__132344_32223_21987_831253", "answerable": true, "pred": "First French Empire", "retrieved": [14, 23, 32, 64, 90, 94], "calls": 3, "ptok": 2461, "gtok": 270}
+{"id": "4hop3__132344_32223_21987_831253", "answerable": false, "pred": "First French Republic", "retrieved": [11, 43, 86, 95], "calls": 2, "ptok": 1041, "gtok": 231}
+{"id": "4hop3__493923_300471_532290_62462", "answerable": true, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 143, "gtok": 93}
+{"id": "4hop3__493923_300471_532290_62462", "answerable": false, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 143, "gtok": 93}

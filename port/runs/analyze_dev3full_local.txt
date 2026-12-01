@@ -1,0 +1,43 @@
+== Ollama Q4_K_M, sequential, dev3 full (scoring v2)
+ABSTAIN    {'overall': 300.0, 'answerable': 0.0, 'unanswerable': 300.0, 'false_abstain': 300, 'pair_joint': 0, 'AnSf': 0.0, 'empty': 0}
+P1         {'overall': 256.0, 'answerable': 45.0, 'unanswerable': 211.0, 'false_abstain': 193, 'pair_joint': 19, 'AnSf': 7.19, 'empty': 54}
+P1FIX      {'overall': 289.0, 'answerable': 46.0, 'unanswerable': 243.0, 'false_abstain': 208, 'pair_joint': 31, 'AnSf': 11.36, 'empty': 0}
+D          {'overall': 335.0, 'answerable': 64.0, 'unanswerable': 271.0, 'false_abstain': 171, 'pair_joint': 59, 'AnSf': 22.8, 'empty': 0}
+P1FIX_rep  {'overall': 289.0, 'answerable': 44.0, 'unanswerable': 245.0, 'false_abstain': 212, 'pair_joint': 28, 'AnSf': 10.45, 'empty': 0}
+D_rep      {'overall': 333.0, 'answerable': 64.0, 'unanswerable': 269.0, 'false_abstain': 171, 'pair_joint': 57, 'AnSf': 21.97, 'empty': 0}
+
+== AWQ (vLLM offline, frozen), same items (scoring v2)
+P1         {'overall': 269.0, 'answerable': 30.0, 'unanswerable': 239.0, 'false_abstain': 214, 'pair_joint': 12, 'AnSf': 4.66, 'empty': 36}
+P1FIX      {'overall': 296.0, 'answerable': 36.0, 'unanswerable': 260.0, 'false_abstain': 225, 'pair_joint': 21, 'AnSf': 8.08, 'empty': 0}
+D          {'overall': 319.0, 'answerable': 61.0, 'unanswerable': 258.0, 'false_abstain': 162, 'pair_joint': 53, 'AnSf': 20.56, 'empty': 0}
+
+== plan §6 direction checks (fixed before the run)
+D vs P1-fix: overall +46 [+26, +66] (D better 90, worse 44, p=8.7e-05) | H1 false abstain D fewer 80, more 43, p=0.0011 | H2 answerable D better 40, worse 22, p=0.03
+   1. D overall > P1-fix overall: holds
+   2. D overall > ABSTAIN overall: holds
+   3. D false abstain < P1-fix false abstain (H1): holds
+   4. D answerable > P1-fix answerable (H2): holds
+D vs ABSTAIN: overall +35 [+18, +53] (D better 64, worse 29, p=0.00037) | H1 false abstain D fewer 129, more 0, p=2.9e-39 | H2 answerable D better 64, worse 0, p=1.1e-19
+D vs P1 frozen: overall +79 [+58, +100] (D better 119, worse 40, p=2.6e-10) | H1 false abstain D fewer 74, more 52, p=0.061 | H2 answerable D better 40, worse 21, p=0.02
+   repeat runs (same check on the 2nd sequential run):
+D_rep vs P1-fix_rep: overall +44 [+23, +65] (D_rep better 93, worse 49, p=0.00028) | H1 false abstain D_rep fewer 84, more 43, p=0.00035 | H2 answerable D_rep better 43, worse 23, p=0.019
+
+== noise: 2nd sequential run vs 1st (same config)
+P1FIX: same pred 513/600 (85.5%), same abstain decision 544/600, overall 289 vs 289, items whose correctness flipped 40
+D: same pred 586/600 (97.7%), same abstain decision 590/600, overall 335 vs 333, items whose correctness flipped 10
+
+== Ollama vs AWQ, item level (same items)
+P1: same pred 384/600 (64.0%), same abstain decision 427/600, correctness flipped 121
+P1[Ollama] vs P1[AWQ]: overall -13 [-32, +6] (P1[Ollama] better 54, worse 67, p=0.28) | H1 false abstain P1[Ollama] fewer 53, more 32, p=0.029 | H2 answerable P1[Ollama] better 24, worse 9, p=0.014
+P1FIX: same pred 432/600 (72.0%), same abstain decision 456/600, correctness flipped 101
+P1FIX[Ollama] vs P1FIX[AWQ]: overall -7 [-25, +11] (P1FIX[Ollama] better 47, worse 54, p=0.55) | H1 false abstain P1FIX[Ollama] fewer 47, more 30, p=0.068 | H2 answerable P1FIX[Ollama] better 22, worse 12, p=0.12
+D: same pred 436/600 (72.7%), same abstain decision 468/600, correctness flipped 94
+D[Ollama] vs D[AWQ]: overall +16 [-3, +35] (D[Ollama] better 55, worse 39, p=0.12) | H1 false abstain D[Ollama] fewer 38, more 47, p=0.39 | H2 answerable D[Ollama] better 25, worse 22, p=0.77
+
+== where D first diverges, Ollama vs AWQ (traces)
+{'plan (1st call)': 528, 'same plan, same pred': 62, 'later (early abstain / final check / answer)': 2, 'step 2 extract': 6, 'step 1 extract': 2}
+P1-fix same first action (1st LLM call), Ollama vs AWQ: 130/600
+
+== stability (side observation, plan §6): same pred under each perturbation, D vs P1-fix
+   backend Ollama vs AWQ: D 436/600, P1-fix 432/600
+   2nd sequential run: D 586/600, P1-fix 513/600

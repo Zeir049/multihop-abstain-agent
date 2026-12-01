@@ -1,0 +1,86 @@
+{
+ "cond": "A",
+ "backend": "ollama",
+ "model": "qwen2.5-7b-pinned",
+ "split": "/root/vtool/eval/orders/o42",
+ "n_items": 150,
+ "workers": 1,
+ "wall_s": 801.6914412975311,
+ "peak_vram_gb": 6.6767578125,
+ "metrics": {
+  "EM": 0.5666666666666667,
+  "F1": 0.5896993464052288,
+  "EM_answerable": 0.21333333333333335,
+  "F1_answerable": 0.2593986928104575,
+  "abstain_acc_unanswerable": 0.92,
+  "false_abstain_rate": 0.6133333333333333,
+  "pair_joint_acc": 0.2,
+  "evidence_all_hit": 0.5333333333333333,
+  "evidence_recall": 0.7777777777777775,
+  "EM_2hop": 0.5769230769230769,
+  "EM_answerable_2hop": 0.2564102564102564,
+  "EM_3hop": 0.5869565217391305,
+  "EM_answerable_3hop": 0.2608695652173913,
+  "EM_4hop": 0.5,
+  "EM_answerable_4hop": 0.0,
+  "mean_calls": 3.82,
+  "mean_ptok": 2465.0266666666666,
+  "mean_gtok": 288.14,
+  "mean_latency_s": 5.344410529136658,
+  "peak_vram_gb": 6.6767578125,
+  "n_items": 150,
+  "correct_total": 85.0,
+  "correct_answerable": 16.0,
+  "correct_unanswerable": 69.0,
+  "false_abstain": 46,
+  "pair_joint": 15,
+  "AnSf": 23.822222222222223,
+  "answered_rate": 0.23333333333333334,
+  "acc_when_answered": 0.45714285714285713,
+  "abstain_precision": 0.6,
+  "abstain_recall": 0.92
+ },
+ "cost": {
+  "mean_calls": 3.82,
+  "mean_ptok": 2465.0266666666666,
+  "mean_gtok": 288.14,
+  "mean_latency_s": 5.344410529136658,
+  "wall_s_per_item": 5.344609608650208,
+  "sum_latency_s": 801.6615793704987
+ },
+ "context": {
+  "num_ctx": 8192,
+  "max_input_counted": 2051,
+  "max_input_plus_max_output": 2651,
+  "items_over_limit": 0,
+  "n_calls": 573,
+  "calls_reported_ne_counted": 0,
+  "calls_reported_lt_counted": 0,
+  "max_abs_diff_reported_vs_counted": 0
+ },
+ "signature": {
+  "graph": "m_graph",
+  "qent": true,
+  "early": true,
+  "reader_node": "cot_reader",
+  "prompt_sha": {
+   "plan": "cd03651ebd37a6ee",
+   "extract": "c4561e9c8ba0ba16",
+   "reader": "ae5e84d66ab01fa3"
+  }
+ },
+ "signature_id": "1ec77bc87d464877",
+ "signature_ids_in_trace": [
+  "1ec77bc87d464877"
+ ],
+ "events": {
+  "items": 150,
+  "early_abstain_items": 88,
+  "items_continued_after_broken_chain": 0,
+  "question_entity_skips": 10,
+  "items_with_question_entity_skip": 9,
+  "cot_reader_items": 62,
+  "kept_reader_items": 0
+ },
+ "resumed_from": 0
+}

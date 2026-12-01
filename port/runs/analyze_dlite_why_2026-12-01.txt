@@ -1,0 +1,11 @@
+D         unanswerable n= 58 | step pass & reader pass  15 | step pass & reader FAIL  19 | step FAIL & reader pass   2 | both fail  22 | last step NONE (excluded) 5 | sign test pf vs fp p=0.00022
+D         answerable   n=181 | step pass & reader pass 110 | step pass & reader FAIL  33 | step FAIL & reader pass   7 | both fail  31 | last step NONE (excluded) 6 | sign test pf vs fp p=4.2e-05
+D         unanswerable items where L1 < D (D abstained correctly, L1 answered; final check applied, last step not NONE): 19, of which in (step pass, reader fail): 19
+D_rep     unanswerable n= 63 | step pass & reader pass  15 | step pass & reader FAIL  19 | step FAIL & reader pass   3 | both fail  26 | last step NONE (excluded) 5 | sign test pf vs fp p=0.00086
+D_rep     answerable   n=174 | step pass & reader pass 106 | step pass & reader FAIL  31 | step FAIL & reader pass   7 | both fail  30 | last step NONE (excluded) 9 | sign test pf vs fp p=0.00012
+D_rep     unanswerable items where L1 < D (D abstained correctly, L1 answered; final check applied, last step not NONE): 19, of which in (step pass, reader fail): 19
+Dconfirm  unanswerable n= 63 | step pass & reader pass  16 | step pass & reader FAIL  18 | step FAIL & reader pass   3 | both fail  26 | last step NONE (excluded) 6 | sign test pf vs fp p=0.0015
+Dconfirm  answerable   n=175 | step pass & reader pass 108 | step pass & reader FAIL  31 | step FAIL & reader pass   7 | both fail  29 | last step NONE (excluded) 10 | sign test pf vs fp p=0.00012
+Dconfirm  unanswerable items where L1 < D (D abstained correctly, L1 answered; final check applied, last step not NONE): 18, of which in (step pass, reader fail): 18
+
+prediction (§6.3): unanswerable pf > fp with p < 0.05 on D and same direction on D_rep, Dconfirm -> HOLDS

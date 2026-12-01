@@ -1,0 +1,5 @@
+﻿D vs P1-fix overall exact two-sided p = 0.0505
+frozen empty, fix not triggered: ('4hop1__708978_84360_334118_85185', True) fix pred 'unanswerable' calls 2 2 | first query frozen ["university attended by the gold spike's owner in the city headquartering R&R Partners"] fix ["university attended by gold spike's owner in R&R Partners city"]
+dev2 o0 p1_text_strict     overall 44 answerable 4 unanswerable 40 false_abstain 37 mean calls 2.32 empty 4 fix triggers 0 []
+dev2 o0 p1fix_text_strict  overall 46 answerable 5 unanswerable 41 false_abstain 38 mean calls 2.39 empty 0 fix triggers 4 ['action', 'action', 'action', 'final_answer']
+dev2 o0 p1fix_text_soft    overall 48 answerable 12 unanswerable 36 false_abstain 29 mean calls 3.64 empty 0 fix triggers 14 ['final_answer', 'final_answer', 'final_answer', 'final_answer', 'final_answer', 'action', 'action', 'final_answer', 'action', 'final_answer', 'final_answer', 'action', 'action', 'action']

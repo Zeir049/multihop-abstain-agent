@@ -1,0 +1,10 @@
+{"id": "2hop__100274_14948", "answerable": true, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 59, "gtok": 4, "ctx_need_max": 91, "latency_s": 0.26709651947021484, "peak_vram_gb": 4.9423828125}
+{"id": "2hop__100274_14948", "answerable": false, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 59, "gtok": 4, "ctx_need_max": 91, "latency_s": 0.14695262908935547, "peak_vram_gb": 4.9423828125}
+{"id": "2hop__103162_48335", "answerable": true, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 54, "gtok": 4, "ctx_need_max": 86, "latency_s": 0.16029953956604004, "peak_vram_gb": 4.9423828125}
+{"id": "2hop__103162_48335", "answerable": false, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 54, "gtok": 4, "ctx_need_max": 86, "latency_s": 0.14606332778930664, "peak_vram_gb": 4.9423828125}
+{"id": "2hop__103724_90561", "answerable": true, "pred": "Unanswerable", "retrieved": [], "calls": 1, "ptok": 53, "gtok": 4, "ctx_need_max": 85, "latency_s": 0.1466541290283203, "peak_vram_gb": 4.9423828125}
+{"id": "2hop__103724_90561", "answerable": false, "pred": "Unanswerable", "retrieved": [], "calls": 1, "ptok": 53, "gtok": 4, "ctx_need_max": 85, "latency_s": 0.13295364379882812, "peak_vram_gb": 4.9423828125}
+{"id": "2hop__106929_9902", "answerable": true, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 62, "gtok": 4, "ctx_need_max": 94, "latency_s": 0.16081976890563965, "peak_vram_gb": 4.9423828125}
+{"id": "2hop__106929_9902", "answerable": false, "pred": "unanswerable", "retrieved": [], "calls": 1, "ptok": 62, "gtok": 4, "ctx_need_max": 94, "latency_s": 0.14202022552490234, "peak_vram_gb": 4.9423828125}
+{"id": "2hop__10692_33145", "answerable": true, "pred": "Taino", "retrieved": [], "calls": 1, "ptok": 61, "gtok": 4, "ctx_need_max": 93, "latency_s": 0.16216397285461426, "peak_vram_gb": 4.9423828125}
+{"id": "2hop__10692_33145", "answerable": false, "pred": "Taino", "retrieved": [], "calls": 1, "ptok": 61, "gtok": 4, "ctx_need_max": 93, "latency_s": 0.14545273780822754, "peak_vram_gb": 4.9423828125}

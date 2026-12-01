@@ -1,0 +1,27 @@
+== auxiliary metrics (scoring v2)
+Ollama D          answerable 64 unanswerable 271 | answered 158/600 = 26.3% | acc when answered 64/158 = 40.5% | abstain precision 271/442 = 61.3% | abstain recall 271/300 = 90.3%
+Ollama P1-fix     answerable 46 unanswerable 243 | answered 149/600 = 24.8% | acc when answered 46/149 = 30.9% | abstain precision 243/451 = 53.9% | abstain recall 243/300 = 81.0%
+Ollama D_rep      answerable 64 unanswerable 269 | answered 160/600 = 26.7% | acc when answered 64/160 = 40.0% | abstain precision 269/440 = 61.1% | abstain recall 269/300 = 89.7%
+Ollama P1-fix_rep answerable 44 unanswerable 245 | answered 143/600 = 23.8% | acc when answered 44/143 = 30.8% | abstain precision 245/457 = 53.6% | abstain recall 245/300 = 81.7%
+AWQ    D          answerable 61 unanswerable 258 | answered 180/600 = 30.0% | acc when answered 61/180 = 33.9% | abstain precision 258/420 = 61.4% | abstain recall 258/300 = 86.0%
+AWQ    P1-fix     answerable 36 unanswerable 260 | answered 115/600 = 19.2% | acc when answered 36/115 = 31.3% | abstain precision 260/485 = 53.6% | abstain recall 260/300 = 86.7%
+
+== D vs P1-fix by item type (sign test)
+Ollama D vs P1-fix answerable  : 64 vs 46 (+18), better 40 worse 22, p=0.03
+Ollama D vs P1-fix unanswerable: 271 vs 243 (+28), better 50 worse 22, p=0.0013
+Ollama D_rep vs P1-fix_rep answerable  : 64 vs 44 (+20), better 43 worse 23, p=0.019
+Ollama D_rep vs P1-fix_rep unanswerable: 269 vs 245 (+24), better 50 worse 26, p=0.0079
+AWQ    D vs P1-fix answerable  : 61 vs 36 (+25), better 44 worse 19, p=0.0022
+AWQ    D vs P1-fix unanswerable: 258 vs 260 (-2), better 31 worse 33, p=0.9
+
+== 75-pair eval-set power, from dev3 discordance rates (one run; the plan tests each of the 3 runs)
+Ollama overall D vs P1-fix          rates 0.150/0.073 (expected diff on 150 items +11.5) | power 0.44, P(direction correct) 0.97
+Ollama H1 false abstain (D fewer)   rates 0.267/0.143 (expected diff on 75 items +9.2) | power 0.33, P(direction correct) 0.95
+Ollama H2 answerable (D higher)     rates 0.133/0.073 (expected diff on 75 items +4.5) | power 0.14, P(direction correct) 0.86
+Ollama unanswerable (D higher)      rates 0.167/0.073 (expected diff on 75 items +7.0) | power 0.30, P(direction correct) 0.95
+Ollama overall D vs ABSTAIN         rates 0.107/0.048 (expected diff on 150 items +8.8) | power 0.37, P(direction correct) 0.96
+AWQ    overall D vs P1-fix          rates 0.125/0.087 (expected diff on 150 items +5.8) | power 0.13, P(direction correct) 0.82
+AWQ    H1 false abstain (D fewer)   rates 0.310/0.100 (expected diff on 75 items +15.8) | power 0.78, P(direction correct) 1.00
+AWQ    H2 answerable (D higher)     rates 0.147/0.063 (expected diff on 75 items +6.2) | power 0.26, P(direction correct) 0.93
+AWQ    unanswerable (D higher)      rates 0.103/0.110 (expected diff on 75 items -0.5) | power 0.01, P(direction correct) 0.40
+AWQ    overall D vs ABSTAIN         rates 0.102/0.070 (expected diff on 150 items +4.7) | power 0.11, P(direction correct) 0.80

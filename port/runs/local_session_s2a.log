@@ -1,0 +1,26 @@
+unchanged since freeze
+NVIDIA GeForce RTX 3060, 12288 MiB, 610.88
+ollama version is 0.40.18
+qwen2.5-7b-pinned:latest      85f5fdb2e047    4.7 GB    52 minutes ago    
+qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    52 minutes ago    
+FROM /root/.ollama/models/blobs/sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730
+PARAMETER top_p 1
+PARAMETER num_ctx 8192
+PARAMETER repeat_penalty 1
+PARAMETER seed 0
+PARAMETER temperature 0
+PARAMETER top_k 1
+session 2a mode eval conditions: P1 SOFTFIX
+truncation rule (start): 1 truncation line(s) before the session, 1 probe run(s) at 12541 tokens, other lines 0 -> OK
+{"cond": "D", "n_items": 40, "correct_total": 24.0, "correct_answerable": 6.0, "correct_unanswerable": 18.0, "false_abstain": 14, "pair_joint": 5, "AnSf": 25.0, "answered_rate": 0.2, "acc_when_answere
+session 2a: same pred 39/40, same calls 39/40 -> PASS
+environment lines that differ: ['qwen2.5-7b-pinned:latest      85f5fdb2e047    4.7 GB    52 minutes ago    ', 'qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    52 minutes ago    ', '(reference) qwen2.5-7b-pinned:latest      85f5fdb2e047    4.7 GB    15 seconds ago    ', '(reference) qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    16 seconds ago    ']
+P1 o0 items 150 calls/item 2.04 s/item 2.52 over_ctx 0 signature 188534f4ad303665
+P1 o41 items 150 calls/item 2.03 s/item 3.11 over_ctx 0 signature 188534f4ad303665
+P1 o42 items 150 calls/item 2.03 s/item 2.81 over_ctx 0 signature 188534f4ad303665
+SOFTFIX o0 items 150 calls/item 3.13 s/item 4.23 over_ctx 0 signature 4d6ca2c98f08b892
+SOFTFIX o41 items 150 calls/item 3.35 s/item 3.27 over_ctx 0 signature 4d6ca2c98f08b892
+SOFTFIX o42 items 150 calls/item 3.21 s/item 3.14 over_ctx 0 signature 4d6ca2c98f08b892
+truncation warnings in server log (all, probe included): 1
+truncation rule (end): 0 truncation line(s) after the session start (line 820886) -> OK
+SESSION_DONE

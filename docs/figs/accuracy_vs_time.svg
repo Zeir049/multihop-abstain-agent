@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" font-family="Malgun Gothic, Noto Sans KR, sans-serif" font-size="13">
+<rect width="760" height="470" fill="white"/>
+<line x1="70" y1="410.0" x2="730" y2="410.0" stroke="#e5e5e5"/><text x="62" y="414.0" text-anchor="end" fill="#555">50</text>
+<line x1="70" y1="315.0" x2="730" y2="315.0" stroke="#e5e5e5"/><text x="62" y="319.0" text-anchor="end" fill="#555">60</text>
+<line x1="70" y1="220.0" x2="730" y2="220.0" stroke="#e5e5e5"/><text x="62" y="224.0" text-anchor="end" fill="#555">70</text>
+<line x1="70" y1="125.0" x2="730" y2="125.0" stroke="#e5e5e5"/><text x="62" y="129.0" text-anchor="end" fill="#555">80</text>
+<line x1="70" y1="30.0" x2="730" y2="30.0" stroke="#e5e5e5"/><text x="62" y="34.0" text-anchor="end" fill="#555">90</text>
+<line x1="70.0" y1="30" x2="70.0" y2="410" stroke="#f0f0f0"/><text x="70.0" y="428" text-anchor="middle" fill="#555">0</text>
+<line x1="194.5" y1="30" x2="194.5" y2="410" stroke="#f0f0f0"/><text x="194.5" y="428" text-anchor="middle" fill="#555">2</text>
+<line x1="319.0" y1="30" x2="319.0" y2="410" stroke="#f0f0f0"/><text x="319.0" y="428" text-anchor="middle" fill="#555">4</text>
+<line x1="443.5" y1="30" x2="443.5" y2="410" stroke="#f0f0f0"/><text x="443.5" y="428" text-anchor="middle" fill="#555">6</text>
+<line x1="567.9" y1="30" x2="567.9" y2="410" stroke="#f0f0f0"/><text x="567.9" y="428" text-anchor="middle" fill="#555">8</text>
+<line x1="692.4" y1="30" x2="692.4" y2="410" stroke="#f0f0f0"/><text x="692.4" y="428" text-anchor="middle" fill="#555">10</text>
+<line x1="70" y1="410" x2="730" y2="410" stroke="#333"/><line x1="70" y1="30" x2="70" y2="410" stroke="#333"/>
+<text x="400.0" y="455" text-anchor="middle">문항당 추론 시간 (초)</text>
+<text x="18" y="220.0" text-anchor="middle" transform="rotate(-90 18 220.0)">전체 정답 /150 (3회 평균)</text>
+<circle cx="337.7" cy="144.0" r="6" fill="#c0392b"/>
+<text x="346.7" y="136.0" fill="#c0392b">M (D)</text>
+<circle cx="333.4" cy="144.0" r="6" fill="#666"/>
+<text x="342.4" y="120.0" fill="#666">D−질문 속 개체</text>
+<circle cx="442.3" cy="359.3" r="6" fill="#666"/>
+<text x="451.3" y="351.3" fill="#666">D−조기 기권</text>
+<circle cx="405.2" cy="71.2" r="6" fill="#666"/>
+<text x="414.2" y="63.2" fill="#666">A</text>
+<circle cx="207.2" cy="197.8" r="6" fill="#1f6feb"/>
+<text x="216.2" y="189.8" fill="#1f6feb">P1</text>
+<circle cx="290.7" cy="166.2" r="6" fill="#1f6feb"/>
+<text x="281.7" y="184.2" text-anchor="end" fill="#1f6feb">완화 P1</text>
+<circle cx="245.0" cy="286.5" r="6" fill="#1f6feb"/>
+<text x="254.0" y="278.5" fill="#1f6feb">동결 P1</text>
+<circle cx="74.8" cy="286.5" r="6" fill="#666"/>
+<text x="83.8" y="278.5" fill="#666">P0</text>
+<circle cx="70.0" cy="172.5" r="6" fill="#666"/>
+<text x="79.0" y="164.5" fill="#666">전부 기권 (로컬·T4 같음)</text>
+<rect x="646.3" y="144.3" width="12" height="12" fill="white" stroke="#c0392b" stroke-width="2.5"/>
+<text x="661.3" y="142.3" fill="#c0392b">M (D) (T4)</text>
+<rect x="362.3" y="191.8" width="12" height="12" fill="white" stroke="#1f6feb" stroke-width="2.5"/>
+<text x="377.3" y="189.8" fill="#1f6feb">P1 (T4)</text>
+<rect x="73.9" y="299.5" width="12" height="12" fill="white" stroke="#666" stroke-width="2.5"/>
+<text x="88.9" y="297.5" fill="#666">P0 (T4)</text>
+<rect x="64.0" y="166.5" width="12" height="12" fill="white" stroke="#666" stroke-width="2.5"/>
+<circle cx="560" cy="42" r="6" fill="#666"/><text x="572" y="46">로컬 RTX 3060 (주 결과)</text>
+<rect x="554" y="58" width="12" height="12" fill="white" stroke="#666" stroke-width="2.5"/><text x="572" y="68">Colab T4 (보조)</text>
+</svg>

@@ -1,0 +1,86 @@
+{
+ "cond": "A",
+ "backend": "ollama",
+ "model": "qwen2.5-7b-pinned",
+ "split": "/root/vtool/eval/orders/o41",
+ "n_items": 150,
+ "workers": 1,
+ "wall_s": 800.4298191070557,
+ "peak_vram_gb": 6.685546875,
+ "metrics": {
+  "EM": 0.5733333333333334,
+  "F1": 0.5976041083099908,
+  "EM_answerable": 0.22666666666666666,
+  "F1_answerable": 0.2752082166199813,
+  "abstain_acc_unanswerable": 0.92,
+  "false_abstain_rate": 0.6133333333333333,
+  "pair_joint_acc": 0.18666666666666668,
+  "evidence_all_hit": 0.5466666666666666,
+  "evidence_recall": 0.7766666666666664,
+  "EM_2hop": 0.6025641025641025,
+  "EM_answerable_2hop": 0.3333333333333333,
+  "EM_3hop": 0.5652173913043478,
+  "EM_answerable_3hop": 0.17391304347826086,
+  "EM_4hop": 0.5,
+  "EM_answerable_4hop": 0.0,
+  "mean_calls": 3.8066666666666666,
+  "mean_ptok": 2464.9266666666667,
+  "mean_gtok": 285.9,
+  "mean_latency_s": 5.336001555124919,
+  "peak_vram_gb": 6.685546875,
+  "n_items": 150,
+  "correct_total": 86.0,
+  "correct_answerable": 17.0,
+  "correct_unanswerable": 69.0,
+  "false_abstain": 46,
+  "pair_joint": 14,
+  "AnSf": 22.355555555555558,
+  "answered_rate": 0.23333333333333334,
+  "acc_when_answered": 0.4857142857142857,
+  "abstain_precision": 0.6,
+  "abstain_recall": 0.92
+ },
+ "cost": {
+  "mean_calls": 3.8066666666666666,
+  "mean_ptok": 2464.9266666666667,
+  "mean_gtok": 285.9,
+  "mean_latency_s": 5.336001555124919,
+  "wall_s_per_item": 5.3361987940470375,
+  "sum_latency_s": 800.4002332687378
+ },
+ "context": {
+  "num_ctx": 8192,
+  "max_input_counted": 1955,
+  "max_input_plus_max_output": 2555,
+  "items_over_limit": 0,
+  "n_calls": 571,
+  "calls_reported_ne_counted": 0,
+  "calls_reported_lt_counted": 0,
+  "max_abs_diff_reported_vs_counted": 0
+ },
+ "signature": {
+  "graph": "m_graph",
+  "qent": true,
+  "early": true,
+  "reader_node": "cot_reader",
+  "prompt_sha": {
+   "plan": "cd03651ebd37a6ee",
+   "extract": "c4561e9c8ba0ba16",
+   "reader": "ae5e84d66ab01fa3"
+  }
+ },
+ "signature_id": "1ec77bc87d464877",
+ "signature_ids_in_trace": [
+  "1ec77bc87d464877"
+ ],
+ "events": {
+  "items": 150,
+  "early_abstain_items": 88,
+  "items_continued_after_broken_chain": 0,
+  "question_entity_skips": 10,
+  "items_with_question_entity_skip": 9,
+  "cot_reader_items": 62,
+  "kept_reader_items": 0
+ },
+ "resumed_from": 0
+}

@@ -1,0 +1,86 @@
+{
+ "cond": "DNOQENT",
+ "backend": "ollama",
+ "model": "qwen2.5-7b-pinned",
+ "split": "/root/vtool/eval/orders/o42",
+ "n_items": 150,
+ "workers": 1,
+ "wall_s": 633.982898235321,
+ "peak_vram_gb": 6.6494140625,
+ "metrics": {
+  "EM": 0.5,
+  "F1": 0.5281811391223156,
+  "EM_answerable": 0.12,
+  "F1_answerable": 0.1763622782446312,
+  "abstain_acc_unanswerable": 0.88,
+  "false_abstain_rate": 0.6666666666666666,
+  "pair_joint_acc": 0.10666666666666667,
+  "evidence_all_hit": 0.5466666666666666,
+  "evidence_recall": 0.7822222222222219,
+  "EM_2hop": 0.5,
+  "EM_answerable_2hop": 0.15384615384615385,
+  "EM_3hop": 0.5,
+  "EM_answerable_3hop": 0.13043478260869565,
+  "EM_4hop": 0.5,
+  "EM_answerable_4hop": 0.0,
+  "mean_calls": 3.78,
+  "mean_ptok": 2109.44,
+  "mean_gtok": 228.20666666666668,
+  "mean_latency_s": 4.2263583628336585,
+  "peak_vram_gb": 6.6494140625,
+  "n_items": 150,
+  "correct_total": 75.0,
+  "correct_answerable": 9.0,
+  "correct_unanswerable": 66.0,
+  "false_abstain": 50,
+  "pair_joint": 8,
+  "AnSf": 15.921942110177403,
+  "answered_rate": 0.22666666666666666,
+  "acc_when_answered": 0.2647058823529412,
+  "abstain_precision": 0.5689655172413793,
+  "abstain_recall": 0.88
+ },
+ "cost": {
+  "mean_calls": 3.78,
+  "mean_ptok": 2109.44,
+  "mean_gtok": 228.20666666666668,
+  "mean_latency_s": 4.2263583628336585,
+  "wall_s_per_item": 4.22655265490214,
+  "sum_latency_s": 633.9537544250488
+ },
+ "context": {
+  "num_ctx": 8192,
+  "max_input_counted": 1622,
+  "max_input_plus_max_output": 1822,
+  "items_over_limit": 0,
+  "n_calls": 567,
+  "calls_reported_ne_counted": 0,
+  "calls_reported_lt_counted": 0,
+  "max_abs_diff_reported_vs_counted": 0
+ },
+ "signature": {
+  "graph": "m_graph",
+  "qent": false,
+  "early": true,
+  "reader_node": "kept_reader",
+  "prompt_sha": {
+   "plan": "cd03651ebd37a6ee",
+   "extract": "c4561e9c8ba0ba16",
+   "reader": "559613a01c10a21d"
+  }
+ },
+ "signature_id": "fddff43443d54213",
+ "signature_ids_in_trace": [
+  "fddff43443d54213"
+ ],
+ "events": {
+  "items": 150,
+  "early_abstain_items": 89,
+  "items_continued_after_broken_chain": 0,
+  "question_entity_skips": 0,
+  "items_with_question_entity_skip": 0,
+  "cot_reader_items": 0,
+  "kept_reader_items": 61
+ },
+ "resumed_from": 0
+}

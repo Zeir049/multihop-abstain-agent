@@ -1,0 +1,20 @@
+﻿== empty predictions (dev3, 300 pairs, frozen AWQ runs)
+P1: empty 36 (answerable 15, unanswerable 21)
+D: empty 0 (answerable 0, unanswerable 0)
+P1 pairs with both twins empty: 4
+P1 empty with forced final answer (7 calls): 0; other: 36
+D: reader output empty and caught by final check -> unanswerable: 0 (answerable 0, unanswerable 0)
+D: items with an empty/NONE step extraction (-> bridge rule): 68
+D: empty final predictions that reached scoring: 0
+
+== scores
+D                        {'overall/600': 319.0, 'answerable/300': 61.0, 'unanswerable/300': 258.0, 'false_abstain/300': 162, 'pair_joint/300': 53, 'AnSf': 20.56}
+P1 (frozen scoring)      {'overall/600': 270.0, 'answerable/300': 31.0, 'unanswerable/300': 239.0, 'false_abstain/300': 214, 'pair_joint/300': 13, 'AnSf': 4.66}
+P1' (empty -> abstain)   {'overall/600': 290.0, 'answerable/300': 30.0, 'unanswerable/300': 260.0, 'false_abstain/300': 229, 'pair_joint/300': 17, 'AnSf': 6.62}
+ABSTAIN                  {'overall/600': 300.0, 'answerable/300': 0.0, 'unanswerable/300': 300.0, 'false_abstain/300': 300, 'pair_joint/300': 0, 'AnSf': 0.0}
+
+== D vs P1 / P1' (exact two-sided sign test on discordant items)
+vs P1: overall diff +49 (D better 94, worse 45, p=3.9e-05) | H1 false abstain (D fewer 90, more 38, p=4.9e-06) | H2 answerable EM (D better 45, worse 15, p=0.00013)
+   overall diff 95% bootstrap CI (pairs, 10,000): [+27, +71]
+vs P1': overall diff +29 (D better 78, worse 49, p=0.013) | H1 false abstain (D fewer 94, more 27, p=7.1e-10) | H2 answerable EM (D better 46, worse 15, p=8.8e-05)
+   overall diff 95% bootstrap CI (pairs, 10,000): [+8, +50]

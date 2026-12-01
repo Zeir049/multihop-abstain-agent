@@ -1,0 +1,63 @@
+== self-check: final chain check recomputed from the reader's answer vs the record
+dev3 D         {'items': 600, 'early': 328, 'reader': 272, 'with_fc': 250, 'fc_match': 250, 'no_fc_no_bridge': 22, 'pred_match': 600} | cost {'calls_lines': 2408, 'consumed': 2408, 'reader_lines': 272, 'reader_items': 272, 'segments_bad': 0, 'cost_ok': True}
+dev3 D_rep     {'items': 600, 'early': 324, 'reader': 276, 'with_fc': 251, 'fc_match': 251, 'no_fc_no_bridge': 25, 'pred_match': 600} | cost {'calls_lines': 1250, 'consumed': 2437, 'reader_lines': 124, 'reader_items': 276, 'segments_bad': 600, 'cost_ok': False}
+dev3 Dconfirm  {'items': 600, 'early': 320, 'reader': 280, 'with_fc': 254, 'fc_match': 254, 'no_fc_no_bridge': 26, 'pred_match': 600} | cost {'calls_lines': 2430, 'consumed': 2430, 'reader_lines': 280, 'reader_items': 280, 'segments_bad': 0, 'cost_ok': True}
+eval local o0   {'items': 150, 'early': 84, 'reader': 66, 'with_fc': 60, 'fc_match': 60, 'no_fc_no_bridge': 6, 'pred_match': 150} | cost {'calls_lines': 578, 'consumed': 578, 'reader_lines': 66, 'reader_items': 66, 'segments_bad': 0, 'cost_ok': True}
+eval local o41  {'items': 150, 'early': 88, 'reader': 62, 'with_fc': 56, 'fc_match': 56, 'no_fc_no_bridge': 6, 'pred_match': 150} | cost {'calls_lines': 571, 'consumed': 571, 'reader_lines': 62, 'reader_items': 62, 'segments_bad': 0, 'cost_ok': True}
+eval local o42  {'items': 150, 'early': 88, 'reader': 62, 'with_fc': 56, 'fc_match': 56, 'no_fc_no_bridge': 6, 'pred_match': 150} | cost {'calls_lines': 573, 'consumed': 573, 'reader_lines': 62, 'reader_items': 62, 'segments_bad': 0, 'cost_ok': True}
+eval t4    o0   {'items': 150, 'early': 82, 'reader': 68, 'with_fc': 62, 'fc_match': 62, 'no_fc_no_bridge': 6, 'pred_match': 150} | cost {'calls_lines': 579, 'consumed': 579, 'reader_lines': 68, 'reader_items': 68, 'segments_bad': 0, 'cost_ok': True}
+eval t4    o41  {'items': 150, 'early': 83, 'reader': 67, 'with_fc': 61, 'fc_match': 61, 'no_fc_no_bridge': 6, 'pred_match': 150} | cost {'calls_lines': 579, 'consumed': 579, 'reader_lines': 67, 'reader_items': 67, 'segments_bad': 0, 'cost_ok': True}
+eval t4    o42  {'items': 150, 'early': 86, 'reader': 64, 'with_fc': 58, 'fc_match': 58, 'no_fc_no_bridge': 6, 'pred_match': 150} | cost {'calls_lines': 570, 'consumed': 570, 'reader_lines': 64, 'reader_items': 64, 'segments_bad': 0, 'cost_ok': True}
+
+== dev3 Ollama 600 items (scoring v2). v - D: overall [95% bootstrap, seed 0], sign test p | answerable | unanswerable
+D         D   335 / 64 / 271 / 171 / 59 | calls 4.01 in 2195 out 234 s 4.36 maxctx 2187
+D         L1  322 / 64 / 258 / 147 / 53 | calls 3.56 in 2051 out 232 s 4.28 (est.) maxctx 2187 | L1-D -13 [-27, +1] (higher 21, lower 34, p=0.1) ans +0 (p=1) unans -13 (p=0.015) changed preds 134
+D         L2  319 / 65 / 254 / 145 / 53 | calls 3.58 in 2061 out 232 s 4.29 (est.) maxctx 2187 | L2-D -16 [-30, -3] (higher 17, lower 33, p=0.033) ans +1 (p=1) unans -17 (p=0.00022) changed preds 128
+D         last step NONE (L2 uses reader) 15 | time model a=0.010s/call b=0.289ms/in-tok c=15.68ms/out-tok R2=0.974
+D_rep     D   333 / 64 / 269 / 171 / 57 | calls 4.06 in 2231 out 236 s 4.48 maxctx 2097
+D_rep     L1  319 / 62 / 257 / 151 / 51 | calls nan in nan out nan s nan (est.) maxctx 1721 | L1-D -14 [-29, +1] (higher 21, lower 35, p=0.081) ans -2 (p=0.86) unans -12 (p=0.029) changed preds 134
+D_rep     L2  316 / 63 / 253 / 147 / 51 | calls nan in nan out nan s nan (est.) maxctx 1721 | L2-D -17 [-31, -3] (higher 17, lower 34, p=0.024) ans -1 (p=1) unans -16 (p=0.00086) changed preds 126
+D_rep     last step NONE (L2 uses reader) 18 | time model a=-0.057s/call b=0.378ms/in-tok c=16.30ms/out-tok R2=0.985
+Dconfirm  D   333 / 66 / 267 / 168 / 59 | calls 4.05 in 2219 out 236 s 4.42 maxctx 2097
+Dconfirm  L1  317 / 60 / 257 / 148 / 50 | calls 3.58 in 2073 out 233 s 4.33 (est.) maxctx 2097 | L1-D -16 [-31, -1] (higher 20, lower 36, p=0.044) ans -6 (p=0.36) unans -10 (p=0.076) changed preds 138
+Dconfirm  L2  313 / 61 / 252 / 144 / 50 | calls 3.62 in 2084 out 233 s 4.33 (est.) maxctx 2097 | L2-D -20 [-34, -6] (higher 15, lower 35, p=0.0066) ans -5 (p=0.46) unans -15 (p=0.0015) changed preds 129
+Dconfirm  last step NONE (L2 uses reader) 20 | time model a=0.022s/call b=0.294ms/in-tok c=15.52ms/out-tok R2=0.989
+P1-fix dev3: 289 / 46 / 243 / 208 / 31 | calls 2.29 s 2.53
+
+== evaluation set, local, per order (scoring v2). v - D per order (seed o0=0, o41=1, o42=2)
+o0   D   81 / 13 / 68 / 49 / 11 | calls 3.85 in 2152 out 232 s 4.31 maxctx 1819
+o0   L1  80 / 14 / 66 / 46 / 11 | calls 3.41 in 2013 out 230 s 4.22 (est.) maxctx 1819 | L1-D -1 [-7, +5] (higher 7, lower 8, p=1) ans +1 (p=1) unans -2 (p=0.69) changed 29
+o0   L2  79 / 15 / 64 / 44 / 10 | calls 3.48 in 2039 out 230 s 4.24 (est.) maxctx 1819 | L2-D -2 [-8, +4] (higher 5, lower 7, p=0.77) ans +2 (p=0.73) unans -4 (p=0.12) changed 25
+     last NONE 10 | time model a=0.021 b=0.300ms c=15.38ms R2=0.995
+o41  D   78 / 11 / 67 / 46 / 10 | calls 3.81 in 2136 out 228 s 4.27 maxctx 1822
+o41  L1  82 / 14 / 68 / 43 / 14 | calls 3.39 in 1998 out 226 s 4.19 (est.) maxctx 1822 | L1-D +4 [-3, +11] (higher 8, lower 4, p=0.39) ans +3 (p=0.45) unans +1 (p=1) changed 32
+o41  L2  81 / 15 / 66 / 40 / 14 | calls 3.45 in 2020 out 226 s 4.20 (est.) maxctx 1822 | L2-D +3 [-3, +9] (higher 6, lower 3, p=0.51) ans +4 (p=0.22) unans -1 (p=1) changed 27
+     last NONE 9 | time model a=0.010 b=0.334ms c=15.35ms R2=0.994
+o42  D   75 / 9 / 66 / 50 / 8 | calls 3.82 in 2136 out 231 s 4.32 maxctx 1822
+o42  L1  80 / 14 / 66 / 45 / 13 | calls 3.41 in 2003 out 229 s 4.24 (est.) maxctx 1822 | L1-D +5 [-1, +12] (higher 8, lower 3, p=0.23) ans +5 (p=0.12) unans +0 (p=1) changed 26
+o42  L2  78 / 14 / 64 / 45 / 11 | calls 3.45 in 2015 out 229 s 4.25 (est.) maxctx 1822 | L2-D +3 [-2, +8] (higher 6, lower 3, p=0.51) ans +5 (p=0.12) unans -2 (p=0.5) changed 24
+     last NONE 6 | time model a=-0.012 b=0.326ms c=15.80ms R2=0.995
+-- local: mean over the three orders
+D   overall 78.0 | answerable 11.0 | unanswerable 67.0 | false_abstain 48.3 | pair_joint 9.7 | calls 3.83 in 2141 out 231 s 4.30
+L1  overall 80.7 | answerable 14.0 | unanswerable 66.7 | false_abstain 44.7 | pair_joint 12.7 | calls 3.40 in 2005 out 228 s 4.22 (est.) | L1-D mean +2.7 [range -1, +5], smallest p 0.23
+L2  overall 79.3 | answerable 14.7 | unanswerable 64.7 | false_abstain 43.0 | pair_joint 11.7 | calls 3.46 in 2025 out 228 s 4.23 (est.) | L2-D mean +1.3 [range -2, +3], smallest p 0.51
+P1-fix overall 72.3 | answerable 5.7 | unanswerable 66.7 | false_abstain 57.3 | pair_joint 4.3 | calls 2.14 in 1246 out 121 s 2.20
+
+== evaluation set, t4, per order (scoring v2). v - D per order (seed o0=0, o41=1, o42=2)
+o0   D   79 / 14 / 65 / 49 / 12 | calls 3.86 in 2117 out 230 s 9.46 maxctx 1732
+o0   L1  77 / 15 / 62 / 44 / 11 | calls 3.41 in 1980 out 227 s 9.29 (est.) maxctx 1732 | L1-D -2 [-10, +6] (higher 8, lower 10, p=0.81) ans +1 (p=1) unans -3 (p=0.51) changed 33
+o0   L2  74 / 15 / 59 / 43 / 9 | calls 3.48 in 2003 out 228 s 9.32 (est.) maxctx 1732 | L2-D -5 [-12, +2] (higher 5, lower 10, p=0.3) ans +1 (p=1) unans -6 (p=0.031) changed 29
+     last NONE 11 | time model a=-0.041 b=0.685ms c=35.46ms R2=0.995
+o41  D   76 / 10 / 66 / 48 / 9 | calls 3.86 in 2143 out 226 s 9.30 maxctx 1515
+o41  L1  76 / 12 / 64 / 44 / 11 | calls 3.41 in 1998 out 223 s 9.13 (est.) maxctx 1515 | L1-D +0 [-8, +8] (higher 7, lower 7, p=1) ans +2 (p=0.69) unans -2 (p=0.73) changed 33
+o41  L2  74 / 12 / 62 / 42 / 9 | calls 3.48 in 2022 out 224 s 9.16 (est.) maxctx 1515 | L2-D -2 [-9, +5] (higher 5, lower 7, p=0.77) ans +2 (p=0.69) unans -4 (p=0.22) changed 29
+     last NONE 10 | time model a=-0.049 b=0.660ms c=35.63ms R2=0.995
+o42  D   77 / 11 / 66 / 49 / 9 | calls 3.80 in 2090 out 226 s 9.31 maxctx 1603
+o42  L1  76 / 14 / 62 / 43 / 12 | calls 3.37 in 1954 out 224 s 9.15 (est.) maxctx 1603 | L1-D -1 [-9, +7] (higher 8, lower 9, p=1) ans +3 (p=0.45) unans -4 (p=0.34) changed 32
+o42  L2  73 / 14 / 59 / 43 / 9 | calls 3.41 in 1969 out 224 s 9.16 (est.) maxctx 1603 | L2-D -4 [-11, +3] (higher 5, lower 9, p=0.42) ans +3 (p=0.45) unans -7 (p=0.016) changed 29
+     last NONE 5 | time model a=-0.034 b=0.651ms c=35.56ms R2=0.997
+-- t4: mean over the three orders
+D   overall 77.3 | answerable 11.7 | unanswerable 65.7 | false_abstain 48.7 | pair_joint 10.0 | calls 3.84 in 2116 out 227 s 9.36
+L1  overall 76.3 | answerable 13.7 | unanswerable 62.7 | false_abstain 43.7 | pair_joint 11.3 | calls 3.40 in 1977 out 225 s 9.19 (est.) | L1-D mean -1.0 [range -2, +0], smallest p 0.81
+L2  overall 73.7 | answerable 13.7 | unanswerable 60.0 | false_abstain 42.7 | pair_joint 9.0 | calls 3.46 in 1998 out 225 s 9.21 (est.) | L2-D mean -3.7 [range -5, -2], smallest p 0.3
+P1-fix overall 72.3 | answerable 7.0 | unanswerable 65.3 | false_abstain 60.3 | pair_joint 6.0 | calls 2.06 in 1084 out 120 s 4.79

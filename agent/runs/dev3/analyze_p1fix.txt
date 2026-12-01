@@ -1,0 +1,64 @@
+﻿== invariance and triggers (AWQ offline)
+dev2_o0: not triggered 96: same pred as frozen 96/96 | triggered items 4 (frozen empty answers 4), results {'action': 3, 'final_answer': 1} | empty preds left 0 | overall frozen 44 -> fix 46
+    ('2hop__340854_60047', True) frozen '' -> fix 'David Gilmour' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('2hop__340854_60047', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('4hop1__14045_93667_695397_82365', False) frozen '' -> fix 'second Sunday in March' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('4hop1__50730_237961_439667_40232', True) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+dev2_o1: not triggered 97: same pred as frozen 97/97 | triggered items 3 (frozen empty answers 3), results {'action': 3} | empty preds left 0 | overall frozen 46 -> fix 49
+    ('2hop__129510_68900', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('2hop__340854_60047', True) frozen '' -> fix 'David Gilmour' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('2hop__340854_60047', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+dev2_o2: not triggered 97: same pred as frozen 95/97 | triggered items 3 (frozen empty answers 3), results {'action': 3} | empty preds left 0 | overall frozen 49 -> fix 50
+    ('2hop__129510_68900', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('2hop__340854_60047', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('4hop1__14045_93667_695397_82365', False) frozen '' -> fix 'second Sunday in March' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+dev3: not triggered 565: same pred as frozen 556/565 | triggered items 35 (frozen empty answers 36), results {'action': 16, 'final_answer': 19} | empty preds left 0 | overall frozen 269 -> fix 296
+    ('2hop__106929_9902', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+    ('2hop__129540_47102', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('2hop__132953_153528', True) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+    ('2hop__136294_84128', True) frozen '' -> fix 'four years' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('2hop__144931_54580', True) frozen '' -> fix '1410' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('2hop__144931_54580', False) frozen '' -> fix '1352' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('2hop__146191_63766', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+    ('2hop__194316_99808', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+    ('2hop__228063_49870', True) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+    ('2hop__228063_49870', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+    ('2hop__297536_751489', True) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('2hop__403036_131886', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('2hop__48667_81633', True) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+    ('2hop__48667_81633', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+    ('2hop__5329_74242', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('2hop__685559_618308', True) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+    ('2hop__685559_618308', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+    ('2hop__805108_406192', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('2hop__91724_607800', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+    ('3hop1__125874_618888_221665', True) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+    ('3hop1__434518_136629_55288', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+    ('3hop1__4880_656113_40239', True) frozen '' -> fix '3,792,621' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('3hop1__577583_509046_308059', True) frozen '' -> fix 'King Afonso IV of Portugal' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('3hop1__632667_544161_63634', True) frozen '' -> fix 'United Nations Trusteeship Council' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('3hop1__706183_20196_21082', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+    ('3hop1__75023_58494_1860', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+    ('3hop1__83469_71250_135051', True) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+    ('3hop1__848495_236435_246895', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('3hop2__255983_69760_609883', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('4hop1__122303_539917_832557_5583', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+    ('4hop1__130341_85073_830682_68600', True) frozen '' -> fix 'August 16, 1977' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('4hop1__29661_10079_503957_720028', False) frozen '' -> fix 'China' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('4hop1__322597_452185_53858_162531', True) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+    ('4hop1__577566_252313_26424_581618', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'action'}]
+    ('4hop3__370066_20196_9998_46960', False) frozen '' -> fix 'unanswerable' | [{'step': 1, 'where': 'search_step', 'result': 'final_answer'}]
+dev2 pre-set rule: resolved (not empty again) 10/10 -> keep P1-fix
+
+== dev3: D vs P1-fix (scoring v2)
+D                      {'overall': 319.0, 'answerable': 61.0, 'unanswerable': 258.0, 'false_abstain': 162, 'pair_joint': 53, 'AnSf': 20.56}
+P1-fix                 {'overall': 296.0, 'answerable': 36.0, 'unanswerable': 260.0, 'false_abstain': 225, 'pair_joint': 21, 'AnSf': 8.08}
+P1 frozen              {'overall': 269.0, 'answerable': 30.0, 'unanswerable': 239.0, 'false_abstain': 214, 'pair_joint': 12, 'AnSf': 4.66}
+P1' (empty->abstain)   {'overall': 290.0, 'answerable': 30.0, 'unanswerable': 260.0, 'false_abstain': 229, 'pair_joint': 17, 'AnSf': 6.62}
+ABSTAIN                {'overall': 300.0, 'answerable': 0.0, 'unanswerable': 300.0, 'false_abstain': 300, 'pair_joint': 0, 'AnSf': 0.0}
+D vs P1-fix: overall +23 [+3, +44] (D better 75, worse 52, p=0.05) | H1 false abstain D fewer 93, more 30, p=1.1e-08 | H2 answerable D better 44, worse 19, p=0.0022
+
+== 75-pair power vs P1-fix (dev3 discordance rates, exact two-sided sign test, 4000 sims)
+H1 false abstention (D fewer)  rates 0.310/0.100 | power 0.78, P(direction correct) 1.00
+H2 answerable EM (D higher)    rates 0.147/0.063 | power 0.25, P(direction correct) 0.93
+overall EM D vs P1-fix         rates 0.125/0.087 | power 0.13, P(direction correct) 0.82
