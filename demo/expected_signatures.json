@@ -1,0 +1,5 @@
+{
+ "_source": "signature_id in the official evaluation summaries (colab_s1_results_2026-11-30/eval_o0_*_summary.json, same id in o41/o42 and port/runs/dev3full_local_Dconfirm_summary.json for D)",
+ "D": "3f2d605d87ac0be8",
+ "P1FIX": "50aba2909e0245f4"
+}
