@@ -1,0 +1,1 @@
+condition D: signature 3f2d605d87ac0be8 {"early": true, "graph": "m_graph", "prompt_sha": {"extract": "c4561e9c8ba0ba16", "plan": "cd03651ebd37a6ee", "reader": "559613a01c10a21d"}, "qent": true, "reader_node": "kept_reader"}

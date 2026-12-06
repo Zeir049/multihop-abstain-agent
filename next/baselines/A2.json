@@ -1,0 +1,68 @@
+{
+ "name": "A2",
+ "definition": "A (D + CoT reader, question-entity skip, early abstain, final check) with the E2 extraction: no quote, JSON {para_idx, answer}, check 'answer appears in the paragraph', max 48 tokens, 1 retry",
+ "status": "post-submission baseline, adopted 2026-12-05 by user decision after conf1 confirmation (확증 통과)",
+ "scope": "after the course submission only. The course design M(D) and all frozen files stay as they are.",
+ "pinned_at": "2026-12-05 14:49:54 KST",
+ "run": {
+  "entry": "next/run_next.py <split_dir> --cond E2 --backend ollama --model qwen2.5-7b-pinned --workers 1",
+  "cond_alias": "A2 == run_next.py --cond E2 (the runner is not edited, so its hash stays pinned)",
+  "num_ctx": 8192,
+  "temperature": 0,
+  "seed": 0,
+  "repeat_penalty": 1.0,
+  "server": "ollama 0.40.18, OLLAMA_NUM_PARALLEL=1 OLLAMA_CONTEXT_LENGTH=8192, run as root so that the model store /root/.ollama/models is used (the systemd service runs as user 'ollama' and does not see qwen2.5-7b-pinned); see next/scripts/start_server_s3.sh",
+  "python": "/root/vtool/.venv-port/bin/python"
+ },
+ "signature_id": "11fc3992c72a5b55",
+ "signature": {
+  "graph": "m_graph",
+  "qent": true,
+  "early": true,
+  "reader_node": "cot_reader",
+  "extract_mode": "noquote",
+  "extract_max": 48,
+  "prompt_sha": {
+   "plan": "cd03651ebd37a6ee",
+   "extract": "638848e72f132263",
+   "reader": "ae5e84d66ab01fa3"
+  }
+ },
+ "sha256_own": {
+  "next/m_graph_x.py": "184c4026869f7866d3d85f352c8c479c3e039b2cfe5d274c676f9362cd1d8a7f",
+  "next/run_next.py": "6169669f3d663708fdad13867abfc613232cce14d84e6b78464e6a0dba174110"
+ },
+ "sha256_frozen_deps": {
+  "agent/common.py": "f4fb47814280152be5f716088d82d850328d16c41980de781d4cd08c27a60f26",
+  "agent/m_proto.py": "071c1def27481606a7923bf558265e39261935f11abb52a0e438e28a33de3563",
+  "port/signature.py": "ccd6e9e86a7431ab68c3b3ad0ca41245a57bf967df921a76cf77a154084af965",
+  "port/backend.py": "76faf0e30b8e705dd5c1f00830560dfa43b50694b4c80d668336a3ff6b2b5b48",
+  "eval/scoring_v2.py": "4428e105cff4c0549344768741ec788c61ab2039234f1c58e35031923d417b91",
+  "eval/scoring.py": "a5e21417f505a2a1ad7f352d8f365800cb25b6fcb9567b0eb0c02a5971c85aad",
+  "port/Modelfile": "0f1c7c2a7c816aad21249dc49c903046af6d9787af43c325a8455ae43043ac0d"
+ },
+ "freeze_manifest": {
+  "path": "docs/freeze_2026-11-30.json",
+  "sha256": "a959045622937f104d7cb208d7a7e57d9fbfe33ee4b4331b4f45148f606c4df6"
+ },
+ "model": {
+  "name": "qwen2.5-7b-pinned",
+  "store": "/root/.ollama/models",
+  "manifest_sha256": "85f5fdb2e04744e74efdb04acaccc3fe6faf4603423baa928b62a91900f43775",
+  "gguf_layer": "sha256:2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730",
+  "params_layer": "sha256:b30be79b6157143091cb50fd74c6aca928029d06f54e5313e850d150dadf8921",
+  "quantization": "Q4_K_M"
+ },
+ "evidence": {
+  "dev4": "next/docs/extract_short_results.md (E2 sections 1-6)",
+  "conf1": "next/docs/confirm_results.md, next/docs/conf1/confirm_judgment.json",
+  "plan": "next/docs/extract_short_plan.md, next/docs/confirm_plan.md (sha256 in docs/confirm_plan.sha256)",
+  "cross_server": "E2 identical 600/600 on dev4 across servers (session 1 vs session 3)"
+ },
+ "known_defects": [
+  "false abstain +6 vs E0 on both dev4 and conf1 (intervals include 0)",
+  "48-token truncation: ~84 extract calls per 600 items are cut while copying a whole sentence",
+  "JSON parse failure -> NONE with no retry (frozen behaviour, also in E0)",
+  "time measured only locally (RTX 3060, Ollama); not measured on Colab T4"
+ ]
+}

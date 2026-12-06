@@ -1,0 +1,94 @@
+{
+ "cond": "E2",
+ "backend": "ollama",
+ "model": "qwen2.5-7b-pinned",
+ "split": "/root/vtool/next/dev4",
+ "n_items": 600,
+ "workers": 1,
+ "wall_s": 2062.073843240738,
+ "peak_vram_gb": 6.2373046875,
+ "metrics": {
+  "EM": 0.5533333333333333,
+  "F1": 0.567344831094831,
+  "EM_answerable": 0.18,
+  "F1_answerable": 0.2080229955229955,
+  "abstain_acc_unanswerable": 0.9266666666666666,
+  "false_abstain_rate": 0.6633333333333333,
+  "pair_joint_acc": 0.17666666666666667,
+  "evidence_all_hit": 0.5366666666666666,
+  "evidence_recall": 0.7669444444444439,
+  "EM_2hop": 0.6057692307692307,
+  "EM_answerable_2hop": 0.28846153846153844,
+  "EM_3hop": 0.4945652173913043,
+  "EM_answerable_3hop": 0.05434782608695652,
+  "EM_4hop": 0.5,
+  "EM_answerable_4hop": 0.07692307692307693,
+  "mean_calls": 3.4633333333333334,
+  "mean_ptok": 2161.665,
+  "mean_gtok": 165.54166666666666,
+  "mean_latency_s": 3.436564253171285,
+  "peak_vram_gb": 6.2373046875,
+  "n_items": 600,
+  "correct_total": 332.0,
+  "correct_answerable": 54.0,
+  "correct_unanswerable": 278.0,
+  "false_abstain": 199,
+  "pair_joint": 53,
+  "AnSf": 20.06155881155881,
+  "answered_rate": 0.205,
+  "acc_when_answered": 0.43902439024390244,
+  "abstain_precision": 0.5828092243186582,
+  "abstain_recall": 0.9266666666666666
+ },
+ "cost": {
+  "mean_calls": 3.4633333333333334,
+  "mean_ptok": 2161.665,
+  "mean_gtok": 165.54166666666666,
+  "mean_latency_s": 3.436564253171285,
+  "wall_s_per_item": 3.4367897387345634,
+  "sum_latency_s": 2061.938551902771
+ },
+ "context": {
+  "num_ctx": 8192,
+  "max_input_counted": 2770,
+  "max_input_plus_max_output": 3370,
+  "items_over_limit": 0,
+  "n_calls": 2078,
+  "calls_reported_ne_counted": 0,
+  "calls_reported_lt_counted": 0,
+  "max_abs_diff_reported_vs_counted": 0
+ },
+ "compare": {
+  "ref": "runs/dev4_E2.jsonl",
+  "identical_pred": 600,
+  "identical_calls": 600,
+  "n": 600
+ },
+ "signature": {
+  "graph": "m_graph",
+  "qent": true,
+  "early": true,
+  "reader_node": "cot_reader",
+  "extract_mode": "noquote",
+  "extract_max": 48,
+  "prompt_sha": {
+   "plan": "cd03651ebd37a6ee",
+   "extract": "638848e72f132263",
+   "reader": "ae5e84d66ab01fa3"
+  }
+ },
+ "signature_id": "11fc3992c72a5b55",
+ "signature_ids_in_trace": [
+  "11fc3992c72a5b55"
+ ],
+ "events": {
+  "items": 600,
+  "early_abstain_items": 332,
+  "items_continued_after_broken_chain": 0,
+  "question_entity_skips": 18,
+  "items_with_question_entity_skip": 14,
+  "cot_reader_items": 268,
+  "kept_reader_items": 0
+ },
+ "resumed_from": 0
+}

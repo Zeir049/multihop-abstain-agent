@@ -1,0 +1,84 @@
+{
+ "cond": "E1",
+ "backend": "ollama",
+ "model": "qwen2.5-7b-pinned",
+ "split": "/root/vtool/dev3",
+ "n_items": 4,
+ "workers": 1,
+ "wall_s": 17.31626868247986,
+ "peak_vram_gb": 6.146484375,
+ "metrics": {
+  "EM": 0.5,
+  "F1": 0.6666666666666666,
+  "EM_answerable": 0.0,
+  "F1_answerable": 0.3333333333333333,
+  "abstain_acc_unanswerable": 1.0,
+  "false_abstain_rate": 0.5,
+  "pair_joint_acc": 0.0,
+  "evidence_all_hit": 1.0,
+  "evidence_recall": 1.0,
+  "EM_2hop": 0.5,
+  "EM_answerable_2hop": 0.0,
+  "mean_calls": 4.25,
+  "mean_ptok": 2343.0,
+  "mean_gtok": 239.5,
+  "mean_latency_s": 4.328449368476868,
+  "peak_vram_gb": 6.146484375,
+  "n_items": 4,
+  "correct_total": 2.0,
+  "correct_answerable": 0.0,
+  "correct_unanswerable": 2.0,
+  "false_abstain": 1,
+  "pair_joint": 0,
+  "AnSf": 33.33333333333333,
+  "answered_rate": 0.25,
+  "acc_when_answered": 0.0,
+  "abstain_precision": 0.6666666666666666,
+  "abstain_recall": 1.0
+ },
+ "cost": {
+  "mean_calls": 4.25,
+  "mean_ptok": 2343.0,
+  "mean_gtok": 239.5,
+  "mean_latency_s": 4.328449368476868,
+  "wall_s_per_item": 4.329067170619965,
+  "sum_latency_s": 17.31379747390747
+ },
+ "context": {
+  "num_ctx": 8192,
+  "max_input_counted": 932,
+  "max_input_plus_max_output": 1532,
+  "items_over_limit": 0,
+  "n_calls": 17,
+  "calls_reported_ne_counted": 0,
+  "calls_reported_lt_counted": 0,
+  "max_abs_diff_reported_vs_counted": 0
+ },
+ "signature": {
+  "graph": "m_graph",
+  "qent": true,
+  "early": true,
+  "reader_node": "cot_reader",
+  "extract_mode": "short",
+  "extract_max": 96,
+  "prompt_sha": {
+   "plan": "cd03651ebd37a6ee",
+   "extract": "1e958423f430d1ac",
+   "reader": "ae5e84d66ab01fa3"
+  }
+ },
+ "signature_id": "898f39f42d820cc1",
+ "signature_ids_in_trace": [
+  "898f39f42d820cc1"
+ ],
+ "events": {
+  "items": 4,
+  "early_abstain_items": 2,
+  "items_continued_after_broken_chain": 0,
+  "question_entity_skips": 0,
+  "items_with_question_entity_skip": 0,
+  "cot_reader_items": 2,
+  "kept_reader_items": 0
+ },
+ "resumed_from": 0
+}

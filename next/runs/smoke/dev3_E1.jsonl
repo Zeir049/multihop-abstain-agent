@@ -1,0 +1,4 @@
+{"id": "2hop__100274_14948", "answerable": true, "pred": "60° S", "retrieved": [11, 45, 54, 57, 81, 83, 90], "calls": 7, "ptok": 4037, "gtok": 504, "ctx_need_max": 1419, "latency_s": 8.605534553527832, "peak_vram_gb": 6.14453125}
+{"id": "2hop__100274_14948", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 3, 16, 27, 28, 47, 54, 59, 70, 84], "calls": 4, "ptok": 1910, "gtok": 176, "ctx_need_max": 665, "latency_s": 3.2010574340820312, "peak_vram_gb": 6.14453125}
+{"id": "2hop__103162_48335", "answerable": true, "pred": "unanswerable", "retrieved": [23, 41, 61, 70, 78, 87, 89], "calls": 4, "ptok": 2542, "gtok": 193, "ctx_need_max": 1532, "latency_s": 3.8961260318756104, "peak_vram_gb": 6.146484375}
+{"id": "2hop__103162_48335", "answerable": false, "pred": "unanswerable", "retrieved": [0, 1, 2, 17, 27, 30, 42, 66, 84, 93], "calls": 2, "ptok": 883, "gtok": 85, "ctx_need_max": 715, "latency_s": 1.611079454421997, "peak_vram_gb": 6.146484375}

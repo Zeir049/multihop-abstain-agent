@@ -1,0 +1,76 @@
+{
+ "set": "dev4_",
+ "margin_items": 12,
+ "checks": {
+  "E0": {
+   "n_items": 600,
+   "complete": true,
+   "signature_ok": true,
+   "items_over_8192": 0,
+   "max_input_plus_max_output": 3370,
+   "resumed_from": 0
+  },
+  "E2": {
+   "n_items": 600,
+   "complete": true,
+   "signature_ok": true,
+   "items_over_8192": 0,
+   "max_input_plus_max_output": 3370,
+   "resumed_from": 0
+  },
+  "D": "missing",
+  "P1FIX": {
+   "n_items": 600,
+   "complete": true,
+   "signature_ok": true,
+   "items_over_8192": 0,
+   "max_input_plus_max_output": 5200,
+   "resumed_from": 0
+  }
+ },
+ "primary": {
+  "E0_overall": 332.0,
+  "E2_overall": 332.0,
+  "diff": 0.0,
+  "ci95": [
+   -9.0,
+   9.0
+  ],
+  "E2_higher": 11,
+  "E2_lower": 11
+ },
+ "tokens": {
+  "E0_per_item": 294.275,
+  "E2_per_item": 165.54166666666666,
+  "reduction": 0.4375,
+  "reduction_ci95": [
+   0.4153,
+   0.4594
+  ]
+ },
+ "time": {
+  "E0_mean_s": 5.5011657587687175,
+  "E2_mean_s": 3.4160563349723816,
+  "E0_median_s": 4.919566750526428,
+  "E2_median_s": 2.850143074989319,
+  "E0_total_min": 55.011657587687175,
+  "E2_total_min": 34.160563349723816,
+  "reduction": 0.379,
+  "reduction_ci95": [
+   0.3547,
+   0.4026
+  ]
+ },
+ "unanswerable": {
+  "E0": 276.0,
+  "E2": 278.0,
+  "drop": -2.0
+ },
+ "criteria": {
+  "primary_lower_bound_gt_-12": true,
+  "tokens_reduction_ge_30pct": true,
+  "time_reduction_ge_20pct": true,
+  "unanswerable_drop_le_12": true
+ },
+ "result": "확증 통과"
+}

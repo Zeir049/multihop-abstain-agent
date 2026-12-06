@@ -1,0 +1,1 @@
+condition E2: signature 11fc3992c72a5b55 {"early": true, "extract_max": 48, "extract_mode": "noquote", "graph": "m_graph", "prompt_sha": {"extract": "638848e72f132263", "plan": "cd03651ebd37a6ee", "reader": "ae5e84d66ab01fa3"}, "qent": true, "reader_node": "cot_reader"}

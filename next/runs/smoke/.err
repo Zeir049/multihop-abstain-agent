@@ -1,0 +1,7 @@
+usage: run_next.py [-h] [--cond {E0,E1,E2}] [--fresh]
+                   [--backend {ollama,openai}] [--model MODEL]
+                   [--base_url BASE_URL] [--pairs PAIRS] [--limit LIMIT]
+                   [--workers WORKERS] [--out OUT] [--compare COMPARE]
+                   [--tokenizer TOKENIZER] [--num_ctx NUM_CTX]
+                   split
+run_next.py: error: argument --cond: expected one argument
