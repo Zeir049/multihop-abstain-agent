@@ -1,0 +1,148 @@
+{
+ "E2": {
+  "dev4_total_diff": 0.0,
+  "dev4_discordant_items": 22,
+  "pair_sd": 0.27080128015453203,
+  "pairs_nonzero": 22,
+  "rows": [
+   {
+    "cell": "현행: 300쌍, 6문항(1%p)",
+    "n_pairs": 300,
+    "margin_items": 6,
+    "normal_mu0": 0.248,
+    "normal_mu0_sd1.5": 0.134,
+    "sim_mu0": 0.226,
+    "normal_mu-0.5pp": 0.093,
+    "normal_mu-0.5pp_sd1.5": 0.063,
+    "sim_mu-0.5pp": 0.101
+   },
+   {
+    "cell": "안 A: 300쌍, 12문항(2%p)",
+    "n_pairs": 300,
+    "margin_items": 12,
+    "normal_mu0": 0.725,
+    "normal_mu0_sd1.5": 0.4,
+    "sim_mu0": 0.687,
+    "normal_mu-0.5pp": 0.484,
+    "normal_mu-0.5pp_sd1.5": 0.248,
+    "sim_mu-0.5pp": 0.466
+   },
+   {
+    "cell": "안 B: 600쌍, 12문항(1%p)",
+    "n_pairs": 600,
+    "margin_items": 12,
+    "normal_mu0": 0.44,
+    "normal_mu0_sd1.5": 0.225,
+    "sim_mu0": 0.415,
+    "normal_mu-0.5pp": 0.146,
+    "normal_mu-0.5pp_sd1.5": 0.087,
+    "sim_mu-0.5pp": 0.132
+   },
+   {
+    "cell": "안 B: 900쌍, 18문항(1%p)",
+    "n_pairs": 900,
+    "margin_items": 18,
+    "normal_mu0": 0.601,
+    "normal_mu0_sd1.5": 0.315,
+    "sim_mu0": 0.574,
+    "normal_mu-0.5pp": 0.197,
+    "normal_mu-0.5pp_sd1.5": 0.111,
+    "sim_mu-0.5pp": 0.201
+   },
+   {
+    "cell": "안 B: 1200쌍, 24문항(1%p)",
+    "n_pairs": 1200,
+    "margin_items": 24,
+    "normal_mu0": 0.725,
+    "normal_mu0_sd1.5": 0.4,
+    "sim_mu0": 0.687,
+    "normal_mu-0.5pp": 0.248,
+    "normal_mu-0.5pp_sd1.5": 0.134,
+    "sim_mu-0.5pp": 0.234
+   }
+  ],
+  "n_pairs_for_80pct_at_1pp": {
+   "mu0": 1450,
+   "mu0_sd1.5": 3250,
+   "mu-0.5pp": null,
+   "mu-0.5pp_sd1.5": null
+  },
+  "n_pairs_for_90pct_at_1pp": {
+   "mu0": 1950,
+   "mu0_sd1.5": 4350
+  }
+ },
+ "E1": {
+  "dev4_total_diff": -3.0,
+  "dev4_discordant_items": 19,
+  "pair_sd": 0.25146238950056393,
+  "pairs_nonzero": 19,
+  "rows": [
+   {
+    "cell": "현행: 300쌍, 6문항(1%p)",
+    "n_pairs": 300,
+    "margin_items": 6,
+    "normal_mu0": 0.28,
+    "normal_mu0_sd1.5": 0.149,
+    "sim_mu0": 0.335,
+    "normal_mu-0.5pp": 0.102,
+    "normal_mu-0.5pp_sd1.5": 0.067,
+    "sim_mu-0.5pp": 0.117
+   },
+   {
+    "cell": "안 A: 300쌍, 12문항(2%p)",
+    "n_pairs": 300,
+    "margin_items": 12,
+    "normal_mu0": 0.787,
+    "normal_mu0_sd1.5": 0.451,
+    "sim_mu0": 0.76,
+    "normal_mu-0.5pp": 0.542,
+    "normal_mu-0.5pp_sd1.5": 0.28,
+    "sim_mu-0.5pp": 0.518
+   },
+   {
+    "cell": "안 B: 600쌍, 12문항(1%p)",
+    "n_pairs": 600,
+    "margin_items": 12,
+    "normal_mu0": 0.495,
+    "normal_mu0_sd1.5": 0.254,
+    "sim_mu0": 0.542,
+    "normal_mu-0.5pp": 0.162,
+    "normal_mu-0.5pp_sd1.5": 0.095,
+    "sim_mu-0.5pp": 0.161
+   },
+   {
+    "cell": "안 B: 900쌍, 18문항(1%p)",
+    "n_pairs": 900,
+    "margin_items": 18,
+    "normal_mu0": 0.665,
+    "normal_mu0_sd1.5": 0.356,
+    "sim_mu0": 0.642,
+    "normal_mu-0.5pp": 0.222,
+    "normal_mu-0.5pp_sd1.5": 0.122,
+    "sim_mu-0.5pp": 0.2
+   },
+   {
+    "cell": "안 B: 1200쌍, 24문항(1%p)",
+    "n_pairs": 1200,
+    "margin_items": 24,
+    "normal_mu0": 0.787,
+    "normal_mu0_sd1.5": 0.451,
+    "sim_mu0": 0.78,
+    "normal_mu-0.5pp": 0.28,
+    "normal_mu-0.5pp_sd1.5": 0.149,
+    "sim_mu-0.5pp": 0.252
+   }
+  ],
+  "n_pairs_for_80pct_at_1pp": {
+   "mu0": 1250,
+   "mu0_sd1.5": 2800,
+   "mu-0.5pp": 5000,
+   "mu-0.5pp_sd1.5": null
+  },
+  "n_pairs_for_90pct_at_1pp": {
+   "mu0": 1700,
+   "mu0_sd1.5": 3750
+  }
+ }
+}

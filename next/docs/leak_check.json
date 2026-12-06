@@ -1,0 +1,18 @@
+{
+ "dev4": {
+  "unanswerable_checked": 300,
+  "removed_hop_answer_in_own_paragraphs": 64,
+  "in_pool": 109,
+  "pool_only_new_from_pooling": 45,
+  "pool_only_final_hop": 40,
+  "builder_title_or_text_leaks": 0
+ },
+ "conf1": {
+  "unanswerable_checked": 300,
+  "removed_hop_answer_in_own_paragraphs": 60,
+  "in_pool": 98,
+  "pool_only_new_from_pooling": 38,
+  "pool_only_final_hop": 28,
+  "builder_title_or_text_leaks": 0
+ }
+}

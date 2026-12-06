@@ -1,0 +1,86 @@
+{
+ "E2b": {
+  "dev4_total_diff": -14.0,
+  "dev4_discordant_items": 30,
+  "pair_sd": 0.3232474112640175,
+  "pairs_nonzero": 29,
+  "rows": [
+   {
+    "cell": "현행: 300쌍, 6문항(1%p)",
+    "n_pairs": 300,
+    "margin_items": 6,
+    "normal_mu0": 0.187,
+    "normal_mu0_sd1.5": 0.106,
+    "sim_mu0": 0.205,
+    "normal_mu-0.5pp": 0.077,
+    "normal_mu-0.5pp_sd1.5": 0.054,
+    "sim_mu-0.5pp": 0.094
+   },
+   {
+    "cell": "안 A: 300쌍, 12문항(2%p)",
+    "n_pairs": 300,
+    "margin_items": 12,
+    "normal_mu0": 0.573,
+    "normal_mu0_sd1.5": 0.298,
+    "sim_mu0": 0.543,
+    "normal_mu-0.5pp": 0.362,
+    "normal_mu-0.5pp_sd1.5": 0.187,
+    "sim_mu-0.5pp": 0.354
+   },
+   {
+    "cell": "안 B: 600쌍, 12문항(1%p)",
+    "n_pairs": 600,
+    "margin_items": 12,
+    "normal_mu0": 0.328,
+    "normal_mu0_sd1.5": 0.171,
+    "sim_mu0": 0.317,
+    "normal_mu-0.5pp": 0.115,
+    "normal_mu-0.5pp_sd1.5": 0.073,
+    "sim_mu-0.5pp": 0.124
+   },
+   {
+    "cell": "안 B: 900쌍, 18문항(1%p)",
+    "n_pairs": 900,
+    "margin_items": 18,
+    "normal_mu0": 0.459,
+    "normal_mu0_sd1.5": 0.235,
+    "sim_mu0": 0.478,
+    "normal_mu-0.5pp": 0.151,
+    "normal_mu-0.5pp_sd1.5": 0.09,
+    "sim_mu-0.5pp": 0.158
+   },
+   {
+    "cell": "안 B: 1200쌍, 24문항(1%p)",
+    "n_pairs": 1200,
+    "margin_items": 24,
+    "normal_mu0": 0.573,
+    "normal_mu0_sd1.5": 0.298,
+    "sim_mu0": 0.535,
+    "normal_mu-0.5pp": 0.187,
+    "normal_mu-0.5pp_sd1.5": 0.106,
+    "sim_mu-0.5pp": 0.151
+   },
+   {
+    "cell": "참고 A+B: 600쌍, 24문항(2%p)",
+    "n_pairs": 600,
+    "margin_items": 24,
+    "normal_mu0": 0.858,
+    "normal_mu0_sd1.5": 0.524,
+    "sim_mu0": 0.822,
+    "normal_mu-0.5pp": 0.623,
+    "normal_mu-0.5pp_sd1.5": 0.328,
+    "sim_mu-0.5pp": 0.592
+   }
+  ],
+  "n_pairs_for_80pct_at_1pp": {
+   "mu0": 2100,
+   "mu0_sd1.5": 4650,
+   "mu-0.5pp": null,
+   "mu-0.5pp_sd1.5": null
+  },
+  "n_pairs_for_90pct_at_1pp": {
+   "mu0": 2750,
+   "mu0_sd1.5": null
+  }
+ }
+}

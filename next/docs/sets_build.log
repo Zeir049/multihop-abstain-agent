@@ -1,0 +1,69 @@
+{
+ "source": "musique_full_v1.0_train.jsonl",
+ "source_sha256": "b1cd998f7e0e2838d6fda024e4ad1eb0e7fc3edefdadb0bd9b5b10b0907f2034",
+ "used_files": [
+  "/root/vtool/dev2/o0/items.jsonl",
+  "/root/vtool/dev2/o1/items.jsonl",
+  "/root/vtool/dev2/o2/items.jsonl",
+  "/root/vtool/dev2/fewshot_pool.jsonl",
+  "/root/vtool/dev3/items.jsonl",
+  "/root/vtool/port/checks/dev3_orders/o0/items.jsonl",
+  "/root/vtool/port/checks/dev3_orders/o41/items.jsonl",
+  "/root/vtool/port/checks/dev3_orders/o42/items.jsonl",
+  "/root/vtool/port/checks/pilot_p0/items.jsonl"
+ ],
+ "excluded_dup_question_ids": 72,
+ "excluded_dev_question_overlap": 0,
+ "excluded_used_ids": 370,
+ "excluded_used_question_text": 0,
+ "available_pairs_before_dev4": 19496,
+ "sets": {
+  "dev4": {
+   "seed": 5050,
+   "pool_prefix": "W",
+   "pairs": 300,
+   "sampled_pairs_by_hop": {
+    "2": 156,
+    "3": 92,
+    "4": 52
+   },
+   "n_items": 600,
+   "n_pools": 120,
+   "unanswerable_pool_draws": 154,
+   "final_leaks": 0,
+   "overlap_ids_with_used": 0,
+   "overlap_questions_with_used": 0,
+   "overlap_questions_with_musique_dev": 0,
+   "overlap_ids_with_earlier_new_sets": 0,
+   "twins_in_same_pool": 0,
+   "sha256": {
+    "items.jsonl": "29a779f9b44fefa3cc0ba6635fc86294c97370a3a1bf86153f813f4f1239c6b5",
+    "pools.jsonl": "023f6e82463186b1fd3d24eb6bc46eb75e6b7f91a99491b071597f41e1944791"
+   }
+  },
+  "conf1": {
+   "seed": 6060,
+   "pool_prefix": "C",
+   "pairs": 300,
+   "sampled_pairs_by_hop": {
+    "2": 156,
+    "3": 92,
+    "4": 52
+   },
+   "n_items": 600,
+   "n_pools": 120,
+   "unanswerable_pool_draws": 2,
+   "final_leaks": 0,
+   "overlap_ids_with_used": 0,
+   "overlap_questions_with_used": 0,
+   "overlap_questions_with_musique_dev": 0,
+   "overlap_ids_with_earlier_new_sets": 0,
+   "twins_in_same_pool": 0,
+   "sha256": {
+    "items.jsonl": "7e50611687c2c7c01e923f61fbcc5ae96c764fd641f61867cbcd6511b4639d25",
+    "pools.jsonl": "0f5386d0c61b0b941ff32d50fe88f433258eb72cedbebbab1259fe0e9c7016b3"
+   },
+   "overlap_questions_with_dev4": 0
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "cond": "A",
+ "backend": "ollama",
+ "model": "qwen2.5-7b-pinned",
+ "split": "/root/vtool/eval/orders/o0",
+ "n_items": 150,
+ "workers": 1,
+ "wall_s": 1664.4541008472443,
+ "peak_vram_gb": 4.9462890625,
+ "metrics": {
+  "EM": 0.56,
+  "F1": 0.5744929971988795,
+  "EM_answerable": 0.2,
+  "F1_answerable": 0.22898599439775913,
+  "abstain_acc_unanswerable": 0.92,
+  "false_abstain_rate": 0.6666666666666666,
+  "pair_joint_acc": 0.18666666666666668,
+  "evidence_all_hit": 0.49333333333333335,
+  "evidence_recall": 0.7555555555555555,
+  "EM_2hop": 0.5641025641025641,
+  "EM_answerable_2hop": 0.23076923076923078,
+  "EM_3hop": 0.6086956521739131,
+  "EM_answerable_3hop": 0.2608695652173913,
+  "EM_4hop": 0.46153846153846156,
+  "EM_answerable_4hop": 0.0,
+  "mean_calls": 3.86,
+  "mean_ptok": 2484.56,
+  "mean_gtok": 287.85333333333335,
+  "mean_latency_s": 11.096009004910787,
+  "peak_vram_gb": 4.9462890625,
+  "n_items": 150,
+  "correct_total": 84.0,
+  "correct_answerable": 15.0,
+  "correct_unanswerable": 69.0,
+  "false_abstain": 50,
+  "pair_joint": 14,
+  "AnSf": 20.4,
+  "answered_rate": 0.20666666666666667,
+  "acc_when_answered": 0.4838709677419355,
+  "abstain_precision": 0.5798319327731093,
+  "abstain_recall": 0.92
+ },
+ "cost": {
+  "mean_calls": 3.86,
+  "mean_ptok": 2484.56,
+  "mean_gtok": 287.85333333333335,
+  "mean_latency_s": 11.096009004910787,
+  "wall_s_per_item": 11.096360672314962,
+  "sum_latency_s": 1664.401350736618
+ },
+ "context": {
+  "num_ctx": 8192,
+  "max_input_counted": 2179,
+  "max_input_plus_max_output": 2779,
+  "items_over_limit": 0,
+  "n_calls": 579,
+  "calls_reported_ne_counted": 0,
+  "calls_reported_lt_counted": 0,
+  "max_abs_diff_reported_vs_counted": 0
+ },
+ "signature": {
+  "graph": "m_graph",
+  "qent": true,
+  "early": true,
+  "reader_node": "cot_reader",
+  "prompt_sha": {
+   "plan": "cd03651ebd37a6ee",
+   "extract": "c4561e9c8ba0ba16",
+   "reader": "ae5e84d66ab01fa3"
+  }
+ },
+ "signature_id": "1ec77bc87d464877",
+ "signature_ids_in_trace": [
+  "1ec77bc87d464877"
+ ],
+ "events": {
+  "items": 150,
+  "early_abstain_items": 82,
+  "items_continued_after_broken_chain": 0,
+  "question_entity_skips": 10,
+  "items_with_question_entity_skip": 9,
+  "cot_reader_items": 68,
+  "kept_reader_items": 0
+ },
+ "resumed_from": 0
+}

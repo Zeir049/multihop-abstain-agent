@@ -1,0 +1,15 @@
+== runs (condition x order)
+A         o0   items 150 | sig 1ec77bc87d464877 | over8192 0 | reported<counted 0 | max_in 2179 | s/item 11.10 | peak device VRAM 4.95GB | resumed_from 0 | OK
+A         o41  items 150 | sig 1ec77bc87d464877 | over8192 0 | reported<counted 0 | max_in 2008 | s/item 10.97 | peak device VRAM 4.95GB | resumed_from 0 | OK
+A         o42  items 150 | sig 1ec77bc87d464877 | over8192 0 | reported<counted 0 | max_in 2051 | s/item 11.00 | peak device VRAM 4.95GB | resumed_from 0 | OK
+== session checks
+session 3b: same pred 40/40 (>=36 pass, <30 stop) -> PASS
+== truncation rule and stop lines in session logs
+session_s3b.log: truncation rule (start): 1 truncation line(s) before the session, 1 probe run(s) at 12541 tokens, other lines 0 -> OK
+session_s3b.log: truncation rule (end): 0 truncation line(s) after the session start (line 371) -> OK
+session_s3b.log: SESSION_DONE
+== bundle shas
+bundle_sha_s3b.txt: 8969c7f4a4473587... code bundle (ok)
+bundle_sha_s3b.txt: 9a50bcda877a4e4d... eval-set bundle (ok)
+ollama_ps_s3b.txt | 100% GPU 8192 llamacpp 4 minutes from now
+RESULT: all technical checks passed

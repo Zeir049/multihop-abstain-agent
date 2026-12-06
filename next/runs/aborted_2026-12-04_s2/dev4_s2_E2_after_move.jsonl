@@ -1,0 +1,1 @@
+{"id": "2hop__159827_9509", "answerable": true, "pred": "unanswerable", "retrieved": [15, 19, 33, 53, 84, 87, 90], "calls": 5, "ptok": 3110, "gtok": 287, "ctx_need_max": 1571, "latency_s": 5.412640810012817, "peak_vram_gb": 6.34375}

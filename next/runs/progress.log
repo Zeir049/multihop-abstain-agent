@@ -1,0 +1,41 @@
+== Thu Dec  3 15:07:21 KST 2026 start E0 (server pid 364797)
+== Thu Dec  3 16:02:23 KST 2026 end E0 rc=0
+== Thu Dec  3 16:02:23 KST 2026 start E1 (server pid 364797)
+== Thu Dec  3 16:47:50 KST 2026 end E1 rc=0
+== Thu Dec  3 16:47:50 KST 2026 start E2 (server pid 364797)
+== Thu Dec  3 17:22:02 KST 2026 end E2 rc=0
+== Thu Dec  3 17:22:02 KST 2026 start E0rep (server pid 364797)
+== Thu Dec  3 18:17:17 KST 2026 end E0rep rc=0
+== Thu Dec  3 18:17:17 KST 2026 ALL DONE server pid 364797
+== Thu Dec  3 18:39:01 KST 2026 start P1FIX (server pid 364797)
+== Thu Dec  3 19:02:21 KST 2026 end P1FIX rc=0
+== Thu Dec  3 19:02:21 KST 2026 start D (server pid 364797)
+== Thu Dec  3 19:05:01 KST 2026 STOPPED by user request (PC shutdown): D at 39/600 moved to aborted_2026-12-03_s1/, E2b not started
+== Thu Dec  3 21:15:25 KST 2026 session 2 server started pid 27428
+== Thu Dec  3 21:15:25 KST 2026 s2 start E0 (server pid 27428)
+== Thu Dec  3 22:10:48 KST 2026 s2 end E0 rc=0
+== Thu Dec  3 22:10:48 KST 2026 s2 start P1FIX (server pid 27428)
+== Thu Dec  3 22:33:23 KST 2026 s2 end P1FIX rc=0
+== Thu Dec  3 22:33:23 KST 2026 s2 start D (server pid 27428)
+== Thu Dec  3 23:17:12 KST 2026 s2 end D rc=0
+== Thu Dec  3 23:17:12 KST 2026 s2 start E2b (server pid 27428)
+== Thu Dec  3 23:50:48 KST 2026 s2 end E2b rc=0
+== Thu Dec  3 23:50:48 KST 2026 SESSION 2 DONE server pid 27428
+== Fri Dec  4 00:17:07 KST 2026 s2 start E2 recheck (server pid 27428)
+== Fri Dec  4 00:21:28 KST 2026 STOPPED by user request: E2 recheck at /600 moved to aborted_2026-12-04_s2/, conf1 not opened
+== Fri Dec  4 00:21:36 KST 2026 s2 end E2 recheck rc=143 server pid 27428
+== Fri Dec  4 00:22:05 KST 2026 (correction) the stopped E2 recheck had 81/600 lines (80 + 1 written after the move); E2b files were moved by mistake and put back unchanged (600/600)
+== Sat Dec  5 10:29:44 KST 2026 session 3 server started pid 26399
+== Sat Dec  5 10:29:50 KST 2026 s3 start E2 recheck (server pid 26399)
+== Sat Dec  5 11:04:17 KST 2026 s3 end E2 recheck rc=0 server pid 26399
+== Sat Dec  5 11:04:39 KST 2026 confirm_plan sealed 
+   (confirm_plan.md sha256 a0ea0fa0148c1c85ed2bb3530259f2a3a348c9da465aed6c504ed4d38885200e; confirm_judge.py a0cbab0f…ec08; run_conf1.sh f5fa1db1…a269)
+== Sat Dec  5 11:04:50 KST 2026 conf1 start E0 (server pid 26399)
+== Sat Dec  5 11:59:22 KST 2026 conf1 end E0 rc=0
+== Sat Dec  5 11:59:22 KST 2026 conf1 start E2 (server pid 26399)
+== Sat Dec  5 12:33:42 KST 2026 conf1 end E2 rc=0
+== Sat Dec  5 12:33:42 KST 2026 conf1 start D (server pid 26399)
+== Sat Dec  5 13:16:23 KST 2026 conf1 end D rc=0
+== Sat Dec  5 13:16:23 KST 2026 conf1 start P1FIX (server pid 26399)
+== Sat Dec  5 13:40:25 KST 2026 conf1 end P1FIX rc=0
+== Sat Dec  5 13:40:25 KST 2026 CONF1 DONE server pid 26399

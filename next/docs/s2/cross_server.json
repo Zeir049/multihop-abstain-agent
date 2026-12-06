@@ -1,0 +1,58 @@
+{
+ "E0": {
+  "identical_pred": 600,
+  "identical_calls": 600,
+  "identical_gtok": 600,
+  "n": 600,
+  "s1": {
+   "overall": 332.0,
+   "answerable": 56.0,
+   "unanswerable": 276.0,
+   "false_abstain": 193
+  },
+  "s2": {
+   "overall": 332.0,
+   "answerable": 56.0,
+   "unanswerable": 276.0,
+   "false_abstain": 193
+  },
+  "items_correct_only_s1": 0,
+  "items_correct_only_s2": 0,
+  "mean_gtok": [
+   294.275,
+   294.275
+  ],
+  "mean_latency_s": [
+   5.5011657587687175,
+   5.529843587478002
+  ]
+ },
+ "P1FIX": {
+  "identical_pred": 506,
+  "identical_calls": 493,
+  "identical_gtok": 269,
+  "n": 600,
+  "s1": {
+   "overall": 271.0,
+   "answerable": 35.0,
+   "unanswerable": 236.0,
+   "false_abstain": 211
+  },
+  "s2": {
+   "overall": 261.0,
+   "answerable": 37.0,
+   "unanswerable": 224.0,
+   "false_abstain": 215
+  },
+  "items_correct_only_s1": 25,
+  "items_correct_only_s2": 15,
+  "mean_gtok": [
+   127.80833333333334,
+   124.40833333333333
+  ],
+  "mean_latency_s": [
+   2.329731305440267,
+   2.254243549108505
+  ]
+ }
+}

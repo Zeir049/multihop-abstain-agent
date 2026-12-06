@@ -1,0 +1,33 @@
+== self-check (passed): D reader-wrong 127, reading failure 72 = 24 (all in ledger) + 48 (missing from ledger); answerable D 64, A 76, gains 21 - losses 9 = +12
+   plans identical D vs A: answerable 244/300
+
+== A. D의 48건 (정답 문단 검색됨, 장부에 빠짐): 48
+A 결과                                 전체 (A 입력에 정답 다 있음) |  계획 같음 (입력에 다) |  계획 다름 (입력에 다)
+1 A 정답                               10       10 |      9      9 |      1      1
+2 판독기 답 정답, 최종 검사 탈락                  4        4 |      4      4 |      0      0
+3 판독기 답 오답                           32       31 |     23     23 |      9      8
+4 A 조기 기권                             2        - |      0      - |      2      -
+합                                    48          |     36        |     12
+
+== B. D의 24건 (정답 문단이 장부에도 다 있음): 24
+A 결과                                 전체 (A 입력에 정답 다 있음) |  계획 같음 (입력에 다) |  계획 다름 (입력에 다)
+1 A 정답                                6        6 |      5      5 |      1      1
+2 판독기 답 정답, 최종 검사 탈락                  0        0 |      0      0 |      0      0
+3 판독기 답 오답                           18       18 |     16     16 |      2      2
+4 A 조기 기권                             0        - |      0      - |      0      -
+합                                    24          |     21        |      3
+
+== C. answerable 300: D wrong -> A right (by D's category), D right -> A wrong (by A's category); plan same / different
+범주                               얻음    (같음/다름)   잃음    (같음/다름)    순
+조기 기권 손실(A1)                      1     0/1       0     0/0      +1
+조기 기권, DNOEARLY도 오답               1     0/1       0     0/0      +1
+최종 검사 손실(A2)                      1     0/1       0     0/0      +1
+읽기 실패 48(장부에 빠짐)                 10     9/1       0     0/0     +10
+읽기 실패 24(장부에 다 있음)                6     5/1       0     0/0      +6
+읽기 실패(A)                          0     0/0       5     5/0      -5
+검색 실패                             2     2/0       4     2/2      -2
+합                                21    16/5       9     7/2     +12
+
+== D. plan same vs different (answerable 300)
+계획 같음: 244 items | D right 56, A right 65 | gains 16, losses 7 | in 48: 36, in 24: 21
+계획 다름: 56 items | D right 8, A right 11 | gains 5, losses 2 | in 48: 12, in 24: 3
