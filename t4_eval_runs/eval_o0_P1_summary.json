@@ -1,0 +1,80 @@
+{
+ "cond": "P1",
+ "backend": "ollama",
+ "model": "qwen2.5-7b-pinned",
+ "split": "/root/vtool/eval/orders/o0",
+ "n_items": 150,
+ "workers": 1,
+ "wall_s": 710.7167489528656,
+ "peak_vram_gb": 4.9423828125,
+ "metrics": {
+  "EM": 0.42,
+  "F1": 0.4276666666666667,
+  "EM_answerable": 0.08,
+  "F1_answerable": 0.09533333333333334,
+  "abstain_acc_unanswerable": 0.76,
+  "false_abstain_rate": 0.7733333333333333,
+  "pair_joint_acc": 0.02666666666666667,
+  "evidence_all_hit": 0.10666666666666667,
+  "evidence_recall": 0.38,
+  "EM_2hop": 0.38461538461538464,
+  "EM_answerable_2hop": 0.10256410256410256,
+  "EM_3hop": 0.4782608695652174,
+  "EM_answerable_3hop": 0.08695652173913043,
+  "EM_4hop": 0.4230769230769231,
+  "EM_answerable_4hop": 0.0,
+  "mean_calls": 2.006666666666667,
+  "mean_ptok": 1049.22,
+  "mean_gtok": 117.44666666666667,
+  "mean_latency_s": 4.737768367131551,
+  "peak_vram_gb": 4.9423828125,
+  "n_items": 150,
+  "correct_total": 63.0,
+  "correct_answerable": 6.0,
+  "correct_unanswerable": 57.0,
+  "false_abstain": 58,
+  "pair_joint": 2,
+  "AnSf": 4.2,
+  "answered_rate": 0.23333333333333334,
+  "acc_when_answered": 0.17142857142857143,
+  "abstain_precision": 0.4956521739130435,
+  "abstain_recall": 0.76
+ },
+ "cost": {
+  "mean_calls": 2.006666666666667,
+  "mean_ptok": 1049.22,
+  "mean_gtok": 117.44666666666667,
+  "mean_latency_s": 4.737768367131551,
+  "wall_s_per_item": 4.738111659685771,
+  "sum_latency_s": 710.6652550697327
+ },
+ "context": {
+  "num_ctx": 8192,
+  "max_input_counted": 3020,
+  "max_input_plus_max_output": 3420,
+  "items_over_limit": 0,
+  "n_calls": 301,
+  "calls_reported_ne_counted": 0,
+  "calls_reported_lt_counted": 0,
+  "max_abs_diff_reported_vs_counted": 0
+ },
+ "signature": {
+  "graph": "p1_graph",
+  "rule": "strict",
+  "fix": false,
+  "prompt_sha": {
+   "system": "6e80261cb7d7e4ca"
+  },
+  "stop": [
+   "Observation:",
+   "\nObservation"
+  ],
+  "max_searches": 6
+ },
+ "signature_id": "188534f4ad303665",
+ "signature_ids_in_trace": [
+  "188534f4ad303665"
+ ],
+ "events": null,
+ "resumed_from": 0
+}

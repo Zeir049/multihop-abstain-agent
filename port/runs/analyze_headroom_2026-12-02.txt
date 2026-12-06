@@ -1,0 +1,100 @@
+== self-checks
+1. final check recomputed == record: {'D': {'reader': 272, 'fc_match': 250, 'early': 328, 'no_fc': 22}, 'A': {'reader': 281, 'fc_match': 255, 'early': 319, 'no_fc': 26}, 'DNOEARLY': {'reader': 600, 'fc_match': 525, 'no_fc': 75}, 'DNOQENT': {'reader': 272, 'fc_match': 246, 'early': 328, 'no_fc': 26}}
+2. early-abstain rule recomputed == record: {'D': {'steps_checked': 758, 'early': 328}, 'A': {'steps_checked': 753, 'early': 319}}
+3. gold hop paragraphs == supporting_idx: 300/300
+4. leak-risk pairs 107, removed-hop answer in own paragraphs 63
+   D         answerable 64 unanswerable 271 overall 335
+   A         answerable 76 unanswerable 270 overall 346
+   DNOEARLY  answerable 81 unanswerable 183 overall 264
+   DNOQENT   answerable 64 unanswerable 265 overall 329
+
+== D: code-only causes (before manual reading) for A1/A2
+    A1 조기 기권 손실 / 1 앞 단계 답이 틀림: 12
+    A1 조기 기권 손실 / 2 다음 홉 근거 문단 없음: 1
+    A1 조기 기권 손실 / 3 별칭·표기 차이: 2
+    A1 조기 기권 손실 / 4 기타: 2
+    A2 최종 검사 손실 / 1 앞 단계 답이 틀림: 3
+    A2 최종 검사 손실 / 2 기타(계획 구조): 3
+    A2 최종 검사 손실 / 5 기타: 1
+manual reading: 24 cases read, cause same as code 16, changed 8
+    changed 2hop__122976_501351: 2 다음 홉 근거 문단 없음 -> 1 앞 단계 답이 틀림  (질문 개체를 묻는 단계(Who is X?)의 답이 다리, 답이 문장 전체 (코드: 일치로 보고 '다음 홉 문단 없음'))
+    changed 2hop__130034_609442: 1 앞 단계 답이 틀림 -> 4 기타  (최종 답을 다리로 다시 검사(병렬 단계 뒤 합치는 단계))
+    changed 2hop__157699_56335: 5 기타 -> 1 앞 단계 답이 틀림  (추출 오답(World War II, 정답 World War I; 코드: 부분 일치))
+    changed 2hop__91724_607800: 1 앞 단계 답이 틀림 -> 4 기타  (최종 답을 다리로 다시 검사(병렬 단계 뒤 합치는 단계))
+    changed 3hop1__434518_136629_55288: 1 앞 단계 답이 틀림 -> 4 기타  (다리 출처 문단에만 다리가 나옴(두 단계 답이 한 문단, 규칙이 제외), 정답 분해에 없는 중간 단계(shah 이름))
+    changed 3hop1__594788_725273_69489: 1 앞 단계 답이 틀림 -> 5 기타  (정답 분해 오류: 문단상 Monroe Township은 Indiana인데 정답 분해는 Howard County -> Iowa)
+    changed 3hop1__61181_677201_90941: 1 앞 단계 답이 틀림 -> 4 기타  (최종 답을 다리로 다시 검사(병렬 단계 뒤 합치는 단계))
+    changed 3hop2__89818_741084_4107: 1 앞 단계 답이 틀림 -> 4 기타  (최종 답을 다리로 다시 검사(병렬 단계 뒤 합치는 단계))
+
+== D: answerable 300, by category / cause | hops 2hop 3hop 4hop
+정답                               64 |   44   12    8
+A1 조기 기권 손실                      17 |   12    3    2
+    1 앞 단계 답이 틀림                  8 |    7    0    1   {"질문 개체를 묻는 단계(Who is X?)의 답이 다리, 답이 문장 전체 (코드: 일치로 보고 '다음 홉 문단 없음')": 1, '질문 개체를 묻는 단계(Who is X?)의 답이 다리': 2, '질문 개체를 묻는 단계(Who is X?)의 답이 다리, NONE': 1, '추출 오답(나라 대신 도시 San Juan)': 1, '질문 개체를 묻는 단계(Who is X?)의 답이 다리, 답은 본명': 3}
+    3 별칭·표기 차이                    2 |    1    0    1   {"다리 'the U.S. state of Mississippi'가 길어 문단의 'Mississippi'와 불일치": 1, "다리 'Johann Strauss II', 문단은 'J. Strauss II'": 1}
+    4 기타                          7 |    4    3    0   {'최종 답을 다리로 다시 검사(병렬 단계 뒤 합치는 단계)': 4, '다리 출처 문단에만 다리가 나옴(두 단계 답이 한 문단, 규칙이 제외)': 2, '다리 출처 문단에만 다리가 나옴(두 단계 답이 한 문단, 규칙이 제외), 정답 분해에 없는 중간 단계(shah 이름)': 1}
+조기 기권, DNOEARLY도 오답              85 |   37   29   19
+A2 최종 검사 손실                       7 |    2    3    2
+    1 앞 단계 답이 틀림                  3 |    2    0    1   {'추출 오답(World War II, 정답 World War I; 코드: 부분 일치)': 1, '엉뚱한 하위 질문(회사 설립일)': 1, "질문에 있는 'German'을 답으로 낸 역질문 단계 + 이웃 군 오답": 1}
+    2 기타(계획 구조)                   3 |    0    2    1   {'마지막 단계가 마지막 홉이 쓰지 않는 다리에도 의존': 2, '계획의 마지막 단계가 마지막 홉이 아님(최종 답은 2단계에서 나옴)': 1}
+    5 기타                          1 |    0    1    0   {'정답 분해 오류: 문단상 Monroe Township은 Indiana인데 정답 분해는 Howard County -> Iowa': 1}
+A3 판독 오답                        127 |   61   45   21
+    검색 실패                        55 |   19   20   16   {'빠진 홉 (2,)': 15, '빠진 홉 (1, 2)': 9, '빠진 홉 (1,)': 5, '빠진 홉 (3,)': 10, '빠진 홉 (1, 3)': 1, '빠진 홉 (1, 2, 3)': 1, '빠진 홉 (2, 3)': 5, '빠진 홉 (3, 4)': 1, '빠진 홉 (4,)': 5, '빠진 홉 (1, 2, 3, 4)': 2, '빠진 홉 (2, 4)': 1}
+    읽기 실패                        72 |   42   25    5   {'판독기 입력엔 빠짐': 48, '판독기 입력에도 다 있음': 24}
+A1 17: DNOEARLY plan identical 12, DNOEARLY chain_broken at the same step 15
+(supplementary) early abstain, DNOEARLY also wrong 85: 1 앞 단계 답이 틀림/NONE 7, 1 앞 단계 답이 틀림/오답 56, 2 다음 홉 근거 문단 없음 3, 3 별칭·표기 차이/문단에 정답 홉 답 있음 11, 3 별칭·표기 차이/문단이 다른 이름 4, 4 기타/다음 홉 문단 = 다리 출처 문단 1, 4 기타/부분 일치 3
+
+== D: unanswerable answered (not abstained) 29 — path x final check | removed-hop answer among step answers | in 107
+    (a) 의존 단계 없음           최종 검사 안 함        10 | hit   1 | in107   1
+    (b) 질문 개체 예외           최종 검사 안 함         1 | hit   0 | in107   0 | DNOQENT abstained 0
+    (b) 질문 개체 예외           최종 검사 통과          1 | hit   0 | in107   0 | DNOQENT abstained 0
+    (c) 재검색 후 통과           최종 검사 통과          1 | hit   0 | in107   0
+    (d) 바로 통과              최종 검사 통과         16 | hit   1 | in107   6
+
+== A: code-only causes (before manual reading) for A1/A2
+    A1 조기 기권 손실 / 1 앞 단계 답이 틀림: 11
+    A1 조기 기권 손실 / 2 다음 홉 근거 문단 없음: 1
+    A1 조기 기권 손실 / 3 별칭·표기 차이: 2
+    A1 조기 기권 손실 / 4 기타: 2
+    A2 최종 검사 손실 / 1 앞 단계 답이 틀림: 4
+    A2 최종 검사 손실 / 2 기타(계획 구조): 8
+    A2 최종 검사 손실 / 3 마지막 홉 근거 문단 없음: 1
+manual reading: 29 cases read, cause same as code 23, changed 6
+    changed 2hop__122976_501351: 2 다음 홉 근거 문단 없음 -> 1 앞 단계 답이 틀림  (질문 개체를 묻는 단계(Who is X?)의 답이 다리, 답이 문장 전체 (코드: 일치로 보고 '다음 홉 문단 없음'))
+    changed 2hop__130034_609442: 1 앞 단계 답이 틀림 -> 4 기타  (최종 답을 다리로 다시 검사(병렬 단계 뒤 합치는 단계))
+    changed 2hop__91724_607800: 1 앞 단계 답이 틀림 -> 4 기타  (최종 답을 다리로 다시 검사(병렬 단계 뒤 합치는 단계))
+    changed 3hop1__434518_136629_55288: 1 앞 단계 답이 틀림 -> 4 기타  (다리 출처 문단에만 다리가 나옴(두 단계 답이 한 문단, 규칙이 제외), 정답 분해에 없는 중간 단계(shah 이름))
+    changed 3hop1__678937_786384_42990: 1 앞 단계 답이 틀림 -> 4 별칭·표기 차이  (다리 표기 'British', 문단은 'United Kingdom' (코드: 불일치))
+    changed 3hop2__89818_741084_4107: 1 앞 단계 답이 틀림 -> 4 기타  (최종 답을 다리로 다시 검사(병렬 단계 뒤 합치는 단계))
+
+== A: answerable 300, by category / cause | hops 2hop 3hop 4hop
+정답                               76 |   53   15    8
+A1 조기 기권 손실                      16 |   12    2    2
+    1 앞 단계 답이 틀림                  8 |    7    0    1   {"질문 개체를 묻는 단계(Who is X?)의 답이 다리, 답이 문장 전체 (코드: 일치로 보고 '다음 홉 문단 없음')": 1, '질문 개체를 묻는 단계(Who is X?)의 답이 다리': 2, '질문 개체를 묻는 단계(Who is X?)의 답이 다리, NONE': 1, '추출 오답(나라 대신 도시 San Juan)': 1, '질문 개체를 묻는 단계(Who is X?)의 답이 다리, 답은 본명': 3}
+    3 별칭·표기 차이                    2 |    1    0    1   {"다리 'the U.S. state of Mississippi'가 길어 문단의 'Mississippi'와 불일치": 1, "다리 'Johann Strauss II', 문단은 'J. Strauss II'": 1}
+    4 기타                          6 |    4    2    0   {'최종 답을 다리로 다시 검사(병렬 단계 뒤 합치는 단계)': 3, '다리 출처 문단에만 다리가 나옴(두 단계 답이 한 문단, 규칙이 제외)': 2, '다리 출처 문단에만 다리가 나옴(두 단계 답이 한 문단, 규칙이 제외), 정답 분해에 없는 중간 단계(shah 이름)': 1}
+조기 기권, DNOEARLY도 오답              81 |   34   30   17
+A2 최종 검사 손실                      13 |    2    6    5
+    1 앞 단계 답이 틀림                  3 |    1    0    2   {"추출 오답('a robber')": 1, '추출 오답(United Kingdom)': 1, "질문에 있는 'German'을 답으로 낸 역질문 단계 + 이웃 군 오답": 1}
+    2 기타(계획 구조)                   8 |    0    5    3   {'마지막 단계가 마지막 홉이 쓰지 않는 다리에도 의존': 4, '마지막 단계가 마지막 홉이 쓰지 않는 다리에도 의존 (두 홉을 한 단계로 합침)': 2, '마지막 단계가 마지막 홉이 쓰지 않는 다리에도 의존 (대륙 단계가 다시 Libya)': 1, '계획의 마지막 단계가 마지막 홉이 아님(최종 답은 2단계에서 나옴)': 1}
+    3 마지막 홉 근거 문단 없음              1 |    1    0    0   {'-': 1}
+    4 별칭·표기 차이                    1 |    0    1    0   {"다리 표기 'British', 문단은 'United Kingdom' (코드: 불일치)": 1}
+A3 판독 오답                        114 |   55   39   20
+    검색 실패                        54 |   17   19   18   {'빠진 홉 (1, 2)': 9, '빠진 홉 (2,)': 12, '빠진 홉 (1,)': 6, '빠진 홉 (3,)': 11, '빠진 홉 (1, 3)': 1, '빠진 홉 (1, 2, 3)': 2, '빠진 홉 (2, 3)': 3, '빠진 홉 (3, 4)': 3, '빠진 홉 (4,)': 4, '빠진 홉 (1, 2, 3, 4)': 2, '빠진 홉 (2, 4)': 1}
+    읽기 실패                        60 |   38   20    2   
+A1 16: DNOEARLY plan identical 16, DNOEARLY chain_broken at the same step 16
+(supplementary) early abstain, DNOEARLY also wrong 81: 1 앞 단계 답이 틀림/NONE 8, 1 앞 단계 답이 틀림/오답 52, 2 다음 홉 근거 문단 없음 3, 3 별칭·표기 차이/문단에 정답 홉 답 있음 10, 3 별칭·표기 차이/문단이 다른 이름 4, 4 기타/다음 홉 문단 = 다리 출처 문단 1, 4 기타/부분 일치 3
+
+== A: unanswerable answered (not abstained) 30 — path x final check | removed-hop answer among step answers | in 107
+    (a) 의존 단계 없음           최종 검사 안 함        10 | hit   2 | in107   2
+    (b) 질문 개체 예외           최종 검사 안 함         1 | hit   0 | in107   0 | DNOQENT abstained 0
+    (b) 질문 개체 예외           최종 검사 통과          2 | hit   0 | in107   1 | DNOQENT abstained 0
+    (c) 재검색 후 통과           최종 검사 통과          4 | hit   0 | in107   1
+    (d) 바로 통과              최종 검사 통과         13 | hit   1 | in107   6
+
+== B2: unanswerable accuracy, 107 leak-risk pairs vs other 193
+    D         107: 100/107 (0.935)   193: 171/193 (0.886)
+    A         107: 97/107 (0.907)   193: 173/193 (0.896)
+    DNOEARLY  107: 68/107 (0.636)   193: 115/193 (0.596)
+    DNOQENT   107: 95/107 (0.888)   193: 170/193 (0.881)
+
+manual classifications applied: 33

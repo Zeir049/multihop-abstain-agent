@@ -1,0 +1,88 @@
+{
+ "cond": "SOFTFIX",
+ "backend": "ollama",
+ "model": "qwen2.5-7b-pinned",
+ "split": "/root/vtool/eval/orders/o0",
+ "n_items": 150,
+ "workers": 1,
+ "wall_s": 1066.9622657299042,
+ "peak_vram_gb": 4.9423828125,
+ "metrics": {
+  "EM": 0.52,
+  "F1": 0.5522912584491532,
+  "EM_answerable": 0.17333333333333334,
+  "F1_answerable": 0.2379158502316397,
+  "abstain_acc_unanswerable": 0.8666666666666667,
+  "false_abstain_rate": 0.6,
+  "pair_joint_acc": 0.13333333333333333,
+  "evidence_all_hit": 0.3333333333333333,
+  "evidence_recall": 0.6444444444444445,
+  "EM_2hop": 0.5512820512820513,
+  "EM_answerable_2hop": 0.2564102564102564,
+  "EM_3hop": 0.5,
+  "EM_answerable_3hop": 0.043478260869565216,
+  "EM_4hop": 0.46153846153846156,
+  "EM_answerable_4hop": 0.15384615384615385,
+  "mean_calls": 3.4133333333333336,
+  "mean_ptok": 3322.9333333333334,
+  "mean_gtok": 167.51333333333332,
+  "mean_latency_s": 7.112722620964051,
+  "peak_vram_gb": 4.9423828125,
+  "n_items": 150,
+  "correct_total": 78.0,
+  "correct_answerable": 13.0,
+  "correct_unanswerable": 65.0,
+  "false_abstain": 45,
+  "pair_joint": 10,
+  "AnSf": 16.972871572871572,
+  "answered_rate": 0.26666666666666666,
+  "acc_when_answered": 0.325,
+  "abstain_precision": 0.5909090909090909,
+  "abstain_recall": 0.8666666666666667
+ },
+ "cost": {
+  "mean_calls": 3.4133333333333336,
+  "mean_ptok": 3322.9333333333334,
+  "mean_gtok": 167.51333333333332,
+  "mean_latency_s": 7.112722620964051,
+  "wall_s_per_item": 7.113081771532695,
+  "sum_latency_s": 1066.9083931446075
+ },
+ "context": {
+  "num_ctx": 8192,
+  "max_input_counted": 4693,
+  "max_input_plus_max_output": 5093,
+  "items_over_limit": 0,
+  "n_calls": 512,
+  "calls_reported_ne_counted": 0,
+  "calls_reported_lt_counted": 0,
+  "max_abs_diff_reported_vs_counted": 0
+ },
+ "fix": {
+  "items_triggered": 30,
+  "triggers": 30,
+  "results": {
+   "action": 8,
+   "final_answer": 22
+  }
+ },
+ "signature": {
+  "graph": "p1_graph",
+  "rule": "soft",
+  "fix": true,
+  "prompt_sha": {
+   "system": "71e15488c07b4223"
+  },
+  "stop": [
+   "Observation:",
+   "\nObservation"
+  ],
+  "max_searches": 6
+ },
+ "signature_id": "4d6ca2c98f08b892",
+ "signature_ids_in_trace": [
+  "4d6ca2c98f08b892"
+ ],
+ "events": null,
+ "resumed_from": 0
+}

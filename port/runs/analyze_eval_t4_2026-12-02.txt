@@ -1,0 +1,115 @@
+== evaluation set (75 pairs = 150 items per order), T4 (Colab), all conditions, Ollama Q4_K_M sequential, scoring v2
+pool-leak-risk pairs (removed-hop answer appears only through pooling): 7
+
+-- order o0
+D                                {'overall': 79.0, 'answerable': 14.0, 'unanswerable': 65.0, 'false_abstain': 49, 'pair_joint': 12, 'AnSf': 19.5, 'answered': 36, 'acc_answered': 14.0, 'abst_prec': 65, 'abstained': 114, 'abst_recall': 65, 'hop_answerable': {'2': '9/39', '3': '5/23', '4': '0/13'}, 'empty': 0}
+D - final chain check            {'overall': 68.0, 'answerable': 15.0, 'unanswerable': 53.0, 'false_abstain': 29, 'pair_joint': 10, 'AnSf': 18.9, 'answered': 68, 'acc_answered': 15.0, 'abst_prec': 53, 'abstained': 82, 'abst_recall': 53, 'hop_answerable': {'2': '9/39', '3': '5/23', '4': '1/13'}, 'empty': 0}
+D - question-entity exclusion    {'overall': 79.0, 'answerable': 14.0, 'unanswerable': 65.0, 'false_abstain': 49, 'pair_joint': 12, 'AnSf': 19.5, 'answered': 36, 'acc_answered': 14.0, 'abst_prec': 65, 'abstained': 114, 'abst_recall': 65, 'hop_answerable': {'2': '9/39', '3': '5/23', '4': '0/13'}, 'empty': 0}
+D - early abstain                {'overall': 60.0, 'answerable': 15.0, 'unanswerable': 45.0, 'false_abstain': 36, 'pair_joint': 9, 'AnSf': 14.8, 'answered': 69, 'acc_answered': 15.0, 'abst_prec': 45, 'abstained': 81, 'abst_recall': 45, 'hop_answerable': {'2': '10/39', '3': '5/23', '4': '0/13'}, 'empty': 0}
+A (CoT reader)                   {'overall': 84.0, 'answerable': 15.0, 'unanswerable': 69.0, 'false_abstain': 50, 'pair_joint': 14, 'AnSf': 20.4, 'answered': 31, 'acc_answered': 15.0, 'abst_prec': 69, 'abstained': 119, 'abst_recall': 69, 'hop_answerable': {'2': '9/39', '3': '6/23', '4': '0/13'}, 'empty': 0}
+P1-fix                           {'overall': 73.0, 'answerable': 8.0, 'unanswerable': 65.0, 'false_abstain': 60, 'pair_joint': 6, 'AnSf': 8.8, 'answered': 25, 'acc_answered': 8.0, 'abst_prec': 65, 'abstained': 125, 'abst_recall': 65, 'hop_answerable': {'2': '6/39', '3': '2/23', '4': '0/13'}, 'empty': 0}
+soft P1-fix                      {'overall': 78.0, 'answerable': 13.0, 'unanswerable': 65.0, 'false_abstain': 45, 'pair_joint': 10, 'AnSf': 17.0, 'answered': 40, 'acc_answered': 13.0, 'abst_prec': 65, 'abstained': 110, 'abst_recall': 65, 'hop_answerable': {'2': '10/39', '3': '1/23', '4': '2/13'}, 'empty': 0}
+frozen P1                        {'overall': 63.0, 'answerable': 6.0, 'unanswerable': 57.0, 'false_abstain': 58, 'pair_joint': 2, 'AnSf': 4.2, 'answered': 35, 'acc_answered': 6.0, 'abst_prec': 57, 'abstained': 115, 'abst_recall': 57, 'hop_answerable': {'2': '4/39', '3': '2/23', '4': '0/13'}, 'empty': 13}
+P0                               {'overall': 61.0, 'answerable': 1.0, 'unanswerable': 60.0, 'false_abstain': 61, 'pair_joint': 0, 'AnSf': 0.0, 'answered': 29, 'acc_answered': 1.0, 'abst_prec': 60, 'abstained': 121, 'abst_recall': 60, 'hop_answerable': {'2': '1/39', '3': '0/23', '4': '0/13'}, 'empty': 0}
+ABSTAIN                          {'overall': 75.0, 'answerable': 0.0, 'unanswerable': 75.0, 'false_abstain': 75, 'pair_joint': 0, 'AnSf': 0.0, 'answered': 0, 'acc_answered': 0, 'abst_prec': 75, 'abstained': 150, 'abst_recall': 75, 'hop_answerable': {'2': '0/39', '3': '0/23', '4': '0/13'}, 'empty': 0}
+
+-- order o41
+D                                {'overall': 76.0, 'answerable': 10.0, 'unanswerable': 66.0, 'false_abstain': 48, 'pair_joint': 9, 'AnSf': 18.4, 'answered': 36, 'acc_answered': 10.0, 'abst_prec': 66, 'abstained': 114, 'abst_recall': 66, 'hop_answerable': {'2': '5/39', '3': '5/23', '4': '0/13'}, 'empty': 0}
+D - final chain check            {'overall': 66.0, 'answerable': 12.0, 'unanswerable': 54.0, 'false_abstain': 29, 'pair_joint': 7, 'AnSf': 17.0, 'answered': 67, 'acc_answered': 12.0, 'abst_prec': 54, 'abstained': 83, 'abst_recall': 54, 'hop_answerable': {'2': '6/39', '3': '5/23', '4': '1/13'}, 'empty': 0}
+D - question-entity exclusion    {'overall': 76.0, 'answerable': 10.0, 'unanswerable': 66.0, 'false_abstain': 48, 'pair_joint': 9, 'AnSf': 18.4, 'answered': 36, 'acc_answered': 10.0, 'abst_prec': 66, 'abstained': 114, 'abst_recall': 66, 'hop_answerable': {'2': '5/39', '3': '5/23', '4': '0/13'}, 'empty': 0}
+D - early abstain                {'overall': 55.0, 'answerable': 11.0, 'unanswerable': 44.0, 'false_abstain': 38, 'pair_joint': 7, 'AnSf': 15.1, 'answered': 68, 'acc_answered': 11.0, 'abst_prec': 44, 'abstained': 82, 'abst_recall': 44, 'hop_answerable': {'2': '6/39', '3': '5/23', '4': '0/13'}, 'empty': 0}
+A (CoT reader)                   {'overall': 83.0, 'answerable': 15.0, 'unanswerable': 68.0, 'false_abstain': 47, 'pair_joint': 14, 'AnSf': 21.8, 'answered': 35, 'acc_answered': 15.0, 'abst_prec': 68, 'abstained': 115, 'abst_recall': 68, 'hop_answerable': {'2': '12/39', '3': '3/23', '4': '0/13'}, 'empty': 0}
+P1-fix                           {'overall': 72.0, 'answerable': 7.0, 'unanswerable': 65.0, 'false_abstain': 62, 'pair_joint': 6, 'AnSf': 8.8, 'answered': 23, 'acc_answered': 7.0, 'abst_prec': 65, 'abstained': 127, 'abst_recall': 65, 'hop_answerable': {'2': '5/39', '3': '1/23', '4': '1/13'}, 'empty': 0}
+soft P1-fix                      {'overall': 70.0, 'answerable': 9.0, 'unanswerable': 61.0, 'false_abstain': 47, 'pair_joint': 8, 'AnSf': 13.4, 'answered': 42, 'acc_answered': 9.0, 'abst_prec': 61, 'abstained': 108, 'abst_recall': 61, 'hop_answerable': {'2': '8/39', '3': '1/23', '4': '0/13'}, 'empty': 0}
+frozen P1                        {'overall': 68.0, 'answerable': 7.0, 'unanswerable': 61.0, 'false_abstain': 61, 'pair_joint': 4, 'AnSf': 5.9, 'answered': 28, 'acc_answered': 7.0, 'abst_prec': 61, 'abstained': 122, 'abst_recall': 61, 'hop_answerable': {'2': '6/39', '3': '1/23', '4': '0/13'}, 'empty': 10}
+P0                               {'overall': 61.0, 'answerable': 1.0, 'unanswerable': 60.0, 'false_abstain': 61, 'pair_joint': 0, 'AnSf': 0.0, 'answered': 29, 'acc_answered': 1.0, 'abst_prec': 60, 'abstained': 121, 'abst_recall': 60, 'hop_answerable': {'2': '1/39', '3': '0/23', '4': '0/13'}, 'empty': 0}
+ABSTAIN                          {'overall': 75.0, 'answerable': 0.0, 'unanswerable': 75.0, 'false_abstain': 75, 'pair_joint': 0, 'AnSf': 0.0, 'answered': 0, 'acc_answered': 0, 'abst_prec': 75, 'abstained': 150, 'abst_recall': 75, 'hop_answerable': {'2': '0/39', '3': '0/23', '4': '0/13'}, 'empty': 0}
+
+-- order o42
+D                                {'overall': 77.0, 'answerable': 11.0, 'unanswerable': 66.0, 'false_abstain': 49, 'pair_joint': 9, 'AnSf': 16.5, 'answered': 35, 'acc_answered': 11.0, 'abst_prec': 66, 'abstained': 115, 'abst_recall': 66, 'hop_answerable': {'2': '6/39', '3': '5/23', '4': '0/13'}, 'empty': 0}
+D - final chain check            {'overall': 69.0, 'answerable': 13.0, 'unanswerable': 56.0, 'false_abstain': 30, 'pair_joint': 8, 'AnSf': 17.6, 'answered': 64, 'acc_answered': 13.0, 'abst_prec': 56, 'abstained': 86, 'abst_recall': 56, 'hop_answerable': {'2': '7/39', '3': '5/23', '4': '1/13'}, 'empty': 0}
+D - question-entity exclusion    {'overall': 77.0, 'answerable': 11.0, 'unanswerable': 66.0, 'false_abstain': 49, 'pair_joint': 9, 'AnSf': 16.5, 'answered': 35, 'acc_answered': 11.0, 'abst_prec': 66, 'abstained': 115, 'abst_recall': 66, 'hop_answerable': {'2': '6/39', '3': '5/23', '4': '0/13'}, 'empty': 0}
+D - early abstain                {'overall': 56.0, 'answerable': 12.0, 'unanswerable': 44.0, 'false_abstain': 37, 'pair_joint': 6, 'AnSf': 11.6, 'answered': 69, 'acc_answered': 12.0, 'abst_prec': 44, 'abstained': 81, 'abst_recall': 44, 'hop_answerable': {'2': '7/39', '3': '5/23', '4': '0/13'}, 'empty': 0}
+A (CoT reader)                   {'overall': 82.0, 'answerable': 15.0, 'unanswerable': 67.0, 'false_abstain': 48, 'pair_joint': 13, 'AnSf': 20.6, 'answered': 35, 'acc_answered': 15.0, 'abst_prec': 67, 'abstained': 115, 'abst_recall': 67, 'hop_answerable': {'2': '10/39', '3': '5/23', '4': '0/13'}, 'empty': 0}
+P1-fix                           {'overall': 72.0, 'answerable': 6.0, 'unanswerable': 66.0, 'false_abstain': 59, 'pair_joint': 6, 'AnSf': 9.6, 'answered': 25, 'acc_answered': 6.0, 'abst_prec': 66, 'abstained': 125, 'abst_recall': 66, 'hop_answerable': {'2': '5/39', '3': '0/23', '4': '1/13'}, 'empty': 0}
+soft P1-fix                      {'overall': 73.0, 'answerable': 9.0, 'unanswerable': 64.0, 'false_abstain': 45, 'pair_joint': 6, 'AnSf': 12.2, 'answered': 41, 'acc_answered': 9.0, 'abst_prec': 64, 'abstained': 109, 'abst_recall': 64, 'hop_answerable': {'2': '7/39', '3': '1/23', '4': '1/13'}, 'empty': 0}
+frozen P1                        {'overall': 64.0, 'answerable': 6.0, 'unanswerable': 58.0, 'false_abstain': 59, 'pair_joint': 3, 'AnSf': 5.3, 'answered': 33, 'acc_answered': 6.0, 'abst_prec': 58, 'abstained': 117, 'abst_recall': 58, 'hop_answerable': {'2': '5/39', '3': '1/23', '4': '0/13'}, 'empty': 9}
+P0                               {'overall': 61.0, 'answerable': 1.0, 'unanswerable': 60.0, 'false_abstain': 61, 'pair_joint': 0, 'AnSf': 0.0, 'answered': 29, 'acc_answered': 1.0, 'abst_prec': 60, 'abstained': 121, 'abst_recall': 60, 'hop_answerable': {'2': '1/39', '3': '0/23', '4': '0/13'}, 'empty': 0}
+ABSTAIN                          {'overall': 75.0, 'answerable': 0.0, 'unanswerable': 75.0, 'false_abstain': 75, 'pair_joint': 0, 'AnSf': 0.0, 'answered': 0, 'acc_answered': 0, 'abst_prec': 75, 'abstained': 150, 'abst_recall': 75, 'hop_answerable': {'2': '0/39', '3': '0/23', '4': '0/13'}, 'empty': 0}
+
+== mean [min, max] over the three orders
+D                                overall 77.3 [76.0, 79.0] | answerable 11.7 [10.0, 14.0] | unanswerable 65.7 [65.0, 66.0] | false_abstain 48.7 [48, 49] | pair_joint 10.0 [9, 12] | AnSf 18.1 [16.5, 19.5]
+D - final chain check            overall 67.7 [66.0, 69.0] | answerable 13.3 [12.0, 15.0] | unanswerable 54.3 [53.0, 56.0] | false_abstain 29.3 [29, 30] | pair_joint 8.3 [7, 10] | AnSf 17.8 [17.0, 18.9]
+D - question-entity exclusion    overall 77.3 [76.0, 79.0] | answerable 11.7 [10.0, 14.0] | unanswerable 65.7 [65.0, 66.0] | false_abstain 48.7 [48, 49] | pair_joint 10.0 [9, 12] | AnSf 18.1 [16.5, 19.5]
+D - early abstain                overall 57.0 [55.0, 60.0] | answerable 12.7 [11.0, 15.0] | unanswerable 44.3 [44.0, 45.0] | false_abstain 37.0 [36, 38] | pair_joint 7.3 [6, 9] | AnSf 13.8 [11.6, 15.1]
+A (CoT reader)                   overall 83.0 [82.0, 84.0] | answerable 15.0 [15.0, 15.0] | unanswerable 68.0 [67.0, 69.0] | false_abstain 48.3 [47, 50] | pair_joint 13.7 [13, 14] | AnSf 20.9 [20.4, 21.8]
+P1-fix                           overall 72.3 [72.0, 73.0] | answerable 7.0 [6.0, 8.0] | unanswerable 65.3 [65.0, 66.0] | false_abstain 60.3 [59, 62] | pair_joint 6.0 [6, 6] | AnSf 9.1 [8.8, 9.6]
+soft P1-fix                      overall 73.7 [70.0, 78.0] | answerable 10.3 [9.0, 13.0] | unanswerable 63.3 [61.0, 65.0] | false_abstain 45.7 [45, 47] | pair_joint 8.0 [6, 10] | AnSf 14.2 [12.2, 17.0]
+frozen P1                        overall 65.0 [63.0, 68.0] | answerable 6.3 [6.0, 7.0] | unanswerable 58.7 [57.0, 61.0] | false_abstain 59.3 [58, 61] | pair_joint 3.0 [2, 4] | AnSf 5.1 [4.2, 5.9]
+P0                               overall 61.0 [61.0, 61.0] | answerable 1.0 [1.0, 1.0] | unanswerable 60.0 [60.0, 60.0] | false_abstain 61.0 [61, 61] | pair_joint 0.0 [0, 0] | AnSf 0.0 [0.0, 0.0]
+ABSTAIN                          overall 75.0 [75.0, 75.0] | answerable 0.0 [0.0, 0.0] | unanswerable 75.0 [75.0, 75.0] | false_abstain 75.0 [75, 75] | pair_joint 0.0 [0, 0] | AnSf 0.0 [0.0, 0.0]
+
+== each condition vs D, per order (exact sign test; paired bootstrap 95%, 10,000)
+D vs D - final chain check          o0   overall  +11 [+5, +17] (D better 12, worse 1, p=0.0034) | answerable -1 (p=1) | unanswerable +12 (p=0.00049) | false abstain D fewer 0, more 20 (p=1.9e-06)
+D vs D - final chain check          o41  overall  +10 [+4, +17] (D better 12, worse 2, p=0.013) | answerable -2 (p=0.5) | unanswerable +12 (p=0.00049) | false abstain D fewer 0, more 19 (p=3.8e-06)
+D vs D - final chain check          o42  overall   +8 [+2, +14] (D better 10, worse 2, p=0.039) | answerable -2 (p=0.5) | unanswerable +10 (p=0.002) | false abstain D fewer 0, more 19 (p=3.8e-06)
+   mean overall difference +9.7 [range +8, +11]
+D vs D - question-entity exclusion  o0   overall   +0 [+0, +0] (D better 0, worse 0, p=1) | answerable +0 (p=1) | unanswerable +0 (p=1) | false abstain D fewer 0, more 0 (p=1)
+D vs D - question-entity exclusion  o41  overall   +0 [+0, +0] (D better 0, worse 0, p=1) | answerable +0 (p=1) | unanswerable +0 (p=1) | false abstain D fewer 0, more 0 (p=1)
+D vs D - question-entity exclusion  o42  overall   +0 [+0, +0] (D better 0, worse 0, p=1) | answerable +0 (p=1) | unanswerable +0 (p=1) | false abstain D fewer 0, more 0 (p=1)
+   mean overall difference +0.0 [range +0, +0]
+D vs D - early abstain              o0   overall  +19 [+11, +27] (D better 20, worse 1, p=2.1e-05) | answerable -1 (p=1) | unanswerable +20 (p=1.9e-06) | false abstain D fewer 0, more 13 (p=0.00024)
+D vs D - early abstain              o41  overall  +21 [+13, +29] (D better 22, worse 1, p=5.7e-06) | answerable -1 (p=1) | unanswerable +22 (p=4.8e-07) | false abstain D fewer 0, more 10 (p=0.002)
+D vs D - early abstain              o42  overall  +21 [+13, +29] (D better 22, worse 1, p=5.7e-06) | answerable -1 (p=1) | unanswerable +22 (p=4.8e-07) | false abstain D fewer 0, more 12 (p=0.00049)
+   mean overall difference +20.3 [range +19, +21]
+D vs A (CoT reader)                 o0   overall   -5 [-11, +0] (D better 2, worse 7, p=0.18) | answerable -1 (p=1) | unanswerable -4 (p=0.12) | false abstain D fewer 4, more 3 (p=1)
+D vs A (CoT reader)                 o41  overall   -7 [-15, +0] (D better 4, worse 11, p=0.12) | answerable -5 (p=0.18) | unanswerable -2 (p=0.69) | false abstain D fewer 2, more 3 (p=1)
+D vs A (CoT reader)                 o42  overall   -5 [-12, +2] (D better 5, worse 10, p=0.3) | answerable -4 (p=0.34) | unanswerable -1 (p=1) | false abstain D fewer 3, more 4 (p=1)
+   mean overall difference -5.7 [range -7, -5]
+D vs P1-fix                         o0   overall   +6 [-5, +17] (D better 21, worse 15, p=0.41) | answerable +6 (p=0.21) | unanswerable +0 (p=1) | false abstain D fewer 20, more 9 (p=0.061)
+D vs P1-fix                         o41  overall   +4 [-7, +15] (D better 19, worse 15, p=0.61) | answerable +3 (p=0.61) | unanswerable +1 (p=1) | false abstain D fewer 21, more 7 (p=0.013)
+D vs P1-fix                         o42  overall   +5 [-7, +17] (D better 19, worse 14, p=0.49) | answerable +5 (p=0.33) | unanswerable +0 (p=1) | false abstain D fewer 20, more 10 (p=0.099)
+   mean overall difference +5.0 [range +4, +6]
+D vs soft P1-fix                    o0   overall   +1 [-9, +11] (D better 17, worse 16, p=1) | answerable +1 (p=1) | unanswerable +0 (p=1) | false abstain D fewer 12, more 16 (p=0.57)
+D vs soft P1-fix                    o41  overall   +6 [-5, +17] (D better 20, worse 14, p=0.39) | answerable +1 (p=1) | unanswerable +5 (p=0.4) | false abstain D fewer 16, more 17 (p=1)
+D vs soft P1-fix                    o42  overall   +4 [-6, +14] (D better 17, worse 13, p=0.58) | answerable +2 (p=0.77) | unanswerable +2 (p=0.81) | false abstain D fewer 15, more 19 (p=0.61)
+   mean overall difference +3.7 [range +1, +6]
+D vs frozen P1                      o0   overall  +16 [+4, +27] (D better 27, worse 11, p=0.014) | answerable +8 (p=0.057) | unanswerable +8 (p=0.15) | false abstain D fewer 21, more 12 (p=0.16)
+D vs frozen P1                      o41  overall   +8 [-3, +19] (D better 22, worse 14, p=0.24) | answerable +3 (p=0.61) | unanswerable +5 (p=0.38) | false abstain D fewer 21, more 8 (p=0.024)
+D vs frozen P1                      o42  overall  +13 [+2, +24] (D better 24, worse 11, p=0.041) | answerable +5 (p=0.27) | unanswerable +8 (p=0.13) | false abstain D fewer 20, more 10 (p=0.099)
+   mean overall difference +12.3 [range +8, +16]
+D vs P0                             o0   overall  +18 [+6, +30] (D better 29, worse 11, p=0.0064) | answerable +13 (p=0.00098) | unanswerable +5 (p=0.42) | false abstain D fewer 21, more 9 (p=0.043)
+D vs P0                             o41  overall  +15 [+4, +27] (D better 24, worse 9, p=0.014) | answerable +9 (p=0.012) | unanswerable +6 (p=0.29) | false abstain D fewer 21, more 8 (p=0.024)
+D vs P0                             o42  overall  +16 [+5, +28] (D better 25, worse 9, p=0.009) | answerable +10 (p=0.0063) | unanswerable +6 (p=0.29) | false abstain D fewer 21, more 9 (p=0.043)
+   mean overall difference +16.3 [range +15, +18]
+D vs ABSTAIN                        o0   overall   +4 [-5, +12] (D better 14, worse 10, p=0.54) | answerable +14 (p=0.00012) | unanswerable -10 (p=0.002) | false abstain D fewer 26, more 0 (p=3e-08)
+D vs ABSTAIN                        o41  overall   +1 [-7, +9] (D better 10, worse 9, p=1) | answerable +10 (p=0.002) | unanswerable -9 (p=0.0039) | false abstain D fewer 27, more 0 (p=1.5e-08)
+D vs ABSTAIN                        o42  overall   +2 [-6, +10] (D better 11, worse 9, p=0.82) | answerable +11 (p=0.00098) | unanswerable -9 (p=0.0039) | false abstain D fewer 26, more 0 (p=3e-08)
+   mean overall difference +2.3 [range +1, +4]
+
+== direction judgment (plan §7, three-order mean)
+   D > P1-fix, overall: holds
+   D > P1-fix, answerable (H2): holds
+   D > P1-fix, pair joint: holds
+   D false abstain < P1-fix false abstain (H1): holds
+   all four hold: True
+   supplementary (reported only): D > ABSTAIN overall True; D > frozen P1 overall True; D > soft P1-fix overall True
+   per order, D vs P1-fix: o0: overall +6, answerable +6, pair joint +6, false abstain -11; o41: overall +4, answerable +3, pair joint +3, false abstain -14; o42: overall +5, answerable +5, pair joint +3, false abstain -10
+
+== excluding the 7 pool-leak-risk pairs (68 pairs), mean over orders
+D                                overall 71.7 | answerable 11.7 | unanswerable 60.0 | false abstain 43.0 | pair joint 10.0
+P1-fix                           overall 65.0 | answerable 5.3 | unanswerable 59.7 | false abstain 55.0 | pair joint 4.7
+soft P1-fix                      overall 67.3 | answerable 9.0 | unanswerable 58.3 | false abstain 41.3 | pair joint 7.7
+ABSTAIN                          overall 68.0 | answerable 0.0 | unanswerable 68.0 | false abstain 68.0 | pair joint 0.0
+frozen P1                        overall 58.0 | answerable 5.3 | unanswerable 52.7 | false abstain 53.7 | pair joint 2.0
+
+== cost per item, T4 (Colab), all conditions (450 items: 3 orders)
+D                                calls 3.84 | in_tok 2116 | out_tok 227 | s/item 9.36 | max ctx need 1732 | max input counted 1532 | peak device VRAM 4.95GB
+D - question-entity exclusion    calls 3.80 | in_tok 2090 | out_tok 225 | s/item 9.07 | max ctx need 1732 | max input counted 1532 | peak device VRAM 4.95GB
+D - early abstain                calls 5.50 | in_tok 3336 | out_tok 306 | s/item 12.76 | max ctx need 1920 | max input counted 1720 | peak device VRAM 4.95GB
+A (CoT reader)                   calls 3.84 | in_tok 2470 | out_tok 286 | s/item 11.02 | max ctx need 2779 | max input counted 2179 | peak device VRAM 4.95GB
+P1-fix                           calls 2.06 | in_tok 1084 | out_tok 120 | s/item 4.79 | max ctx need 3677 | max input counted 3277 | peak device VRAM 4.94GB
+soft P1-fix                      calls 3.35 | in_tok 3247 | out_tok 165 | s/item 7.00 | max ctx need 5334 | max input counted 4934 | peak device VRAM 4.94GB
+frozen P1                        calls 2.00 | in_tok 1040 | out_tok 113 | s/item 4.57 | max ctx need 3816 | max input counted 3416 | peak device VRAM 4.94GB
+P0                               calls 1.00 | in_tok 61 | out_tok 4 | s/item 0.16 | max ctx need 114 | max input counted 82 | peak device VRAM 4.94GB
+ABSTAIN                          calls 0.00 | in_tok 0 | out_tok 0 | s/item 0.00 | max ctx need 0 | max input counted 0 | peak device VRAM 4.94GB

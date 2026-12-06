@@ -1,0 +1,23 @@
+unchanged since freeze
+Tesla T4, 15360 MiB, 580.82.07
+ollama version is 0.40.18
+qwen2.5-7b-pinned:latest      85f5fdb2e047    4.7 GB    3 minutes ago    
+qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    3 minutes ago    
+FROM /root/.ollama/models/blobs/sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730
+PARAMETER num_ctx 8192
+PARAMETER repeat_penalty 1
+PARAMETER seed 0
+PARAMETER temperature 0
+PARAMETER top_k 1
+PARAMETER top_p 1
+session 3a mode eval conditions: DNOEARLY
+truncation rule (start): 1 truncation line(s) before the session, 1 probe run(s) at 12541 tokens, other lines 0 -> OK
+{"cond": "D", "n_items": 40, "correct_total": 25.0, "correct_answerable": 7.0, "correct_unanswerable": 18.0, "false_abstain": 13, "pair_joint": 6, "AnSf": 30.0, "answered_rate": 0.225, "acc_when_answe
+session 3a: same pred 40/40, same calls 40/40 -> PASS
+environment lines that differ: none
+DNOEARLY o0 items 150 calls/item 5.53 s/item 12.77 over_ctx 0 signature 639a69fddd573bdc
+DNOEARLY o41 items 150 calls/item 5.51 s/item 12.88 over_ctx 0 signature 639a69fddd573bdc
+DNOEARLY o42 items 150 calls/item 5.46 s/item 12.63 over_ctx 0 signature 639a69fddd573bdc
+truncation warnings in server log (all, probe included): 1
+truncation rule (end): 0 truncation line(s) after the session start (line 371) -> OK
+SESSION_DONE

@@ -1,0 +1,40 @@
+== self-checks (passed)
+1. baseline reproduces the recorded predictions, 600/600: D {'own': 272, 'own_abstain': 328} | A {'own': 281, 'own_abstain': 319}
+2. D early-abstained items continuable from DNOEARLY: 251; baseline fires at the same step there on all
+3. (reference) D reader items with a trace identical to DNOEARLY: 199; same reader answer 194
+
+recorded D: overall 335 answerable 64 unanswerable 271 false abstain 171
+recorded A: overall 346 answerable 76 unanswerable 270 false abstain 170
+
+== D
+var  overall ans unans fa | vs D: diff [95%] (better/worse, p) | ans +gain/-loss  unans +gain/-loss | unrepro (ans/unans) | via DNOEARLY | v7
+BASE  335  64  271 171 |   +0 [+0, +0] (0/0, p=1) | +0/-0  +0/-0 | 0/0 | 0 | 0
+V2    328  68  260 159 |   -7 [-14, -1] (4/11, p=0.12) | +4/-0  +0/-11 | 4/1 | 19 | 0
+V3    324  75  249 150 |  -11 [-22, +0] (11/22, p=0.08) | +11/-0  +0/-22 | 17/29 | 142 | 0
+V4    336  66  270 167 |   +1 [-2, +5] (2/1, p=1) | +2/-0  +0/-1 | 0/0 | 0 | 0
+V7    345  64  281 179 |  +10 [+4, +17] (10/0, p=0.002) | +0/-0  +10/-0 | 0/0 | 0 | 18
+V8    338  67  271 168 |   +3 [+0, +7] (3/0, p=0.25) | +3/-0  +0/-0 | 0/1 | 3 | 0
+C1    316  78  238 141 |  -19 [-32, -7] (14/33, p=0.0079) | +14/-0  +0/-33 | 17/29 | 148 | 0
+C2    327  81  246 143 |   -8 [-23, +6] (27/35, p=0.37) | +17/-0  +10/-35 | 17/29 | 148 | 18
+
+== A (main: A early abstains not continued)
+var  overall ans unans fa | vs D: diff [95%] (better/worse, p) | ans +gain/-loss  unans +gain/-loss | vs A rec: diff ans unans | unrepro (ans/unans) | via DNOEARLY | v7
+BASE  346  76  270 170 |  +11 [-4, +26] (31/20, p=0.16) | +21/-9  +10/-11 | +0 ans +0/-0 unans +0/-0 | 0/0 | 0 | 0
+V2    343  77  266 162 |   +8 [-7, +23] (32/24, p=0.35) | +22/-9  +10/-15 | -3 ans +1/-0 unans +0/-4 | 11/12 | 0 | 0
+V3    346  76  270 170 |  +11 [-4, +26] (31/20, p=0.16) | +21/-9  +10/-11 | +0 ans +0/-0 unans +0/-0 | 63/115 | 0 | 0
+V4    347  78  269 162 |  +12 [-3, +27] (33/21, p=0.13) | +23/-9  +10/-12 | +1 ans +2/-0 unans +0/-1 | 0/0 | 0 | 0
+V7    353  73  280 181 |  +18 [+3, +33] (36/18, p=0.02) | +18/-9  +18/-9 | +7 ans +0/-3 unans +10/-0 | 0/0 | 0 | 21
+V8    346  76  270 170 |  +11 [-4, +26] (31/20, p=0.16) | +21/-9  +10/-11 | +0 ans +0/-0 unans +0/-0 | 3/0 | 0 | 0
+C1    343  77  266 162 |   +8 [-7, +23] (32/24, p=0.35) | +22/-9  +10/-15 | -3 ans +1/-0 unans +0/-4 | 68/117 | 0 | 0
+C2    352  76  276 165 |  +17 [+1, +33] (39/22, p=0.04) | +21/-9  +18/-13 | +6 ans +3/-3 unans +10/-4 | 68/117 | 0 | 21
+
+== A (reference: continued with DNOEARLY = D reader)
+var  overall ans unans fa | vs D: diff [95%] (better/worse, p) | ans +gain/-loss  unans +gain/-loss | vs A rec: diff ans unans | unrepro (ans/unans) | via DNOEARLY | v7
+BASE  346  76  270 170 |  +11 [-4, +26] (31/20, p=0.16) | +21/-9  +10/-11 | +0 ans +0/-0 unans +0/-0 | 0/0 | 0 | 0
+V2    337  80  257 152 |   +2 [-14, +18] (35/33, p=0.9) | +25/-9  +10/-24 | -9 ans +4/-0 unans +0/-13 | 0/0 | 23 | 0
+V3    333  90  243 140 |   -2 [-21, +17] (45/47, p=0.92) | +35/-9  +10/-38 | -13 ans +14/-0 unans +0/-27 | 0/0 | 178 | 0
+V4    347  78  269 162 |  +12 [-3, +27] (33/21, p=0.13) | +23/-9  +10/-12 | +1 ans +2/-0 unans +0/-1 | 0/0 | 0 | 0
+V7    353  73  280 181 |  +18 [+3, +33] (36/18, p=0.02) | +18/-9  +18/-9 | +7 ans +0/-3 unans +10/-0 | 0/0 | 0 | 21
+V8    349  79  270 167 |  +14 [-1, +29] (34/20, p=0.076) | +24/-9  +10/-11 | +3 ans +3/-0 unans +0/-0 | 0/0 | 3 | 0
+C1    322  93  229 126 |  -13 [-33, +7] (48/61, p=0.25) | +38/-9  +10/-52 | -24 ans +17/-0 unans +0/-41 | 0/0 | 185 | 0
+C2    331  93  238 127 |   -4 [-25, +16] (56/60, p=0.78) | +38/-9  +18/-51 | -15 ans +20/-3 unans +10/-42 | 0/0 | 185 | 21
