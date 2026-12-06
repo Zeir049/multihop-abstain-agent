@@ -54,7 +54,7 @@ def set_font(style_or_run, size=None, bold=None, color=None):
 st = doc.styles
 set_font(st["Normal"], 10.5)
 st["Normal"].paragraph_format.space_after = Pt(4)
-st["Normal"].paragraph_format.line_spacing = 1.15
+st["Normal"].paragraph_format.line_spacing = 1.15   # back to the original value (1.1 was only to fit 10 pages; no page limit applies)
 for name, size in (("Title", 18), ("Heading 1", 15), ("Heading 2", 13), ("Heading 3", 11.5), ("Heading 4", 10.5)):
     set_font(st[name], size, True, "1F2A44")
     pf = st[name].paragraph_format
@@ -71,7 +71,8 @@ def add_runs(p, text, size=None, bold_all=False):
         if not part:
             continue
         if part.startswith("**") and part.endswith("**"):
-            r, b, it, code = p.add_run(part[2:-2]), True, False, False
+            add_runs(p, part[2:-2], size, bold_all=True)   # bold text may hold `code` or *italic*: parse it, all bold
+            continue
         elif part.startswith("`") and part.endswith("`"):
             r, b, it, code = p.add_run(part[1:-1]), bold_all, False, True
         elif part.startswith("*") and part.endswith("*") and len(part) > 2:
@@ -118,7 +119,14 @@ def table(rows):
         return sum(2 if ord(ch) > 0x2E80 else 1 for ch in s)
     lens = [max([dw(r[i]) for r in body if i < len(r)] + [dw(head[i]) / 2]) + 3 for i in range(n)]
     tot = sum(lens)
-    widths = [Cm(max(1.1, TEXT_W * l / tot)) for l in lens]
+    need = [l * size * 0.5 / 28.35 for l in lens]    # approx. cm a cell needs on one line (half-em per display unit)
+    if sum(need) > TEXT_W:
+        # too wide for the page: keep the label column on one line (up to 40% of the width), the rest share what is left
+        w0 = min(need[0], 0.4 * TEXT_W)
+        rest = sum(lens[1:])
+        widths = [Cm(w0)] + [Cm(max(1.1, (TEXT_W - w0) * l / rest)) for l in lens[1:]]
+    else:
+        widths = [Cm(max(1.1, TEXT_W * l / tot)) for l in lens]
     t.autofit = False
     for i, r in enumerate([head] + body):
         for j in range(n):
@@ -205,6 +213,10 @@ while i < len(lines):
         if bm.group(2) in ("-", "*"):
             style = ["List Bullet", "List Bullet 2", "List Bullet 3"][min(depth, 2)]
             p = doc.add_paragraph(style=style)
+            if depth >= 3:   # the template has no "List Bullet 4": indent level 4+ one step further per level than level 3
+                base = st["List Bullet 3"].paragraph_format.left_indent or Cm(1.9)
+                p.paragraph_format.left_indent = base + Cm(0.63 * (depth - 2))
+                p.paragraph_format.first_line_indent = Cm(-0.63)
             add_runs(p, bm.group(3))
         else:
             p = doc.add_paragraph(style="List Bullet" if depth == 0 else "List Bullet 2")

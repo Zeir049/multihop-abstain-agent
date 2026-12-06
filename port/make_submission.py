@@ -5,7 +5,7 @@ Sources (all read-only):
   local evaluation runs  port/runs/eval_*                 (main result, decided before scoring)
   T4 evaluation runs     T4_DIR/eval_*                    (supplementary; conditions without three run files -> "T4 미실행")
   dev3 official config   port/runs/dev3full_local_*      (confirmation evidence, via analyze_ablations.py)
-Later T4 sessions: copy their eval_* files into T4_DIR and re-run this script. Nothing else changes.
+All T4 sessions are done (2026-12-02); T4_DIR holds every condition, and the T4-beside-local sentences (2026-12-05) assert that.
 Usage: python make_submission.py [T4_DIR]"""
 import io
 import json
@@ -27,17 +27,22 @@ NOT_RUN = "T4 미실행"
 
 
 def analyze(runs_dir, label):
-    """Run port/analyze_eval.py on a run folder and return its globals (S, M, CMP, runs, row, ...)."""
+    """Run port/analyze_eval.py on a run folder and return its globals (S, M, CMP, runs, row, ...) and its printed output."""
     os.environ["EVAL_RUNS"], os.environ["EVAL_LABEL"] = runs_dir, label
     sys.argv = ["analyze_eval.py"]
-    with redirect_stdout(io.StringIO()):
+    buf_ = io.StringIO()
+    with redirect_stdout(buf_):
         g = runpy.run_path(f"{ROOT}/port/analyze_eval.py")
     del os.environ["EVAL_RUNS"], os.environ["EVAL_LABEL"]
+    g["_out"] = buf_.getvalue()
     return g
 
 
 L = analyze(LOCAL, "local RTX 3060")
-T = analyze(T4_DIR, "Colab T4")
+T = analyze(T4_DIR, "T4 (Colab), all conditions")
+# the report cites port/runs/analyze_eval_t4_2026-12-02.txt as the source of the T4 values: it must be what these records give now
+T4_TXT = f"{ROOT}/port/runs/analyze_eval_t4_2026-12-02.txt"
+assert T["_out"].strip() == open(T4_TXT, encoding="utf-8").read().strip(), f"{T4_TXT} differs from analyze_eval.py on {T4_DIR}"
 by, A, U, row, compare, load = L["by"], L["A"], L["U"], L["row"], L["compare"], L["load"]
 LOC_C, T4_C = list(L["NAMES"]), list(T["NAMES"])
 
@@ -104,6 +109,30 @@ for tag, G, C in (("t4", T, CT), ("loc", L, CL)):
     V[f"{tag}_dfa"] = sg(G["M"]["D"]["false_abstain"] - G["M"]["P1FIX"]["false_abstain"])
     V[f"{tag}_dans"] = sg(G["M"]["D"]["answerable"] - G["M"]["P1FIX"]["answerable"])
 V["loc_abs_DNOEARLY"] = f"{abs(mean(L['CMP'][('DNOEARLY', o)]['d'] for o in ORDERS)):.1f}"
+V["t4_abs_DNOEARLY"] = f"{abs(mean(T['CMP'][('DNOEARLY', o)]['d'] for o in ORDERS)):.1f}"
+# --- 2026-12-05: T4 values beside the sentences that quoted local values only (M stays D; nothing else changes) ---
+assert set(T4_C) == set(LOC_C), "the T4-beside-local sentences assume every condition has T4 records"
+for tag, C in (("t4", CT), ("loc", CL)):
+    for c, x in C.items():
+        V[f"{tag}_{c}_calls"], V[f"{tag}_{c}_s"], V[f"{tag}_{c}_ptokc"] = f"{x['calls']:.2f}", f"{x['s']:.2f}", f"{x['ptok']:,.0f}"
+V["t4_p_A"] = ", ".join(f"{T['CMP'][('A', o)]['p']:.2g}" for o in ORDERS)
+V["t4_dlist_A"] = ", ".join(sg(T["CMP"][("A", o)]["d"], 0) for o in ORDERS)
+for G in (L, T):   # A above M in every order on both machines
+    assert all(G["CMP"][("A", o)]["d"] < 0 for o in ORDERS), "template says A is above M in every order"
+assert all(T["CMP"][("A", o)]["p"] >= 0.05 for o in ORDERS), "template says no order is significant on T4 (A vs M)"
+assert min(L["CMP"][("A", o)]["p"] for o in ORDERS) < 0.05, "appendix D.3 says one local order had p < 0.05"
+assert abs(mean(L["CMP"][("A", o)]["ad"] for o in ORDERS)) > abs(mean(L["CMP"][("A", o)]["ud"] for o in ORDERS)), \
+    "template says the local A gain came from answerable"
+# final chain check: local cost (An+Sf higher without it, pair joint equal); on T4 M is higher on both
+assert L["M"]["DNOFC"]["AnSf"] > L["M"]["D"]["AnSf"] and V["loc_D_pair_joint"] == V["loc_DNOFC_pair_joint"], "template: local DNOFC cost"
+assert T["M"]["D"]["AnSf"] > T["M"]["DNOFC"]["AnSf"] and T["M"]["D"]["pair_joint"] > T["M"]["DNOFC"]["pair_joint"], "template: T4 M higher"
+assert all(G["M"]["D"]["overall"] > G["M"]["DNOFC"]["overall"] for G in (L, T)), "template: the final check gains overall on both"
+# strongest baseline differs by machine: local soft P1, T4 all-abstain
+_base = ("P0", "ABSTAIN", "P1", "P1FIX", "SOFTFIX")
+assert max(_base, key=lambda c: L["M"][c]["overall"]) == "SOFTFIX", "template: strongest local baseline is soft P1"
+assert max(_base, key=lambda c: T["M"][c]["overall"]) == "ABSTAIN", "template: strongest T4 baseline is all-abstain"
+assert CT["DNOEARLY"]["calls"] > CT["D"]["calls"] and CT["DNOEARLY"]["s"] > CT["D"]["s"], "template: early abstain saves calls on T4"
+assert all(abs(G["M"]["D"]["unanswerable"] - G["M"]["P1FIX"]["unanswerable"]) < 1 for G in (L, T)), "template: unanswerable about equal"
 V["n_t4_conds"] =str(len([c for c in T4_C if c != "DNOFC"]))
 PLAIN = {"P0": "P0", "ABSTAIN": "전부 기권", "P1": "동결 P1", "P1FIX": "P1", "SOFTFIX": "완화 P1", "D": "M",
          "DNOQENT": "D − 질문 속 개체 제외", "DNOEARLY": "D − 조기 기권", "A": "A"}
@@ -111,6 +140,7 @@ V["t4_cond_list"] = ", ".join(PLAIN[c] for c in ("P0", "ABSTAIN", "P1FIX", "D", 
 miss = [PLAIN[c] for c in ("P1", "SOFTFIX", "DNOQENT", "DNOEARLY", "A") if c not in T4_C]
 V["t4_missing_sentence"] = (f"{', '.join(miss)}는 T4에서 돌리지 않았다. 이들의 시간·비용은 로컬 값이다." if miss
                             else "모든 조건을 T4에서도 돌렸다.")
+V["t4_unrun_note"] = ' T4에서 돌리지 않은 조건은 "T4 미실행"으로 표시했다.' if miss else ""
 V["n_loc_conds"] =str(len([c for c in LOC_C if c != "DNOFC"]))
 V["rlc_total"] = str(sum(x["rlc"] for x in list(CL.values()) + list(CT.values())))
 V["over_total"] = str(sum(x["over"] for x in list(CL.values()) + list(CT.values())))
@@ -120,7 +150,7 @@ ev = {o: json.load(open(f"{LOCAL}/eval_{o}_D_summary.json"))["events"] for o in 
 V["qent_fired"] = ", ".join(str(ev[o]["items_with_question_entity_skip"]) for o in ORDERS)
 V["qent_same"] = str(min(sum(L["runs"][o]["D"][k]["pred"] == L["runs"][o]["DNOQENT"][k]["pred"] for k in by) for o in ORDERS))
 V["empty_P1"] = ", ".join(str(L["S"][o]["P1"]["empty"]) for o in ORDERS)
-for c in ("ABSTAIN", "P0", "P1FIX", "D"):
+for c in [x for x in ALL if x != "DNOFC"]:
     V[f"same_{c}"] = str(sum(T["runs"][o][c][k]["pred"] == L["runs"][o][c][k]["pred"] for o in ORDERS for k in by)) if c in T4_C else NOT_RUN
 
 # --- dev3 official configuration (confirmation) ---
@@ -296,7 +326,8 @@ TAB["first"] = "\n".join(r)
 if A_T4:
     TAB["first_local"] = ""
 else:
-    r = [f"**로컬 RTX 3060 값 (A는 {NOT_RUN}이라 로컬끼리 비교한다. 같은 평가 세트, 3회 평균 [최소–최대])**", "",
+    # the template puts this right after the T4 table with no blank line, so an empty block leaves no empty lines
+    r = ["", "", f"**로컬 RTX 3060 값 (A는 {NOT_RUN}이라 로컬끼리 비교한다. 같은 평가 세트, 3회 평균 [최소–최대])**", "",
          "| 조건 | 전체 /150 | 답 가능 /75 | 답할 수 없음 /75 | 초/문항 | 호출/문항 | 입력 토큰 | 출력 토큰 | 최대 VRAM (GB) | 최대 컨텍스트 (토큰) |",
          "|---|---|---|---|---|---|---|---|---|---|"]
     for c, lab in (("P1FIX", KO["P1FIX"]), ("D", KO["D"]), ("A", _lab)):
@@ -388,12 +419,17 @@ r.append(f"| 사후 분석: M − 판독 호출 (L1 / L2) | {t4} | {V['dl_loc_L1
 TAB["cost"] = "\n".join(r)
 
 # ablation: dev3 (confirmation) and evaluation set (direction)
-r = ["| M에서 뺀 것 | dev3 600문항: M 대비 차이 [95%], p | dev3 답 가능 / 답할 수 없음 | 평가 세트 로컬: 3회 평균 차이 (범위) | 평가 세트 답 가능 / 답할 수 없음 | 평가 세트 호출/문항 (M "
-     + f"{CL['D']['calls']:.2f}) |", "|---|---|---|---|---|---|"]
+r = ["| M에서 뺀 것 | dev3 600문항: M 대비 차이 [95%], p | dev3 답 가능 / 답할 수 없음 | 평가 세트 로컬: 3회 평균 차이 (범위) | 로컬 답 가능 / 답할 수 없음 | 로컬 호출/문항 (M "
+     + f"{CL['D']['calls']:.2f}) | 평가 세트 T4: 3회 평균 차이 (범위) | T4 답 가능 / 답할 수 없음 | T4 호출/문항 (M {CT['D']['calls']:.2f}) |",
+     "|---|---|---|---|---|---|---|---|---|"]
 for c, nm in (("DNOEARLY", "조기 기권"), ("DNOFC", "최종 사슬 검사"), ("DNOQENT", "질문 속 개체 제외"), ("A", "(교체) 판독기 → CoT 판독기 = A")):
     calls = f"{CL[c]['calls']:.2f}" if c != "DNOFC" else f"{CL['D']['calls']:.2f} (검사는 LLM 호출 없음)"
+    if c in T4_C:
+        t4 = f"{V[f't4_d_{c}']} ({V[f't4_drange_{c}']}) | {V[f't4_dans_{c}']} / {V[f't4_dun_{c}']} | {CT[c]['calls']:.2f}"
+    else:
+        t4 = " | ".join([NOT_RUN] * 3)
     r.append(f"| {nm} | {V[f'd3p_{c}']}, p={V[f'd3p_{c}_p']} | {V[f'd3p_{c}_ans']} / {V[f'd3p_{c}_un']} | {V[f'loc_d_{c}']} ({V[f'loc_drange_{c}']}) | "
-             f"{V[f'loc_dans_{c}']} / {V[f'loc_dun_{c}']} | {calls} |")
+             f"{V[f'loc_dans_{c}']} / {V[f'loc_dun_{c}']} | {calls} | {t4} |")
 TAB["ablation"] = "\n".join(r)
 
 # dev3 confirmation table
@@ -407,7 +443,7 @@ TAB["dev3"] = "\n".join(r)
 r = ["| 비교 | 같은 예측 | 점수 |", "|---|---|---|"]
 r.append(f"| dev3, D 같은 설정 3회 | {V['d3_D_agree']} | {V['d3_D_runs']} /600 |")
 r.append(f"| dev3, P1 같은 설정 2회 | {V['d3_P_agree']} | {V['d3_P_runs']} /600 |")
-for c in ("D", "P1FIX", "P0", "ABSTAIN"):
+for c in ("D", "P1FIX", "P0", "ABSTAIN", "P1", "SOFTFIX", "DNOQENT", "DNOEARLY", "A"):   # every condition with its own runs
     if c in T4_C:
         r.append(f"| 평가 세트, {KO[c].strip('*')} 로컬 대 T4 | {V[f'same_{c}']}/450 | {V[f'loc_{c}_overall']} 대 {V[f't4_{c}_overall']} /150 (3회 평균) |")
 TAB["repro"] = "\n".join(r)
@@ -428,7 +464,7 @@ def draft_section(start, end):
     j = next(n for n, l in enumerate(DRAFT) if n > i and l.startswith(end))
     body = DRAFT[i + 1:j]
     text = "\n".join(("#" + l if l.startswith("#") else l) for l in body).strip()
-    for old, new in REWRITE:
+    for old, new in REWRITE + REWRITE_T4:
         if old in text:
             REWRITE_USED[old] = REWRITE_USED.get(old, 0) + text.count(old)
             text = text.replace(old, new)
@@ -460,6 +496,33 @@ for _o, _n in REWRITE:
     assert set(_num(_n)) <= set(_num(_o)), f"rewrite adds a number: {_n}"
     _lost = set(_num(_o)) - set(_num(_n))
     assert _lost <= {"20"}, f"rewrite drops numbers {_lost}: {_o}"   # only the note about the old 20-pair cost table
+
+# (2026-12-05) The record's evaluation-set A sentence quotes local values only. Mark them local and add the T4 values, which are
+# computed above from the T4 records (never typed). The record's local numbers must equal the recomputed local values and stay as
+# they are; every number the rewrite adds comes from V.
+_A_OLD = ("**평가 세트 결과는 이 예상보다 컸다:** A 85.7 대 D 78.0, 세 순서 모두 A가 높았다(−5, −8, −10, 한 순서 p=0.021). "
+          "이득은 역시 답 가능에서 났다(본문 §3, `eval_results_2026-11-30.md` §4).")
+assert (f"A {V['loc_A_overall']} 대 D {V['loc_D_overall']}" in _A_OLD
+        and ", ".join(sg(L["CMP"][("A", o)]["d"], 0) for o in ORDERS) in _A_OLD
+        and f"p={V['loc_minp_A']}" in _A_OLD), "the record's local A sentence no longer matches the local records"
+_A_NEW = (_A_OLD.replace("컸다:** A ", "컸다:** 로컬에서 A ")
+          + f" T4에서는 A {V['t4_A_overall']} 대 D {V['t4_D_overall']}, 세 순서 모두 A가 높았지만({V['t4_dlist_A']}), "
+          f"유의한 순서는 없었다(순서별 p={V['t4_p_A']}). T4의 차이는 두 유형에 나뉘었다(답 가능 {V['t4_dans_A']}, 답할 수 없음 {V['t4_dun_A']}).")
+REWRITE_T4 = [(_A_OLD, _A_NEW)]
+for _o, _n in REWRITE_T4:
+    assert set(_num(_o)) <= set(_num(_n)), f"T4 rewrite drops a number: {_o}"
+
+# Appendix G states how many values port/check_report_numbers.py recomputes. The counts come from the checker itself (its list of
+# checks does not depend on the report it reads), so they cannot drift from the script.
+sys.argv = ["check_report_numbers.py", "/dev/null"]
+with redirect_stdout(io.StringIO()):
+    _CK = runpy.run_path(f"{ROOT}/port/check_report_numbers.py")["results"]
+_grp = {}
+for _r in _CK:
+    _grp[_r[3]] = _grp.get(_r[3], 0) + 1
+V["ck_dev3"], V["ck_1201"], V["ck_1205"] = str(_grp["dev3"]), str(_grp["2026-12-01"]), str(_grp["2026-12-05"])
+V["ck_total"] = str(len(_CK))
+assert len(_CK) == sum(_grp.values()) and set(_grp) == {"dev3", "2026-12-01", "2026-12-05"}
 
 
 # ---------------- figures (plain SVG, no plotting library) ----------------
@@ -496,8 +559,15 @@ def svg_scatter():
             continue
         name = LAB[c] + (" (T4)" if kind == "t4" else "") + (" (로컬·T4 같음)" if c == "ABSTAIN" else "")
         dy = -24 if c == "DNOQENT" else -8   # D - qent sits on top of M: stack its label above M's
-        if c == "SOFTFIX":                   # soft P1 sits just left of M: put its label on the left
-            s.append(f'<text x="{X(x) - 9:.1f}" y="{Y(y) + 18:.1f}" text-anchor="end" fill="{col}">{name}</text>')
+        if c == "SOFTFIX":                   # soft P1 (local and T4): label right beside its own point, vertically centred,
+            s.append(f'<text x="{X(x) + 10:.1f}" y="{Y(y) + 5:.1f}" fill="{col}">{name}</text>')  # clear of M's dot above
+            continue
+        if c == "P1FIX" and kind == "local":  # soft P1's label sits above-left of local P1: put P1's label below its point
+            s.append(f'<text x="{X(x) + 9:.1f}" y="{Y(y) + 20:.1f}" fill="{col}">{name}</text>')
+            continue
+        # a label that would run past the right edge goes on the left of its point (approx. width: CJK 13 px, other 7.5 px)
+        if X(x) + 9 + sum(13 if ord(ch) > 0x2E80 else 7.5 for ch in name) > W - 4:
+            s.append(f'<text x="{X(x) - 10:.1f}" y="{Y(y) + dy:.1f}" text-anchor="end" fill="{col}">{name}</text>')
             continue
         s.append(f'<text x="{X(x) + 9:.1f}" y="{Y(y) + dy:.1f}" fill="{col}">{name}</text>')
     s.append(f'<circle cx="{W - 200}" cy="{t + 12}" r="6" fill="#666"/><text x="{W - 188}" y="{t + 16}">로컬 RTX 3060 (주 결과)</text>')
@@ -628,7 +698,7 @@ def rep_val(m):
 
 
 out = re.sub(r"\{\{([^}]+)\}\}", rep_val, tmpl)
-_bad = {o: REWRITE_USED.get(o, 0) for o, _ in REWRITE if REWRITE_USED.get(o, 0) != 1}
+_bad = {o: REWRITE_USED.get(o, 0) for o, _ in REWRITE + REWRITE_T4 if REWRITE_USED.get(o, 0) != 1}
 if _bad:
     sys.exit(f"appendix rewrites that did not match exactly once: {_bad}")
 if missing:

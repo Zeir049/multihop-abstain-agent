@@ -31,11 +31,12 @@ for c, f in (("D_rep", f"{R}D_rep.jsonl"), ("P1FIX_rep", f"{R}P1FIX_rep.jsonl"))
     g["em"][c] = {k: score_item(g["runs"][c][k]["pred"], by[k])["em"] for k in by}
 
 results = []
+GROUP = "dev3"   # which appendix-G group a check belongs to (make_submission.py counts them)
 
 
 def check(label, s):
     ok = s in rep
-    results.append((ok, label, s))
+    results.append((ok, label, s, GROUP))
 
 
 def five(r):
@@ -80,7 +81,7 @@ for line in abl_out.splitlines():
                 break
             cells = cells or cs
         results.append((ok, f"§6 paired, Ollama, scoring v2, D vs {nm}: answerable | unanswerable cells of that row",
-                        f"{fmt(a)} | {fmt(u)} (report row: {' | '.join(cells[:2]) if cells else 'row not found'})"))
+                        f"{fmt(a)} | {fmt(u)} (report row: {' | '.join(cells[:2]) if cells else 'row not found'})", GROUP))
 
 # §5.2 sentence: H1 and H2 of D vs P1-fix (Ollama, scoring v2), exact sign test
 em, runs, p_two = g["em"], g["runs"], g["p_two"]
@@ -111,6 +112,7 @@ for f, nm, ver in (("m3_research_qent_fc", "D", "v1"), ("p1_text_strict", "P1", 
 
 # ---- added 2026-12-01: §0 A (post hoc) and §4 post-hoc L1/L2, recomputed from the records (not from the values file) ----
 import os  # noqa: E402
+GROUP = "2026-12-01"
 from statistics import mean  # noqa: E402
 
 M_ = lambda x, nd=0: (f"{x:+.{nd}f}" if round(x, nd) != 0 else f"{0:+.{nd}f}").replace("-", "−")  # noqa: E731
@@ -145,7 +147,7 @@ check("§0 A, dev3 AWQ (scoring v1, analyze_A rule) and Ollama (scoring v2), A v
 ra, rd = ev_runs(EV_R, "A"), ev_runs(EV_R, "D")
 cm = lambda rs, f: mean(f(x) for r in rs for x in r.values())  # noqa: E731
 check("§0 A, local evaluation set, s/item and input tokens, A vs D",
-      f"로컬 문항당 {cm(ra, lambda x: float(x.get('latency_s') or 0)):.2f}초 대 {cm(rd, lambda x: float(x.get('latency_s') or 0)):.2f}초, "
+      f"(로컬 {cm(ra, lambda x: float(x.get('latency_s') or 0)):.2f}초 대 {cm(rd, lambda x: float(x.get('latency_s') or 0)):.2f}초, "
       f"입력 토큰 {cm(ra, lambda x: x['ptok']):,.0f} 대 {cm(rd, lambda x: x['ptok']):,.0f}")
 a_on_t4 = all(os.path.exists(f"{T4_R}/eval_{o}_A.jsonl") for o in ORD)
 if a_on_t4:   # T4 A runs present: the A row sits in the T4 table (overall | answerable | unanswerable | s | calls | in | out)
@@ -213,6 +215,116 @@ check("§4 cause check, dev3 D unanswerable: step pass & reader fail vs reverse,
 check("§4 cause check, dev3 D answerable: same cells",
       f"같은 비대칭이 답 가능에도 있어({wy['cells'][True]['pf']} 대 {wy['cells'][True]['fp']})")
 
-print(f"{sum(ok for ok, _, _ in results)}/{len(results)} recomputed values found in the report as written")
-for ok, label, s in results:
+# ---- added 2026-12-05: T4 values written beside the local ones (recomputed here from the T4 and local records) ----
+GROUP = "2026-12-05"
+from math import comb  # noqa: E402
+
+EV_C = ("P0", "ABSTAIN", "P1", "P1FIX", "SOFTFIX", "D", "DNOQENT", "DNOEARLY", "A")
+EV_IDS = sorted({k[0] for k in EVB})
+
+
+def ev_all(d):
+    rs = {c: ev_runs(d, c) for c in EV_C}
+    trs = [load(f"{d}/eval_{o}_D_trace.jsonl") for o in ORD]   # D without the final check = the reader answer the check saw
+    rs["DNOFC"] = [{k: {**r, "pred": ((t[k]["trace"] or {}).get("final_check") or {}).get("reader_pred", r["pred"])} for k, r in run.items()}
+                   for run, t in zip(rs["D"], trs)]
+    return rs
+
+
+def ev_stats(run):
+    e = {k: score_item(run[k]["pred"], EVB[k])["em"] for k in EVB}
+    ansf = sum(score_item(run[(i, True)]["pred"], EVB[(i, True)])["f1"] for i in EV_IDS
+               if not is_abstain(run[(i, True)]["pred"]) and is_abstain(run[(i, False)]["pred"]))
+    return {"e": e, "overall": sum(e.values()), "ans": sum(e[k] for k in EVB if k[1]), "un": sum(e[k] for k in EVB if not k[1]),
+            "fa": sum(is_abstain(run[k]["pred"]) for k in EVB if k[1]), "pair": sum(e[(i, True)] == 1 and e[(i, False)] == 1 for i in EV_IDS),
+            "ansf": round(100 * ansf / len(EV_IDS), 1)}
+
+
+def sign_p(w, l):
+    n = w + l
+    return 1.0 if n == 0 else min(1.0, 2 * sum(comb(n, i) for i in range(min(w, l) + 1)) / 2 ** n)
+
+
+EVR = {"t4": ev_all(T4_R), "loc": ev_all(EV_R)}
+ST = {p: {c: [ev_stats(r) for r in rs] for c, rs in EVR[p].items()} for p in EVR}
+av = lambda p, c, k: mean(s[k] for s in ST[p][c])                                     # noqa: E731
+dD = lambda p, c, k="overall": [ST[p]["D"][j][k] - ST[p][c][j][k] for j in range(3)]  # noqa: E731  D minus c, per order
+f1_ = lambda x: f"{x:.1f}"                                                             # noqa: E731
+sec = lambda p, c, f: cm(EVR[p][c], f)                                                 # noqa: E731
+LAT = lambda x: float(x.get("latency_s") or 0)                                         # noqa: E731
+CALLS = lambda x: x["calls"]                                                           # noqa: E731
+
+
+def row_has(start, s):
+    ok = any(l.startswith(start) and s in l for l in rep.splitlines())
+    results.append((ok, f"(row {start.strip('| ')}) " + label_, s, GROUP))
+
+
+ab = lambda p: abs(mean(dD(p, "DNOEARLY")))  # noqa: E731
+check("§0 conclusion 3, overall drop without early abstain, T4 (local)", f"T4에서 {ab('t4'):.1f}점(로컬 {ab('loc'):.1f}점) 낮아진다")
+check("§0 A cost, T4: s/item and input tokens, A vs D",
+      f"T4 문항당 {sec('t4', 'A', LAT):.2f}초 대 {sec('t4', 'D', LAT):.2f}초, "
+      f"입력 토큰 {sec('t4', 'A', lambda x: x['ptok']):,.0f} 대 {sec('t4', 'D', lambda x: x['ptok']):,.0f}(로컬 ")
+check("§3 false abstain and answerable, M - P1, local and T4",
+      f"오기권 감소(로컬 {M_(av('loc', 'D', 'fa') - av('loc', 'P1FIX', 'fa'), 1)}, T4 {M_(av('t4', 'D', 'fa') - av('t4', 'P1FIX', 'fa'), 1)})와 "
+      f"답 가능 향상(로컬 {M_(av('loc', 'D', 'ans') - av('loc', 'P1FIX', 'ans'), 1)}, T4 {M_(av('t4', 'D', 'ans') - av('t4', 'P1FIX', 'ans'), 1)})")
+check("§3 unanswerable M vs P1, local and T4",
+      f"(로컬 {f1_(av('loc', 'D', 'un'))} 대 {f1_(av('loc', 'P1FIX', 'un'))}, T4 {f1_(av('t4', 'D', 'un'))} 대 {f1_(av('t4', 'P1FIX', 'un'))})")
+NMB = {"P0": "P0", "ABSTAIN": "전부 기권", "P1": "동결 P1", "P1FIX": "P1", "SOFTFIX": "완화 P1"}
+best = {p: max(NMB, key=lambda c: av(p, c, "overall")) for p in ("loc", "t4")}
+check("§3 strongest baseline by machine (local, T4) with T4 soft P1",
+      f"로컬에서는 {NMB[best['loc']]}({f1_(av('loc', best['loc'], 'overall'))})이고, T4에서는 {NMB[best['t4']]}"
+      f"({f1_(av('t4', best['t4'], 'overall'))}, 완화 P1은 {f1_(av('t4', 'SOFTFIX', 'overall'))})")
+check("§3 M vs soft P1 and all-abstain, local and T4",
+      f"(로컬: 완화 P1 대비 {M_(mean(dD('loc', 'SOFTFIX')), 1)}, 전부 기권 대비 {M_(mean(dD('loc', 'ABSTAIN')), 1)} / "
+      f"T4: 완화 P1 대비 {M_(mean(dD('t4', 'SOFTFIX')), 1)}, 전부 기권 대비 {M_(mean(dD('t4', 'ABSTAIN')), 1)})")
+check("§7-2 strongest baseline and M's margin, local and T4",
+      f"(로컬 완화 P1 {f1_(av('loc', 'SOFTFIX', 'overall'))}, T4 전부 기권 {f1_(av('t4', 'ABSTAIN', 'overall'))}). "
+      f"M은 로컬에서 완화 P1보다 {M_(mean(dD('loc', 'SOFTFIX')), 1)}, 전부 기권보다 {M_(mean(dD('loc', 'ABSTAIN')), 1)}, "
+      f"T4에서 완화 P1보다 {M_(mean(dD('t4', 'SOFTFIX')), 1)}, 전부 기권보다 {M_(mean(dD('t4', 'ABSTAIN')), 1)}에 그쳤다")
+check("§4 early abstain on the T4 evaluation set: calls and s/item, M vs M - early abstain",
+      f"평가 세트 T4에서도 조기 기권을 빼면 호출이 {sec('t4', 'D', CALLS):.2f}회에서 {sec('t4', 'DNOEARLY', CALLS):.2f}회로, "
+      f"시간이 {sec('t4', 'D', LAT):.2f}초에서 {sec('t4', 'DNOEARLY', LAT):.2f}초로 늘었다")
+t4fc = (f"An+Sf({f1_(av('t4', 'D', 'ansf'))} 대 {f1_(av('t4', 'DNOFC', 'ansf'))})", f"({f1_(av('t4', 'D', 'pair'))} 대 {f1_(av('t4', 'DNOFC', 'pair'))})")
+check("§5 final chain check sentence, local overall and T4 overall / An+Sf / pair joint",
+      f"전체 정답 수({M_(mean(dD('loc', 'DNOFC')), 1)})로만 나타났다(An+Sf는 검사를 뺀 쪽이 높고 쌍 동시 정답은 같음). "
+      f"T4에서는 전체 정답({M_(mean(dD('t4', 'DNOFC')), 1)}), {t4fc[0]}, 쌍 동시 정답{t4fc[1]} 모두 M이 높았다")
+check("§7-4 final chain check, local An+Sf / pair joint",
+      f"이득({M_(mean(dD('loc', 'DNOFC')), 1)})이지만, 답할 때와 물러설 때를 함께 맞힌 지표(An+Sf)는 검사를 뺀 쪽이 높고"
+      f"({f1_(av('loc', 'DNOFC', 'ansf'))} 대 {f1_(av('loc', 'D', 'ansf'))}), 쌍 동시 정답은 같다({f1_(av('loc', 'D', 'pair'))})")
+check("§7-4 final chain check, T4 overall / An+Sf / pair joint",
+      f"전체 정답({M_(mean(dD('t4', 'DNOFC')), 1)})뿐 아니라 {t4fc[0]}와 쌍 동시 정답{t4fc[1]}도 M이 높았다")
+pA = [sign_p(sum(s_d["e"][k] > s_a["e"][k] for k in EVB), sum(s_d["e"][k] < s_a["e"][k] for k in EVB))
+      for s_d, s_a in zip(ST["t4"]["D"], ST["t4"]["A"])]
+check("§5 A sentence: local mean difference", f"평가 세트 로컬에서 {M_(mean(dD('loc', 'A')), 1)}(순서별 가장 작은 p=")
+check("§5 A sentence: T4 mean difference and per-order p",
+      f"T4에서 {M_(mean(dD('t4', 'A')), 1)}(순서별 p={', '.join(f'{p:.2g}' for p in pA)}, 유의한 순서 없음)")
+check("§5 A sentence: answerable / unanswerable differences, local and T4",
+      f"(답 가능 {M_(mean(dD('loc', 'A', 'ans')), 1)} / 답할 수 없음 {M_(mean(dD('loc', 'A', 'un')), 1)}), T4에서는 두 유형에 나뉘었다"
+      f"(답 가능 {M_(mean(dD('t4', 'A', 'ans')), 1)} / 답할 수 없음 {M_(mean(dD('t4', 'A', 'un')), 1)})")
+# ablation table: the three T4 cells at the end of each row, and the header's M calls
+check("§5 ablation table header, T4 M calls per item", f"T4 호출/문항 (M {sec('t4', 'D', CALLS):.2f}) |")
+for c, nm in (("DNOEARLY", "조기 기권"), ("DNOFC", "최종 사슬 검사"), ("DNOQENT", "질문 속 개체 제외"), ("A", "(교체) 판독기 → CoT 판독기 = A")):
+    ds = dD("t4", c)
+    label_ = f"§5 ablation table, T4 cells: mean (range) | answerable / unanswerable | calls ({c})"
+    row_has(f"| {nm} |", f"| {M_(mean(ds), 1)} ({M_(min(ds))}~{M_(max(ds))}) | {M_(mean(dD('t4', c, 'ans')), 1)} / "
+                        f"{M_(mean(dD('t4', c, 'un')), 1)} | {sec('t4', 'D' if c == 'DNOFC' else c, CALLS):.2f} |")
+# §6: local vs T4, every condition with its own runs
+KOR = {"D": "M (= D)", "P1FIX": "P1 (= P1-fix)", "P0": "P0 (질문만)", "ABSTAIN": "전부 기권", "P1": "동결 P1", "SOFTFIX": "완화 P1",
+       "DNOQENT": "D − 질문 속 개체 제외", "DNOEARLY": "D − 조기 기권", "A": "A (판독기만 CoT)"}
+for c in EV_C:
+    same = sum(a[k]["pred"] == b[k]["pred"] for a, b in zip(EVR["loc"][c], EVR["t4"][c]) for k in EVB)
+    check(f"§6 local vs T4, {c}: same predictions and overall",
+          f"| 평가 세트, {KOR[c]} 로컬 대 T4 | {same}/450 | {f1_(av('loc', c, 'overall'))} 대 {f1_(av('t4', c, 'overall'))} /150 (3회 평균) |")
+# appendix D.3: the record's local A sentence (now marked local) and the T4 sentence after it
+check("appendix D.3, local A vs D (record values, recomputed)",
+      f"로컬에서 A {f1_(av('loc', 'A', 'overall'))} 대 D {f1_(av('loc', 'D', 'overall'))}, 세 순서 모두 A가 높았다"
+      f"({', '.join(M_(x) for x in dD('loc', 'A'))}, 한 순서 p=")
+check("appendix D.3, T4 A vs D, per-order differences and p, answerable / unanswerable",
+      f"T4에서는 A {f1_(av('t4', 'A', 'overall'))} 대 D {f1_(av('t4', 'D', 'overall'))}, 세 순서 모두 A가 높았지만"
+      f"({', '.join(M_(x) for x in dD('t4', 'A'))}), 유의한 순서는 없었다(순서별 p={', '.join(f'{p:.2g}' for p in pA)}). "
+      f"T4의 차이는 두 유형에 나뉘었다(답 가능 {M_(mean(dD('t4', 'A', 'ans')), 1)}, 답할 수 없음 {M_(mean(dD('t4', 'A', 'un')), 1)}).")
+
+print(f"{sum(r[0] for r in results)}/{len(results)} recomputed values found in the report as written")
+for ok, label, s, _g in results:
     print(("OK      " if ok else "MISSING ") + f"{label}: {s}")

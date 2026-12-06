@@ -1,0 +1,82 @@
+81/81 recomputed values found in the report as written
+OK      §5.2 Ollama Q4_K_M, scoring v2, D: | D | 335 | 64 | 271 | 171 | 59 | 22.8 | 0 |
+OK      §5.2 Ollama Q4_K_M, scoring v2, D 반복: | D 반복 | 333 | 64 | 269 | 171 | 57 | 22.0 | 0 |
+OK      §5.2 Ollama Q4_K_M, scoring v2, 전부 기권: | 전부 기권 | 300 | 0 | 300 | 300 | 0 | 0 | 0 |
+OK      §5.2 Ollama Q4_K_M, scoring v2, P1-fix: | P1-fix | 289 | 46 | 243 | 208 | 31 | 11.4 | 0 |
+OK      §5.2 Ollama Q4_K_M, scoring v2, P1-fix 반복: | P1-fix 반복 | 289 | 44 | 245 | 212 | 28 | 10.5 | 0 |
+OK      §5.2 Ollama Q4_K_M, scoring v2, 동결 P1: | 동결 P1 | 256 | 45 | 211 | 193 | 19 | 7.2 | 54 |
+OK      §6 Ollama, scoring v2, D (overall/ans/unans/false abstain/pair joint): 335 / 64 / 271 / 171 / 59
+OK      §6 Ollama, scoring v2, D − 최종 사슬 검사 (overall/ans/unans/false abstain/pair joint): 297 / 71 / 226 / 102 / 53
+OK      §6 Ollama, scoring v2, D − 질문 속 개체 제외 (overall/ans/unans/false abstain/pair joint): 329 / 64 / 265 / 168 / 56
+OK      §6 Ollama, scoring v2, D − 조기 기권 (overall/ans/unans/false abstain/pair joint): 264 / 81 / 183 / 125 / 42
+OK      §6 Ollama, scoring v2, A (overall/ans/unans/false abstain/pair joint): 346 / 76 / 270 / 170 / 67
+OK      §6 Ollama, scoring v2, 완화 P1-fix (overall/ans/unans/false abstain/pair joint): 300 / 80 / 220 / 149 / 50
+OK      §6 Ollama, scoring v2, P0 (overall/ans/unans/false abstain/pair joint): 258 / 10 / 248 / 248 / 0
+OK      §6 Ollama, scoring v2, 전부 기권 (overall/ans/unans/false abstain/pair joint): 300 / 0 / 300 / 300 / 0
+OK      §6 Ollama, scoring v2, P1-fix (overall/ans/unans/false abstain/pair joint): 289 / 46 / 243 / 208 / 31
+OK      §6 Ollama, scoring v2, 동결 P1 (overall/ans/unans/false abstain/pair joint): 256 / 45 / 211 / 193 / 19
+OK      §6 paired, Ollama, scoring v2, D vs − 최종 사슬 검사: overall [95%] | p: | +38 [+26, +51] | 7e-08 |
+OK      §6 paired, Ollama, scoring v2, D vs − 최종 사슬 검사: answerable | unanswerable cells of that row: −7 | +45 (report row: −7 | +45)
+OK      §6 paired, Ollama, scoring v2, D vs − 질문 속 개체 제외: overall [95%] | p: | +6 [−3, +15] | 0.29 |
+OK      §6 paired, Ollama, scoring v2, D vs − 질문 속 개체 제외: answerable | unanswerable cells of that row: 0 | +6 (report row: 0 | +6)
+OK      §6 paired, Ollama, scoring v2, D vs − 조기 기권: overall [95%] | p: | +71 [+53, +90] | 3.5e-11 |
+OK      §6 paired, Ollama, scoring v2, D vs − 조기 기권: answerable | unanswerable cells of that row: −17 | +88 (report row: −17 | +88)
+OK      §6 paired, Ollama, scoring v2, D vs A: overall [95%] | p: | −11 [−25, +3] | 0.16 |
+OK      §6 paired, Ollama, scoring v2, D vs A: answerable | unanswerable cells of that row: −12 | +1 (report row: −12 (p=0.043) | +1)
+OK      §6 paired, Ollama, scoring v2, D vs P1-fix: overall [95%] | p: | +46 [+26, +66] | 8.7e-05 |
+OK      §6 paired, Ollama, scoring v2, D vs P1-fix: answerable | unanswerable cells of that row: +18 | +28 (report row: +18 | +28)
+OK      §6 paired, Ollama, scoring v2, D vs 완화 P1-fix: overall [95%] | p: | +35 [+11, +59] | 0.0091 |
+OK      §6 paired, Ollama, scoring v2, D vs 완화 P1-fix: answerable | unanswerable cells of that row: −16 | +51 (report row: −16 | +51)
+OK      §6 paired, Ollama, scoring v2, D vs P0: overall [95%] | p: | +77 [+56, +98] | 2.4e-11 |
+OK      §6 paired, Ollama, scoring v2, D vs P0: answerable | unanswerable cells of that row: +54 | +23 (report row: +54 | +23)
+OK      §5.2 Ollama, scoring v2, H1 false abstain D vs P1-fix, sign test: H1 171 대 208, p=0.0011
+OK      §5.2 Ollama, scoring v2, H2 answerable D vs P1-fix, sign test: H2 64 대 46, p=0.03
+OK      §5.1 AWQ, scoring v1, D row: | D | 319 | 61 | 258 | 162 |
+OK      §5.1 AWQ, scoring v1, P1 row: | P1 | 270 | 31 | 239 | 214 |
+OK      §5.1 AWQ, scoring v2, D vs P1-fix total: 319 대 296
+OK      §5.1 AWQ, scoring v2, P1-fix false abstain (H1): H1 162 대 225
+OK      §5.1 AWQ, scoring v2, P1-fix (table §6 AWQ column): 296 / 36 / 260
+OK      §0 A, dev3 AWQ (scoring v1, analyze_A rule) and Ollama (scoring v2), A vs D: AWQ 327 대 319, 공식 구성 Ollama 346 대 335, 후자는 p=0.16
+OK      §0 A, local evaluation set, s/item and input tokens, A vs D: (로컬 5.39초 대 4.30초, 입력 토큰 2,478 대 2,141
+OK      §0 A row, T4 evaluation set: overall | answerable | unanswerable | s | calls | in | out: | A (M의 판독기만 CoT로 교체), 사후 | 83.0 [82–84] | 15.0 | 68.0 [67–69] | 11.02 | 3.84 | 2470 | 286 |
+OK      §4 post hoc, dev3 Ollama, L1 and L2 vs D: overall [95%] (p): L1 −13 [−27, +1](p=0.1), L2 −16 [−30, −3](p=0.033)
+OK      §4 post hoc, dev3 Ollama, unanswerable / answerable differences: 답할 수 없음 L1 −13, L2 −17 / 답 가능 L1 +0, L2 +1
+OK      §4 post hoc, dev3 repeat runs (D_rep, Dconfirm), overall differences: L1 −14, −16, L2 −17, −20
+OK      §4 post hoc, evaluation set, L1/L2 vs D, three-order mean (local, T4): L1 +2.7, L2 +1.3(로컬 3회 평균), L1 −1.0, L2 −3.7(T4)
+OK      §4 post hoc, cost row, local: s (estimate) | calls | in · out: 4.22 / 4.23 (추정) | 3.40 / 3.46 | 2005 / 2025 (입력) · 228 / 228 (출력)
+OK      §4 post hoc, cost row, T4: s (estimate) | calls | in | out: 9.19 / 9.21 (추정) | 3.40 / 3.46 | 1977 / 1998 | 225 / 225
+OK      §4 post hoc, estimated time saved per item (local, T4): 약 0.08초(로컬, 2.0%)·0.17초(T4, 1.8%)
+OK      §4 T4 output tokens D vs P1-fix, ratio and time ratio: P1의 1.90배(227 대 120)이고, 추론 시간은 1.95배
+OK      §4 T4 D output-token shares by node (extract, plan, reader): 추출(근거 인용 포함) 69%, 계획 29%, 판독 1%
+OK      §4 cause check, dev3 D unanswerable: step pass & reader fail vs reverse, sign test p: 단계 답은 검사를 통과하고 판독기 답은 탈락한 문항이 19개, 반대는 2개였다(p=0.00022
+OK      §4 cause check, dev3 D answerable: same cells: 같은 비대칭이 답 가능에도 있어(33 대 7)
+OK      §0 conclusion 3, overall drop without early abstain, T4 (local): T4에서 20.3점(로컬 22.7점) 낮아진다
+OK      §0 A cost, T4: s/item and input tokens, A vs D: T4 문항당 11.02초 대 9.36초, 입력 토큰 2,470 대 2,116(로컬 
+OK      §3 false abstain and answerable, M - P1, local and T4: 오기권 감소(로컬 −9.0, T4 −11.7)와 답 가능 향상(로컬 +5.3, T4 +4.7)
+OK      §3 unanswerable M vs P1, local and T4: (로컬 67.0 대 66.7, T4 65.7 대 65.3)
+OK      §3 strongest baseline by machine (local, T4) with T4 soft P1: 로컬에서는 완화 P1(75.7)이고, T4에서는 전부 기권(75.0, 완화 P1은 73.7)
+OK      §3 M vs soft P1 and all-abstain, local and T4: (로컬: 완화 P1 대비 +2.3, 전부 기권 대비 +3.0 / T4: 완화 P1 대비 +3.7, 전부 기권 대비 +2.3)
+OK      §7-2 strongest baseline and M's margin, local and T4: (로컬 완화 P1 75.7, T4 전부 기권 75.0). M은 로컬에서 완화 P1보다 +2.3, 전부 기권보다 +3.0, T4에서 완화 P1보다 +3.7, 전부 기권보다 +2.3에 그쳤다
+OK      §4 early abstain on the T4 evaluation set: calls and s/item, M vs M - early abstain: 평가 세트 T4에서도 조기 기권을 빼면 호출이 3.84회에서 5.50회로, 시간이 9.36초에서 12.76초로 늘었다
+OK      §5 final chain check sentence, local overall and T4 overall / An+Sf / pair joint: 전체 정답 수(+6.7)로만 나타났다(An+Sf는 검사를 뺀 쪽이 높고 쌍 동시 정답은 같음). T4에서는 전체 정답(+9.7), An+Sf(18.1 대 17.8), 쌍 동시 정답(10.0 대 8.3) 모두 M이 높았다
+OK      §7-4 final chain check, local An+Sf / pair joint: 이득(+6.7)이지만, 답할 때와 물러설 때를 함께 맞힌 지표(An+Sf)는 검사를 뺀 쪽이 높고(20.2 대 18.5), 쌍 동시 정답은 같다(9.7)
+OK      §7-4 final chain check, T4 overall / An+Sf / pair joint: 전체 정답(+9.7)뿐 아니라 An+Sf(18.1 대 17.8)와 쌍 동시 정답(10.0 대 8.3)도 M이 높았다
+OK      §5 A sentence: local mean difference: 평가 세트 로컬에서 −7.7(순서별 가장 작은 p=
+OK      §5 A sentence: T4 mean difference and per-order p: T4에서 −5.7(순서별 p=0.18, 0.12, 0.3, 유의한 순서 없음)
+OK      §5 A sentence: answerable / unanswerable differences, local and T4: (답 가능 −5.7 / 답할 수 없음 −2.0), T4에서는 두 유형에 나뉘었다(답 가능 −3.3 / 답할 수 없음 −2.3)
+OK      §5 ablation table header, T4 M calls per item: T4 호출/문항 (M 3.84) |
+OK      (row 조기 기권) §5 ablation table, T4 cells: mean (range) | answerable / unanswerable | calls (DNOEARLY): | +20.3 (+19~+21) | −1.0 / +21.3 | 5.50 |
+OK      (row 최종 사슬 검사) §5 ablation table, T4 cells: mean (range) | answerable / unanswerable | calls (DNOFC): | +9.7 (+8~+11) | −1.7 / +11.3 | 3.84 |
+OK      (row 질문 속 개체 제외) §5 ablation table, T4 cells: mean (range) | answerable / unanswerable | calls (DNOQENT): | +0.0 (+0~+0) | +0.0 / +0.0 | 3.80 |
+OK      (row (교체) 판독기 → CoT 판독기 = A) §5 ablation table, T4 cells: mean (range) | answerable / unanswerable | calls (A): | −5.7 (−7~−5) | −3.3 / −2.3 | 3.84 |
+OK      §6 local vs T4, P0: same predictions and overall: | 평가 세트, P0 (질문만) 로컬 대 T4 | 432/450 | 63.0 대 61.0 /150 (3회 평균) |
+OK      §6 local vs T4, ABSTAIN: same predictions and overall: | 평가 세트, 전부 기권 로컬 대 T4 | 450/450 | 75.0 대 75.0 /150 (3회 평균) |
+OK      §6 local vs T4, P1: same predictions and overall: | 평가 세트, 동결 P1 로컬 대 T4 | 356/450 | 63.0 대 65.0 /150 (3회 평균) |
+OK      §6 local vs T4, P1FIX: same predictions and overall: | 평가 세트, P1 (= P1-fix) 로컬 대 T4 | 381/450 | 72.3 대 72.3 /150 (3회 평균) |
+OK      §6 local vs T4, SOFTFIX: same predictions and overall: | 평가 세트, 완화 P1 로컬 대 T4 | 357/450 | 75.7 대 73.7 /150 (3회 평균) |
+OK      §6 local vs T4, D: same predictions and overall: | 평가 세트, M (= D) 로컬 대 T4 | 436/450 | 78.0 대 77.3 /150 (3회 평균) |
+OK      §6 local vs T4, DNOQENT: same predictions and overall: | 평가 세트, D − 질문 속 개체 제외 로컬 대 T4 | 436/450 | 78.0 대 77.3 /150 (3회 평균) |
+OK      §6 local vs T4, DNOEARLY: same predictions and overall: | 평가 세트, D − 조기 기권 로컬 대 T4 | 406/450 | 55.3 대 57.0 /150 (3회 평균) |
+OK      §6 local vs T4, A: same predictions and overall: | 평가 세트, A (판독기만 CoT) 로컬 대 T4 | 416/450 | 85.7 대 83.0 /150 (3회 평균) |
+OK      appendix D.3, local A vs D (record values, recomputed): 로컬에서 A 85.7 대 D 78.0, 세 순서 모두 A가 높았다(−5, −8, −10, 한 순서 p=
+OK      appendix D.3, T4 A vs D, per-order differences and p, answerable / unanswerable: T4에서는 A 83.0 대 D 77.3, 세 순서 모두 A가 높았지만(−5, −7, −5), 유의한 순서는 없었다(순서별 p=0.18, 0.12, 0.3). T4의 차이는 두 유형에 나뉘었다(답 가능 −3.3, 답할 수 없음 −2.3).
