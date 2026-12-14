@@ -1,0 +1,11 @@
+Tesla T4, 15360 MiB, 580.82.07
+ollama version is 0.40.18
+qwen2.5-7b-pinned:latest      85f5fdb2e047    4.7 GB    3 minutes ago    
+qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    3 minutes ago    
+FROM /root/.ollama/models/blobs/sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730
+PARAMETER top_p 1
+PARAMETER num_ctx 8192
+PARAMETER repeat_penalty 1
+PARAMETER seed 0
+PARAMETER temperature 0
+PARAMETER top_k 1

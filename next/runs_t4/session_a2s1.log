@@ -1,0 +1,38 @@
+== 2026-12-13 12:42:40 UTC session a2s1 pre start (mode conf1, conditions: P1FIX E2)
+unchanged since freeze
+conf1/items.jsonl: OK
+conf1/pools.jsonl: OK
+docs/a2_t4_plan.md: OK
+Tesla T4, 15360 MiB, 580.82.07
+ollama version is 0.40.18
+qwen2.5-7b-pinned:latest      85f5fdb2e047    4.7 GB    3 minutes ago    
+qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    3 minutes ago    
+FROM /root/.ollama/models/blobs/sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730
+PARAMETER top_p 1
+PARAMETER num_ctx 8192
+PARAMETER repeat_penalty 1
+PARAMETER seed 0
+PARAMETER temperature 0
+PARAMETER top_k 1
+env check a2s1 (conf1): gpu 'Tesla T4, 15360 MiB, 580.82.07', ollama version is 0.40.18, gguf sha256:2bada8a74506..., verify_baseline: A2: OK, all pinned hashes match
+checks: {"gpu_is_t4": true, "ollama_version_ok": true, "gguf_layer_ok": true, "params_layer_ok": true, "code_hashes_ok": true, "manifest_sha_ok": true}
+env check OK
+truncation rule (start): 1 truncation line(s) before the session, 1 probe run(s) at 12541 tokens, other lines 0 -> OK
+session a2s1: same pred 39/40, same calls 35/40 -> PASS
+environment lines that differ: ['Tesla T4, 15360 MiB, 580.82.07', 'qwen2.5-7b-pinned:latest      85f5fdb2e047    4.7 GB    3 minutes ago    ', 'qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    3 minutes ago    ', '(reference) NVIDIA GeForce RTX 3060, 12288 MiB, 610.88', '(reference) qwen2.5-7b-pinned:latest      85f5fdb2e047    4.7 GB    2 days ago    ', '(reference) qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    2 days ago    ']
+NAME                        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+qwen2.5-7b-pinned:latest    85f5fdb2e047    5.1 GB    100% GPU     8192       llamacpp    4 minutes from now    
+== 2026-12-13 12:48:42 UTC session a2s1 pre OK
+== 2026-12-13 12:48:42 UTC session a2s1 start P1FIX -> /root/vtool/next/runs_t4/conf1_P1FIX.jsonl
+== 2026-12-13 13:52:34 UTC session a2s1 end P1FIX rc=0
+{"cond": "P1FIX", "items": 600, "rows": 600, "calls/item": 2.28, "s/item": 6.38, "sum_latency_min": 63.8, "peak_vram_gb": 4.94, "items_over_limit": 0, "max_input_plus_max_output(items)": 4894, "calls_logged": 1368, "calls_over_8192": 0, "max_counted_plus_max_tokens(calls)": 4894, "resumed_from": 0, "signature_id": "50aba2909e0245f4", "signature_ok": true}
+truncation rule (end): 0 truncation line(s) after the session start (line 374) -> OK
+== 2026-12-13 13:52:34 UTC session a2s1 P1FIX OK
+== 2026-12-13 13:52:35 UTC session a2s1 start E2 -> /root/vtool/next/runs_t4/conf1_E2.jsonl
+== 2026-12-13 15:20:59 UTC session a2s1 end E2 rc=0
+{"cond": "E2", "items": 600, "rows": 600, "calls/item": 3.42, "s/item": 8.83, "sum_latency_min": 88.3, "peak_vram_gb": 4.95, "items_over_limit": 0, "max_input_plus_max_output(items)": 3243, "calls_logged": 2049, "calls_over_8192": 0, "max_counted_plus_max_tokens(calls)": 3243, "resumed_from": 0, "signature_id": "11fc3992c72a5b55", "signature_ok": true}
+truncation rule (end): 0 truncation line(s) after the session start (line 374) -> OK
+== 2026-12-13 15:21:00 UTC session a2s1 E2 OK
+truncation warnings in server log (all, probe included): 1
+truncation rule (end): 0 truncation line(s) after the session start (line 374) -> OK
+== 2026-12-13 15:21:02 UTC SESSION_DONE a2s1

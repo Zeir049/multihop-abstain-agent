@@ -1,0 +1,3 @@
+conf1/items.jsonl: OK
+conf1/pools.jsonl: OK
+docs/a2_t4_plan.md: OK

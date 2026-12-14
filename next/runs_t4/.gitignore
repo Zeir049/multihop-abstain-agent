@@ -1,0 +1,12 @@
+# Downloaded Colab zips and their unpacked copies: every file in them is already in this folder
+# (sha256 of each zip: download/zips_sha256.txt). Ollama server logs are ignored by the root .gitignore.
+download/*.zip
+download/unz_results_s1/
+download/unz_results_s2/
+download/unz_s1_P1FIX/
+download/unz_s1_E2/
+download/unz_s2_D/
+# session 3 try 1 (stopped, record only): keep its own a2s3 files, drop the session 2 copies it also holds
+download/unz_results_s3_try1/next/runs_t4/*a2s2*
+download/unz_results_s3_try1/next/runs_t4/conf1_D*
+download/unz_results_s3_try1/port/runs/*a2s2*

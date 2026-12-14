@@ -1,0 +1,9 @@
+2026-12-13 19:44:00 KST # post-work
+unchanged since freeze
+freeze rc=0
+A2: OK, all pinned hashes match
+verify_baseline rc=0
+184c4026869f7866d3d85f352c8c479c3e039b2cfe5d274c676f9362cd1d8a7f  m_graph_x.py
+6169669f3d663708fdad13867abfc613232cce14d84e6b78464e6a0dba174110  run_next.py
+1716e8d620827db7350705f165983595a287d27343bf8b469c3f3be38df9d424  baselines/A2.json
+docs/a2_t4_plan.md: OK

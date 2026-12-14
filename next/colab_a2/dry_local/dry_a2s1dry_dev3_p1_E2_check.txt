@@ -1,0 +1,1 @@
+{"cond": "E2", "items": 2, "rows": 2, "calls/item": 4.5, "s/item": 3.9, "sum_latency_min": 0.1, "peak_vram_gb": 5.88, "items_over_limit": 0, "max_input_plus_max_output(items)": 1430, "calls_logged": 9, "calls_over_8192": 0, "max_counted_plus_max_tokens(calls)": 1430, "resumed_from": 0, "signature_id": "11fc3992c72a5b55", "signature_ok": true}

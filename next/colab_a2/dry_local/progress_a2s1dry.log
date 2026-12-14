@@ -1,0 +1,9 @@
+== 2026-12-13 19:34:37 KST session a2s1dry pre start (mode dry, conditions: P1FIX E2)
+== 2026-12-13 19:37:04 KST session a2s1dry pre OK
+== 2026-12-13 19:37:04 KST session a2s1dry start P1FIX -> /root/vtool/next/runs_t4/dry_a2s1dry_dev3_p1_P1FIX.jsonl
+== 2026-12-13 19:37:11 KST session a2s1dry end P1FIX rc=0
+== 2026-12-13 19:37:11 KST session a2s1dry P1FIX OK
+== 2026-12-13 19:37:11 KST session a2s1dry start E2 -> /root/vtool/next/runs_t4/dry_a2s1dry_dev3_p1_E2.jsonl
+== 2026-12-13 19:37:20 KST session a2s1dry end E2 rc=0
+== 2026-12-13 19:37:20 KST session a2s1dry E2 OK
+== 2026-12-13 19:37:20 KST SESSION_DONE a2s1dry

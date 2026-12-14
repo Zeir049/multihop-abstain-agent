@@ -1,0 +1,2 @@
+{"id": "2hop__100274_14948", "answerable": true, "pred": "unanswerable", "retrieved": [11, 45, 57, 78, 81, 83, 90], "calls": 6, "ptok": 3317, "gtok": 510, "ctx_need_max": 1372, "latency_s": 9.541900634765625, "peak_vram_gb": 6.2314453125}
+{"id": "2hop__100274_14948", "answerable": false, "pred": "unanswerable", "retrieved": [16, 27, 28, 47, 54, 59, 70, 76, 84], "calls": 4, "ptok": 1877, "gtok": 228, "ctx_need_max": 747, "latency_s": 4.04848313331604, "peak_vram_gb": 6.2314453125}

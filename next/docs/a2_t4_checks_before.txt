@@ -1,0 +1,6 @@
+2026-12-13 19:30:37 KST
+# pre-work checks
+unchanged since freeze
+freeze rc=0
+A2: OK, all pinned hashes match
+verify_baseline rc=0
