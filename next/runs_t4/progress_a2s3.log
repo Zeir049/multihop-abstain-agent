@@ -1,0 +1,6 @@
+== 2026-12-15 04:53:28 UTC session a2s3 pre start (mode conf1, conditions: E0)
+== 2026-12-15 04:58:28 UTC session a2s3 pre OK
+== 2026-12-15 04:58:28 UTC session a2s3 start E0 -> /root/vtool/next/runs_t4/conf1_E0.jsonl
+== 2026-12-15 06:47:48 UTC session a2s3 end E0 rc=0
+== 2026-12-15 06:47:49 UTC session a2s3 E0 OK
+== 2026-12-15 06:47:51 UTC SESSION_DONE a2s3

@@ -60,3 +60,9 @@
 - Tries 2 and 3 (new runtimes, two accounts) both lost the runtime during cell 9; then usage limit / no GPU.
 - User decided to use local E0 values instead (plan section 9 says not to); recorded as a deviation in a2_t4_results.md, E0 labelled local everywhere.
 - Final checks: next/docs/a2_t4_checks_final.txt. Work finished.
+
+## 2026-12-15: session 3 done on T4 (E0), local substitution withdrawn
+- Try 4 on a fresh runtime: 13:53–15:47 KST, Tesla T4, session check 40/40 vs session 1, all checks OK, 0 calls over 8192, signature 955ebcd3bbd4140d.
+- Zip download/a2_t4_results_s3.zip (sha 3ee60f33…c430) unzipped to download/unz_results_s3/; files copied into runs_t4/ and port_runs/ (no file overwritten).
+- analyze_a2_t4.py rerun; P1FIX/E2/D values unchanged. E0 T4 329/600 (local 323); E2 − E0 on T4 +1 [−7, +9], 10/9, p = 1.0.
+- a2_t4_results.md now uses T4 E0 everywhere; the 12-14 local substitution is recorded as withdrawn.
