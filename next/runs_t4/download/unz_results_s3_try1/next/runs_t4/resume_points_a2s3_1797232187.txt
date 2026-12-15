@@ -1,0 +1,7 @@
+   2436 runs_t4/conf1_D_calls.jsonl
+    600 runs_t4/conf1_D.jsonl
+    600 runs_t4/conf1_D_trace.jsonl
+    152 runs_t4/session_check_a2s2_D_calls.jsonl
+     40 runs_t4/session_check_a2s2_D.jsonl
+     40 runs_t4/session_check_a2s2_D_trace.jsonl
+   3868 total

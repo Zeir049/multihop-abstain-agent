@@ -1,0 +1,36 @@
+{
+ "session": "a2s2dry",
+ "mode": "dry",
+ "gpu": "NVIDIA GeForce RTX 3060, 12288 MiB, 610.88",
+ "ollama_version": "ollama version is 0.40.18",
+ "modelfile_from": "FROM /root/.ollama/models/blobs/sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730",
+ "manifest_path": "/root/.ollama/models/manifests-v2/ollama.com/library/qwen2.5-7b-pinned/latest",
+ "manifest_sha256": "85f5fdb2e04744e74efdb04acaccc3fe6faf4603423baa928b62a91900f43775",
+ "layers": {
+  "model": "sha256:2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730",
+  "system": "sha256:66b9ea09bd5b7099cbb4fc820f31b575c0366fa439b08245566692c6784e281e",
+  "template": "sha256:eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+  "license": "sha256:832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+  "params": "sha256:b30be79b6157143091cb50fd74c6aca928029d06f54e5313e850d150dadf8921"
+ },
+ "code_hash_mismatch": [],
+ "verify_baseline_output": "A2: OK, all pinned hashes match",
+ "verify_baseline_rc": 0,
+ "checks": {
+  "gpu_is_t4": false,
+  "ollama_version_ok": true,
+  "gguf_layer_ok": true,
+  "params_layer_ok": true,
+  "code_hashes_ok": true,
+  "manifest_sha_ok": true
+ },
+ "stop_on": [
+  "ollama_version_ok",
+  "gguf_layer_ok",
+  "code_hashes_ok"
+ ],
+ "stop": [],
+ "record_only_mismatch": [
+  "gpu_is_t4"
+ ]
+}

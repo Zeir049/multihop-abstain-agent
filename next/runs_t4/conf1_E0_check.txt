@@ -1,0 +1,1 @@
+{"cond": "E0", "items": 600, "rows": 600, "calls/item": 4.06, "s/item": 10.92, "sum_latency_min": 109.2, "peak_vram_gb": 4.95, "items_over_limit": 0, "max_input_plus_max_output(items)": 4311, "calls_logged": 2436, "calls_over_8192": 0, "max_counted_plus_max_tokens(calls)": 4311, "resumed_from": 0, "signature_id": "955ebcd3bbd4140d", "signature_ok": true}

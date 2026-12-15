@@ -1,0 +1,9 @@
+== 2026-12-13 12:42:40 UTC session a2s1 pre start (mode conf1, conditions: P1FIX E2)
+== 2026-12-13 12:48:42 UTC session a2s1 pre OK
+== 2026-12-13 12:48:42 UTC session a2s1 start P1FIX -> /root/vtool/next/runs_t4/conf1_P1FIX.jsonl
+== 2026-12-13 13:52:34 UTC session a2s1 end P1FIX rc=0
+== 2026-12-13 13:52:34 UTC session a2s1 P1FIX OK
+== 2026-12-13 13:52:35 UTC session a2s1 start E2 -> /root/vtool/next/runs_t4/conf1_E2.jsonl
+== 2026-12-13 15:20:59 UTC session a2s1 end E2 rc=0
+== 2026-12-13 15:21:00 UTC session a2s1 E2 OK
+== 2026-12-13 15:21:02 UTC SESSION_DONE a2s1

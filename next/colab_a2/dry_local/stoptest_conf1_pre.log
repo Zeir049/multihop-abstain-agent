@@ -1,0 +1,22 @@
+== 2026-12-13 19:43:31 KST session a2s1 pre start (mode conf1, conditions: P1FIX E2)
+unchanged since freeze
+conf1/items.jsonl: OK
+conf1/pools.jsonl: OK
+docs/a2_t4_plan.md: OK
+NVIDIA GeForce RTX 3060, 12288 MiB, 610.88
+ollama version is 0.40.18
+qwen2.5-7b-pinned:latest      85f5fdb2e047    4.7 GB    13 days ago    
+qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    13 days ago    
+FROM /root/.ollama/models/blobs/sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730
+PARAMETER seed 0
+PARAMETER temperature 0
+PARAMETER top_k 1
+PARAMETER top_p 1
+PARAMETER num_ctx 8192
+PARAMETER repeat_penalty 1
+env check a2s1 (conf1): gpu 'NVIDIA GeForce RTX 3060, 12288 MiB, 610.88', ollama version is 0.40.18, gguf sha256:2bada8a74506..., verify_baseline: A2: OK, all pinned hashes match
+checks: {"gpu_is_t4": false, "ollama_version_ok": true, "gguf_layer_ok": true, "params_layer_ok": true, "code_hashes_ok": true, "manifest_sha_ok": true}
+STOP: environment differs from the plan: ['gpu_is_t4'] -- not running. Report as is; do not change settings.
+== 2026-12-13 19:43:31 KST STOP: environment check failed -- not running
+stop test rc=1
+no session-check or conf1 run file written (as intended)

@@ -1,0 +1,6 @@
+== 2026-12-13 19:37:38 KST session a2s2dry pre start (mode dry, conditions: D)
+== 2026-12-13 19:40:06 KST session a2s2dry pre OK
+== 2026-12-13 19:40:06 KST session a2s2dry start D -> /root/vtool/next/runs_t4/dry_a2s2dry_dev3_p1_D.jsonl
+== 2026-12-13 19:40:19 KST session a2s2dry end D rc=0
+== 2026-12-13 19:40:19 KST session a2s2dry D OK
+== 2026-12-13 19:40:19 KST SESSION_DONE a2s2dry

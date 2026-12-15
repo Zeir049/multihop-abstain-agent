@@ -1,0 +1,34 @@
+== 2026-12-13 19:40:37 KST session a2s3dry pre start (mode dry, conditions: E0)
+unchanged since freeze
+conf1/items.jsonl: OK
+conf1/pools.jsonl: OK
+docs/a2_t4_plan.md: OK
+NVIDIA GeForce RTX 3060, 12288 MiB, 610.88
+ollama version is 0.40.18
+qwen2.5-7b-pinned:latest      85f5fdb2e047    4.7 GB    13 days ago    
+qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    13 days ago    
+FROM /root/.ollama/models/blobs/sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730
+PARAMETER temperature 0
+PARAMETER top_k 1
+PARAMETER top_p 1
+PARAMETER num_ctx 8192
+PARAMETER repeat_penalty 1
+PARAMETER seed 0
+env check a2s3dry (dry): gpu 'NVIDIA GeForce RTX 3060, 12288 MiB, 610.88', ollama version is 0.40.18, gguf sha256:2bada8a74506..., verify_baseline: A2: OK, all pinned hashes match
+checks: {"gpu_is_t4": false, "ollama_version_ok": true, "gguf_layer_ok": true, "params_layer_ok": true, "code_hashes_ok": true, "manifest_sha_ok": true}
+RECORD (not a stop): ['gpu_is_t4']
+env check OK
+truncation rule (start): 1 truncation line(s) before the session, 1 probe run(s) at 12541 tokens, other lines 0 -> OK
+session a2s3dry: same pred 40/40, same calls 40/40 -> PASS
+environment lines that differ: none
+NAME                        ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+qwen2.5-7b-pinned:latest    85f5fdb2e047    5.1 GB    100% GPU     8192       llamacpp    4 minutes from now    
+== 2026-12-13 19:43:05 KST session a2s3dry pre OK
+== 2026-12-13 19:43:05 KST session a2s3dry start E0 -> /root/vtool/next/runs_t4/dry_a2s3dry_dev3_p1_E0.jsonl
+== 2026-12-13 19:43:20 KST session a2s3dry end E0 rc=0
+{"cond": "E0", "items": 2, "rows": 2, "calls/item": 5.0, "s/item": 6.8, "sum_latency_min": 0.2, "peak_vram_gb": 6.23, "items_over_limit": 0, "max_input_plus_max_output(items)": 1372, "calls_logged": 10, "calls_over_8192": 0, "max_counted_plus_max_tokens(calls)": 1372, "resumed_from": 0, "signature_id": "955ebcd3bbd4140d", "signature_ok": true}
+truncation rule (end): 0 truncation line(s) after the session start (line 351) -> OK
+== 2026-12-13 19:43:20 KST session a2s3dry E0 OK
+truncation warnings in server log (all, probe included): 1
+truncation rule (end): 0 truncation line(s) after the session start (line 351) -> OK
+== 2026-12-13 19:43:20 KST SESSION_DONE a2s3dry

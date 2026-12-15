@@ -1,0 +1,22 @@
+== 2026-12-14 07:09:47 UTC session a2s3 pre start (mode conf1, conditions: E0)
+unchanged since freeze
+conf1/items.jsonl: OK
+conf1/pools.jsonl: OK
+docs/a2_t4_plan.md: OK
+Tesla T4, 15360 MiB, 580.82.07
+ollama version is 0.40.18
+qwen2.5-7b-pinned:latest      85f5fdb2e047    4.7 GB    57 seconds ago    
+qwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.7 GB    57 seconds ago    
+FROM /root/.ollama/models/blobs/sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730
+PARAMETER seed 0
+PARAMETER temperature 0
+PARAMETER top_k 1
+PARAMETER top_p 1
+PARAMETER num_ctx 8192
+PARAMETER repeat_penalty 1
+env check a2s3 (conf1): gpu 'Tesla T4, 15360 MiB, 580.82.07', ollama version is 0.40.18, gguf sha256:2bada8a74506..., verify_baseline: A2: OK, all pinned hashes match
+checks: {"gpu_is_t4": true, "ollama_version_ok": true, "gguf_layer_ok": true, "params_layer_ok": true, "code_hashes_ok": true, "manifest_sha_ok": true}
+env check OK
+truncation rule (start): 2 truncation line(s) before the session, 1 probe run(s) at 12541 tokens, other lines 0 -> STOP
+STOP: truncation lines do not match the probe runs one to one -- report before running anything.
+== 2026-12-14 07:09:48 UTC STOP: truncation rule (start) -- not running

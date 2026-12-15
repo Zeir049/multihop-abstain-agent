@@ -1,0 +1,24 @@
+{
+ "counted_input_tokens": 12541,
+ "num_ctx": 8192,
+ "num_predict": 32,
+ "reported_prompt_eval_count": 4098,
+ "response": "system",
+ "done_reason": "stop",
+ "timing": {
+  "total_duration": 5.17,
+  "load_duration": 3.14,
+  "prompt_eval_count": 4098,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 1.98,
+  "eval_count": 2,
+  "eval_duration": 0.03
+ }
+}
+server log lines mentioning truncation:
+llama_context: n_ctx_seq (8192) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+llama_context:  CUDA_Host  output buffer size =     0.58 MiB
+srv    load_model: context checkpoints enabled, max = 32, min spacing = 8192
+time=2026-12-13T19:43:29.101+09:00 level=WARN source=llama_server.go:350 msg="truncating input prompt" limit=4098 prompt=12541 keep=4 new=4098
+slot      release: id  0 | task 0 | stop processing: n_tokens = 4099, truncated = 0
+

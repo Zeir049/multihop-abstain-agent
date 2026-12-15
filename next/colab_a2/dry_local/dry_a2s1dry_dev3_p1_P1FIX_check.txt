@@ -1,0 +1,1 @@
+{"cond": "P1FIX", "items": 2, "rows": 2, "calls/item": 2.5, "s/item": 2.02, "sum_latency_min": 0.1, "peak_vram_gb": 5.88, "items_over_limit": 0, "max_input_plus_max_output(items)": 1081, "calls_logged": 5, "calls_over_8192": 0, "max_counted_plus_max_tokens(calls)": 1081, "resumed_from": 0, "signature_id": "50aba2909e0245f4", "signature_ok": true}
